@@ -2,7 +2,7 @@
 name = "hotel-intent-router"
 version = "0.1.0"
 description = "Fine-tuned DistilBERT intent router for hotel guest messages"
-requires-python = ">=3.11,<3.14"
+requires-python = ">=3.12,<3.14"
 dependencies = [
     "pandas>=2.2",
     "scikit-learn>=1.5",
