@@ -1,0 +1,67 @@
+{
+  "additions": [
+    {
+      "count_requested": 20,
+      "date": "2026-11-27",
+      "extra_instruction": "In this reply, write only 20 new messages, all with the intent `check_hotel_facilities`. Return the same CSV format with its header.",
+      "intent": "check_hotel_facilities",
+      "response_id": "gen-1795778811-Y6pccQ2UwpT46mPH4xCZ",
+      "rows_received": 20,
+      "usage": {
+        "completion_tokens": 445,
+        "completion_tokens_details": {
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+        },
+        "cost": 0.008081,
+        "cost_details": {
+          "upstream_inference_completions_cost": 0.00445,
+          "upstream_inference_cost": 0.008081,
+          "upstream_inference_prompt_cost": 0.003631
+        },
+        "is_byok": false,
+        "prompt_tokens": 1453,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1450,
+          "cached_tokens": 0,
+          "video_tokens": 0
+        },
+        "total_tokens": 1898
+      },
+      "version": "openai/gpt-6.2-sol",
+      "written_sha256_before": "67f03af99a891051d88dc9d773e50d5f3dd9dec8fe35cd2cf66303f123358fb4"
+    }
+  ],
+  "brief_sha256": "4c8fdc2d80609f54a266a502c95a79a226cd9118c6259450a071a7638ab9dd3d",
+  "date": "2026-11-27",
+  "finish_reason": "stop",
+  "model": "openai/gpt-6.2-sol",
+  "response_id": "gen-1795778170-jIIKKstzQdDjPeEXmS9M",
+  "temperature": "default",
+  "usage": {
+    "completion_tokens": 19334,
+    "completion_tokens_details": {
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 88
+    },
+    "cost": 0.1968935,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.19334,
+      "upstream_inference_cost": 0.1968935,
+      "upstream_inference_prompt_cost": 0.0035535
+    },
+    "is_byok": false,
+    "prompt_tokens": 1422,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1419,
+      "cached_tokens": 0,
+      "video_tokens": 0
+    },
+    "total_tokens": 20756
+  },
+  "version": "openai/gpt-6.2-sol"
+}

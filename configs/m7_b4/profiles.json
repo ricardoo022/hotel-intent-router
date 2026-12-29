@@ -1,0 +1,18 @@
+[
+  {"id": "p01", "age": 28, "mood": "in a hurry and slightly stressed", "typing": "short lowercase messages, little punctuation, an occasional typo"},
+  {"id": "p02", "age": 67, "mood": "calm and polite", "typing": "full sentences with correct capitals and punctuation, a short greeting"},
+  {"id": "p03", "age": 41, "mood": "cheerful and casual", "typing": "medium length, contractions, exclamation marks"},
+  {"id": "p04", "age": 34, "mood": "annoyed and impatient", "typing": "blunt, all lowercase, very short"},
+  {"id": "p05", "age": 52, "mood": "worried", "typing": "a longer message with several sentences explaining the background, a few typos"},
+  {"id": "p06", "age": 23, "mood": "relaxed", "typing": "very casual, short forms like thx or u, no greeting"},
+  {"id": "p07", "age": 45, "mood": "businesslike", "typing": "concise and polite, full words, no small talk"},
+  {"id": "p08", "age": 30, "mood": "friendly", "typing": "warm and polite, one or two sentences, proper capitals"},
+  {"id": "p09", "age": 72, "mood": "a little confused", "typing": "rambling, repeats details, some spelling mistakes, polite"},
+  {"id": "p10", "age": 38, "mood": "tired", "typing": "short fragmented sentences, lowercase, missing apostrophes"},
+  {"id": "p11", "age": 19, "mood": "excited", "typing": "enthusiastic, lowercase, exclamation marks, plain words"},
+  {"id": "p12", "age": 58, "mood": "firm", "typing": "direct and formal, complete sentences, no small talk"},
+  {"id": "p13", "age": 47, "mood": "anxious", "typing": "many details and questions in one message, polite and properly punctuated"},
+  {"id": "p14", "age": 26, "mood": "neutral", "typing": "plain short sentences, normal punctuation, no greeting"},
+  {"id": "p15", "age": 64, "mood": "grumpy", "typing": "blunt and a bit sarcastic, medium length, some words in capitals"},
+  {"id": "p16", "age": 33, "mood": "playful", "typing": "relaxed, contractions, casual wording, one or two sentences"}
+]

@@ -1,0 +1,157 @@
+{
+  "settings": {
+    "features": {
+      "lowercase": true,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "sublinear_tf": false
+    },
+    "classifier": {
+      "C": 1.0,
+      "solver": "lbfgs",
+      "max_iter": 3000,
+      "class_weight": null,
+      "random_state": 42
+    }
+  },
+  "train_file": "bitext_train.csv",
+  "train_rows": 13444,
+  "bitext_val": {
+    "rows": 1680,
+    "accuracy": 0.9869,
+    "macro_f1": 0.9885,
+    "recall_per_intent": {
+      "book_hotel": 1.0,
+      "book_parking_space": 1.0,
+      "bring_pets": 0.9872,
+      "cancel_hotel_reservation": 0.9275,
+      "cancellation_fees": 1.0,
+      "change_hotel_reservation": 0.9574,
+      "check_hotel_facilities": 1.0,
+      "check_hotel_offers": 1.0,
+      "check_hotel_prices": 1.0,
+      "check_hotel_reservation": 1.0,
+      "check_in": 1.0,
+      "check_menu": 0.9706,
+      "check_out": 1.0,
+      "customer_service": 0.9245,
+      "file_complaint": 1.0,
+      "get_refund": 1.0,
+      "host_event": 1.0,
+      "human_agent": 1.0,
+      "invoices": 0.9467,
+      "leave_review": 1.0,
+      "redeem_points": 1.0,
+      "shuttle_service": 1.0,
+      "store_luggage": 1.0
+    }
+  },
+  "synthetic_val": {
+    "in_list_rows": 230,
+    "off_list_rows": 50,
+    "accuracy": 0.4,
+    "macro_f1": 0.4023,
+    "recall_per_intent": {
+      "book_hotel": 0.4,
+      "book_parking_space": 0.7,
+      "bring_pets": 0.7,
+      "cancel_hotel_reservation": 0.4,
+      "cancellation_fees": 0.3,
+      "change_hotel_reservation": 0.5,
+      "check_hotel_facilities": 0.0,
+      "check_hotel_offers": 0.1,
+      "check_hotel_prices": 0.0,
+      "check_hotel_reservation": 0.2,
+      "check_in": 0.4,
+      "check_menu": 0.5,
+      "check_out": 0.2,
+      "customer_service": 0.7,
+      "file_complaint": 0.1,
+      "get_refund": 0.2,
+      "host_event": 0.2,
+      "human_agent": 0.8,
+      "invoices": 0.4,
+      "leave_review": 0.4,
+      "redeem_points": 0.9,
+      "shuttle_service": 0.6,
+      "store_luggage": 0.5
+    },
+    "off_list_auroc": 0.5399
+  },
+  "synthetic_val_probes": {
+    "rows": 18,
+    "right": 7,
+    "wrong": 11,
+    "wrong_probes": [
+      {
+        "text": "Our dates shifted by a day, so can the booking start on the 9th instead of the 8th?",
+        "shortcut": "dates",
+        "gold": "change_hotel_reservation",
+        "predicted": "check_hotel_facilities"
+      },
+      {
+        "text": "I changed my booking yesterday, can you confirm it went through for 3 nights?",
+        "shortcut": "changed",
+        "gold": "check_hotel_reservation",
+        "predicted": "book_hotel"
+      },
+      {
+        "text": "Our trip was lovely, where do I write a few words about it?",
+        "shortcut": "trip",
+        "gold": "leave_review",
+        "predicted": "get_refund"
+      },
+      {
+        "text": "Can we get the keys before 3pm? We land at 9.",
+        "shortcut": "before",
+        "gold": "check_in",
+        "predicted": "host_event"
+      },
+      {
+        "text": "Is it ok to stay in the room until after lunch on Sunday?",
+        "shortcut": "after",
+        "gold": "check_out",
+        "predicted": "bring_pets"
+      },
+      {
+        "text": "I'm driving from the airport in a rental car, is there somewhere to park it at the hotel?",
+        "shortcut": "airport",
+        "gold": "book_parking_space",
+        "predicted": "shuttle_service"
+      },
+      {
+        "text": "Is there a coffee station on each floor?",
+        "shortcut": "station",
+        "gold": "check_hotel_facilities",
+        "predicted": "shuttle_service"
+      },
+      {
+        "text": "Can someone keep an eye on our suitcases in the lobby until our taxi comes at 4?",
+        "shortcut": "someone",
+        "gold": "store_luggage",
+        "predicted": "bring_pets"
+      },
+      {
+        "text": "Does the spa have clean robes and slippers for guests?",
+        "shortcut": "clean",
+        "gold": "check_hotel_facilities",
+        "predicted": "leave_review"
+      },
+      {
+        "text": "How much is a night for 2 adults and a child?",
+        "shortcut": "child",
+        "gold": "check_hotel_prices",
+        "predicted": "change_hotel_reservation"
+      },
+      {
+        "text": "Do your rooms have king size beds?",
+        "shortcut": "bed",
+        "gold": "check_hotel_facilities",
+        "predicted": "change_hotel_reservation"
+      }
+    ]
+  }
+}

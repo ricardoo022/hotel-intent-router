@@ -1,0 +1,21 @@
+{
+  "file_sha256": "748bb147c307284453f5c006fc14d058d394c44a955f8540007841a9b4ee89d9",
+  "blind_check": {
+    "agent": "file-searcher subagent (claude-haiku-5-5), fresh context, saw only the guide and the messages",
+    "guide": "docs/labelling-guide.md (23 intents)",
+    "sample": "every message rewritten after the ml-judge review (34) plus a seed-42 random fill to at least 3 per intent and 15 off-list; all 23 intents covered",
+    "sample_seed": 42,
+    "sample_size": 86,
+    "agree": 86,
+    "disagreements": [],
+    "date": "2026-11-23",
+    "earlier_runs": "2026-11-21, 24-intent guide: 48/50 (led to the E1 merge and one rewrite). 2026-11-23, 23-intent guide, random 50: 50/50 (18 intents; superseded after the review rewrites). Details: docs/reviews/m1.2-b2-blind-check.md"
+  },
+  "hand_review": {
+    "band": "closest Bitext row 0.8-0.9 (plain or second-pass score)",
+    "read": 19,
+    "rewritten": 3,
+    "in_band_now": 13,
+    "note": "19 messages were in the band across drafts and all were read; 3 read like Bitext and were rewritten; the final file has 13 in the band, all read"
+  }
+}

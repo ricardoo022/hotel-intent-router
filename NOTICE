@@ -1,0 +1,20 @@
+Hotel Intent Router
+Copyright 2026 Ricardo Domingues
+
+Code, notebooks, documentation and trained model weights: Apache License 2.0 (LICENSE).
+
+Data: Community Data License Agreement - Sharing, Version 1.0 (LICENSE-DATA.txt).
+This covers data/ and every file in results/ that contains message text.
+Those files include data from the Bitext hospitality dataset, published by Bitext
+under CDLA-Sharing-1.0:
+https://huggingface.co/datasets/bitext/Bitext-hospitality-llm-chatbot-training-dataset
+The Bitext data was changed: 25 intents were merged into 23, near-copies were removed,
+the <statio> and <statil> placeholders became "station", the rows were split into
+train, validation and test, and AI-written messages were added in separate files and
+in bitext_varied_train.csv.
+
+The model is fine-tuned from distilbert-base-uncased (Apache License 2.0):
+https://huggingface.co/distilbert/distilbert-base-uncased
+
+Agent skills in .agents/skills/ and .claude/skills/ that were written by others keep
+their own licences and are not relicensed here.

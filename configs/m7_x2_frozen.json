@@ -1,0 +1,32 @@
+{
+  "app_sha256": {
+    "scripts/07_llm_router.py": "0ce1b57d856b318e3b19a74d167e8c467bb2fa03a8b50adcb25781cce628f25d",
+    "scripts/25_hybrid_run.py": "0e86d6bb6e9271a6243aa7ed25543cab615695e4d1bba70cf5517587f4cd837b",
+    "src/hotel_router/hybrid_run.py": "077b6fb9f703a2cf26d9b1ca3fd9fa3054469b2f86672020fc9a92b18b674db2",
+    "src/hotel_router/router_actions.py": "7ec81daf700ece1c0ba03834a352683f14433d887e536e6ec579f60dd8ebd79b",
+    "src/hotel_router/router_clients.py": "5f5cb8d755d652f2bd69acef630c60690af38a44cc779f7600a0c1e042476ea8",
+    "src/hotel_router/router_graph.py": "5e56f0967d971f629b673cba441be6efb49e87b9932584126ed3e670e49d68d5"
+  },
+  "hybrid_cutoff": 0.9,
+  "llm_max_tries": 3,
+  "llm_model": "google/gemini-3.8-flash",
+  "llm_timeout_s": 30,
+  "m4_threshold": 0.439642,
+  "max_llm_tries_per_setup": 375,
+  "max_output_tokens": 2048,
+  "messages_path": "data/processed/m7_messages.csv",
+  "messages_sha256": "8081036231d91e4cabee303b3889730a8996fe8fff7e3b7639a6afba9f2ec6c0",
+  "model_timeout_s": 5,
+  "onnx_sha256": "830c9338edf490f319ce49a606fc8261d60dfca123c64514a0bf77c318f92c8d",
+  "order_rule": "Williams 4x4 by message index",
+  "prompt_path": "configs/llm_prompt_none_v1.txt",
+  "prompt_sha256": "ae0e43d11deea50f3b7fb405319ef26c2fa3b62b2a07461c0e72e68a3b5217d0",
+  "setups": [
+    "model_only_none",
+    "model_only_m4",
+    "llm_only",
+    "hybrid"
+  ],
+  "temperature": 0,
+  "warmup_messages": 3
+}

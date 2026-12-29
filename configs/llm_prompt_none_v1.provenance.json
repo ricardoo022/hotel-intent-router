@@ -1,0 +1,26 @@
+{
+  "prompt_file": "configs/llm_prompt_none_v1.txt",
+  "version": "v1",
+  "prompt_sha256": "ae0e43d11deea50f3b7fb405319ef26c2fa3b62b2a07461c0e72e68a3b5217d0",
+  "written": "2026-12-18",
+  "status": "kept by Ricardo on 2026-12-20 for M7 (E1, X1, X2); not tuned",
+  "off_list_caveat": "The labelling guide names the off-list kinds, so the writer had seen them. Off-list results with this prompt (50 of 50 for the LLM, 36 of 50 for the hybrid at 0.90, on validation) may be too good.",
+  "writer": "one fresh Claude subagent (sonnet), no memory of this repo, told to open only the two inputs below",
+  "writer_inputs": [
+    {
+      "what": "docs/labelling-guide.md (copied byte for byte)",
+      "sha256": "6be1d654d201937466397ccdf851561f7d04a94fc86cbd01409dfe7aad2e42a1"
+    },
+    {
+      "what": "the M3 E1 PROMPT string from scripts/07_llm_router.py",
+      "sha256": "17c2c9a3aed1f1cfa61f0abf7ca8ce4358b1c4911c31320c7c5ef9dc0f60ca1c"
+    }
+  ],
+  "writer_was_not_given": [
+    "any synthetic val or test message",
+    "docs/data-audit.md",
+    "any results/ file"
+  ],
+  "answer_format": "JSON {\"intent\": <one of the 23 names or none_of_these>}",
+  "note": "The writer's reply was saved as is; only the literal placeholder <intent name> was kept."
+}

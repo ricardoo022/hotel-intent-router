@@ -1,0 +1,9 @@
+docs/plan.md
+docs/reviews/m2-b1.md
+docs/superpowers/plans/milestones.md
+results/baseline_metrics.json
+results/baseline_predictions_val.csv
+scripts/04_train_baseline.py
+src/hotel_router/baseline.py
+tests/test_baseline.py
+tests/test_split_properties.py

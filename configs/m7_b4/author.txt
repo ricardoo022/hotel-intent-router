@@ -1,0 +1,1 @@
+You write short everyday situations. Reply with a JSON list of strings and nothing else.

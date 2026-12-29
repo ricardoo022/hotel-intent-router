@@ -1,0 +1,19 @@
+text,intent,shortcut
+"Our dates shifted by a day, so can the booking start on the 9th instead of the 8th?",change_hotel_reservation,dates
+"I changed my booking yesterday, can you confirm it went through for 3 nights?",check_hotel_reservation,changed
+Travel plans are set: we need a twin room in Porto from 3 to 6 May.,book_hotel,travel
+"Our trip was lovely, where do I write a few words about it?",leave_review,trip
+"My other hotel cancelled on me last minute, do you have a room tonight for two?",book_hotel,cancelled
+"flight delayed, we'll arrive around 1am, can we still check in then?",check_in,delayed
+Can we get the keys before 3pm? We land at 9.,check_in,before
+Is it ok to stay in the room until after lunch on Sunday?,check_out,after
+"I'm driving from the airport in a rental car, is there somewhere to park it at the hotel?",book_parking_space,airport
+Is there a coffee station on each floor?,check_hotel_facilities,station
+"we're arriving late, around midnight, is the front desk open for check-in?",check_in,late
+Can someone keep an eye on our suitcases in the lobby until our taxi comes at 4?,store_luggage,someone
+"I don't understand the Portuguese on the dinner menu, is there an English version?",check_menu,understand
+Do I need to download the app to use my points?,redeem_points,download
+"Does the spa have clean robes and slippers for guests?",check_hotel_facilities,clean
+How much is a night for 2 adults and a child?,check_hotel_prices,child
+Do your rooms have king size beds?,check_hotel_facilities,bed
+"chnage my room to a double pls, same nights",change_hotel_reservation,chnage (typo)

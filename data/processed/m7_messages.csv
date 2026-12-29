@@ -1,0 +1,619 @@
+text,intent,off_list_kind
+"Hey there—I'm Jake, and I booked the Cedar Cabin for a weekend but had to cancel when my son Milo got sick; the owner said my $150 would be refunded, but it still hasn't shown up. Could you check on that and get it sent back my way?",get_refund,
+"Good afternoon. This is Mr. Harrison in room 412. The coffee mug on my desk has been sitting there since Tuesday, and the trash bin in my room is full. Could someone please clean the room and take out the trash this afternoon? Thank you.",,in_prompt
+"Hi, this is Maya—I stayed at your Alder Street place this weekend, and honestly the unit looked nothing like the photos and the sink leaked the entire time. I'd like to warn the next traveler, so could you please let me know where I can leave that feedback?",leave_review,
+"Hello, this is Ellen Marsh in room 214—I’m so sorry to bother you, I just arrived on a very long train ride and I’d like to stretch out a bit before dinner, and I had a couple of quick questions if you don’t mind. Is there a gym at the inn, and if so, where is it, what hours is it open, and do I need a key or a code to get in—and are towels available there, or should I bring one from my room? Also, could you tell me whether my room has air conditioning, and if it does, how do I adjust it; if it doesn’t, would it be possible to have a fan sent up, please? I’m just trying to plan my evening and I don’t want to trouble anyone, so thank you very much for your help.",check_hotel_facilities,
+"hi oakfield hotel
+
+im organising the after concert party for our choir, 20 of us. we want a room for a couple of hours after the show, with sandwiches and soft drinks. nothing fancy. is sat 9 jan available? can you send a price and tell me what the room includes. thanks",host_event,
+"Hi Old Mill Hotel team!
+
+I run a reading group of 12, and our next discussion happens to land on my birthday—Saturday 13 February. I’d love to turn it into a dinner at yours so nobody has to cook! Are you able to fit us in that evening, ideally in a private or quieter corner where we can still hear each other over the book chat?
+
+Could you let me know what group dinner options or set menus you offer, roughly what it’d cost per head, and whether you can handle a couple of dietary bits (I know one of us is veggie and one is gluten-free)? Happy to call and sort the details if that’s easier.
+
+Thanks so much!
+Maya",host_event,
+"do you have a pool on site? meeting someone at alder court after lunch, want to swim. yes or no.",check_hotel_facilities,
+"Hi Idris, my flight lands at 11:15, and I saw the email saying keys are given out at three—would you be able to meet me earlier so I can leave my bag and take the keys? Thanks so much, Maya.",check_in,
+"hi harborview inn!! quick thing, i booked a twin room with you for friday through sunday (dec 25 to dec 27) and my sister keeps saying the room isnt actually mine lol. could you pls check and confirm the room type is twin and the dates are friday to sunday? my name is mia thompson and my booking ref is hv-48217. thanks so much!!",check_hotel_reservation,
+"This is Sam in room 214. I'm here for the chess tournament. My dog Waffles was supposed to stay at the kennel, but it's full. Can Waffles stay with me in my room? He's small, quiet, and housebroken. I'll keep him leashed in common areas and won't leave him alone. Let me know if that's okay and if there's a pet fee. Thanks.",bring_pets,
+"Hello, I stayed at the Larkspur Inn for two nights, checking in Friday the 18th and out this morning the 20th, room 214 under Daniel Merrick. I was there for a meeting with my firm Halden Tools, and my manager is insistant that the receipt be made out to Halden Tools with our tax number 84-2910, not just in my name. I asked at the desk earlier but Im worried it may have been put under my personal name, and I really need the company details on it for my expenses. Could you please send me a corrected receipt or invoice showing Halden Tools and tax number 84-2910? Thank you very much for your help.",invoices,
+"Hello Riverbend Guesthouse, this is Nora Whitfield, and I have a three-night reservation from Sunday, 27 December to Wednesday, 30 December, confirmation RB-4417. I’m moving to a new town and will be travelling with my cat, Mochi, and I’m a little anxious about the arrangements, so I wanted to ask in advance rather than simply arrive with her. Is it possible for Mochi to stay with me in my room for those three nights? She is a small, quiet, fully vaccinated indoor cat, and I would keep her in her carrier while moving through the guesthouse and bring her own litter tray, scratching post, and food, but I wanted to check whether cats are permitted at all, whether there is a pet fee or refundable deposit, and whether there are any restrictions on where she can go or which rooms are pet-friendly. I’d also be grateful to know if housekeeping can clean around her, whether there is anywhere nearby for her to stretch her legs safely, and whether you would prefer me to tell you anything else before arrival. If cats are not allowed, please let me know as soon as you can so I can make other arrangements, and I do apologise for all the extra questions—I just want to make sure Mochi and I are both comfortable and that we don’t cause any trouble for other guests. Thank you very much, Nora Whitfield.",bring_pets,
+"Just got off the airport bus and the strap on my bag has torn — naturally. I need a SAFE place to leave my things for an hour while I get something to eat; I’m not sitting in a café babysitting a split bag. This is Frank DeLuca, staying tonight under DeLuca. Can the front desk hold it somewhere actually secure, not a pile behind a plant? Tell me where to bring it and who’s watching it.",store_luggage,
+"Front desk — this is Harold in room 214. Omar’s ferry has been delayed until 7 p.m., and the dock waiting room is CLOSED, because apparently that’s how they run things. I was supposed to leave at noon. I’d like to stay in the room until 5 p.m. instead — not asking for a free week, just a few dry hours before I’m stuck at the dock. Can you approve a late checkout and tell me what it costs? If housekeeping needs to work around me, fine. I’m 64 and not interested in sitting on a bench for six hours. Thanks.",check_out,
+"Hi, I'm in room 412 and flying out early tomorrow. Could you set a wake-up call for 3:45 a.m.? I need to be out of the hotel by 4:30. Thanks.",,in_prompt
+"I need a letter confirming my stay at the Harbor Lane Hotel from March 3 to March 7. I'm applying for a Spain visitor visa and the consulate in Chicago wants proof of where I stayed. Please include my name, the dates, and the hotel's contact info. My reservation is under Alex Morgan. You can email it to me. Let me know if you need anything else.",check_hotel_reservation,
+"hi!! this is mia, me and my sister are driving to the linden hotel right now for our two-night stay and i wanted to ask if you could hold a parking spot for our car while we're there! it's a blue hatchback, and the reservation should be under mia thompson. thank you so much!!",book_parking_space,
+"hi! this is sam in room 412. my room clock is broken and i have a job interview at 9am across town tomorrow, so could you please ring my room at 7:30am so i have time to get ready? thanks so much!!!",,in_prompt
+"Hi, this is Linda Marsh, I’m in room 14 and checking out in the morning. I’m a bit worried about my luggage — I’m leaving the Cedar House at nine for a day at the lake and my return bus isn’t until evening, around 7:30. Is there any way I could leave my two bags at the hotel for the day after check out? I just want to make sure they’d be kept somewhere safe and know what time I need to pick them up by, and if there’s any charge for that. Sorry to bother you with this, I just don’t want to be carrying everything around all day. Thanks very much, Linda",store_luggage,
+"I stayed at Alder Court for the supply fair. I run Inkwell & Reed, a small print shop. Could the front desk send me a receipt that includes both the shop name and our tax number, 30-6745? Both need to appear on the bill. Thanks.",invoices,
+"Good evening, Brookside Lodge. This is Daniel Mercer in room 214, and I’m so sorry to bother you, but I have an important request and a couple of questions. I need to take medicine at 7:00 a.m. tomorrow, and my usual alarm is at home, so could you please give me a wake-up call to my room at 6:55 a.m.? I’m a bit anxious about oversleeping, so could you confirm that the call is scheduled, and let me know if there is any backup in case the first call doesn’t connect? Also, would you recommend that I set a backup alarm on my phone as well? Thank you so much for your help.",,in_prompt
+"hi front desk. im staying there, booked under dana whitlock. my sister was gonna pick me up sunday but she cant now. train gets in 8:15pm. can you arrange a car to collect me at the station and bring me back to willowmere? pickup at 8:15. please let me know cost and how ill find the driver. thanks",shuttle_service,
+"hi!! my power just went out in my room (room 214) and its totally dark in here! i called the utility line like three times and its all just recorded messages going in circles, press 1 for this, press 2 for that, and then it hangs up on me. i just want to talk to an actual real person who can tell me when the lights are coming back on!! can someone at the front desk help me out or call them for me? thanks!!",human_agent,
+"hey, me and nell just got back from a long hike and we're starving. what warm food and cold drinks does the kitchen do in the evening? can u send the list of dishes? thx",check_menu,
+"Hi there! My best friend is getting married up in the mountains on the 26th, and since the roads get icy after dark, I'd love to book a room for two nights, checking in December 26th and out on the 28th, so I can celebrate and get back safely. Could you let me know if you have availability and help me set that up? My name is Hannah Reeves, and I'd be so grateful for any advice on getting to and from the venue safely.",book_hotel,
+"Good afternoon,
+
+I am writing regarding my booking at Linden House under the name Mara Voss. I believe I reserved a twin room for two nights, arriving on Friday 8 January 2027 and departing on Sunday 10 January 2027. As my cousin may be joining me, could you kindly confirm the dates and room type on my booking?
+
+Thank you,
+Mara Voss",check_hotel_reservation,
+"Hello, this is Sam Rivera — I'll be in Dalton for a two-day work trip and would like to stay near the town center. Could you let me know what one plain room costs for a normal night?",check_hotel_prices,
+"Dear Larkspur Inn Reservations,
+
+I am planning a two-night midweek stay for my parents’ anniversary and need a package for two adults and one child. Please advise which midweek deal best fits this group. Does it include breakfast, and can a late room switch be arranged if required? I would be grateful for availability and rates, with some flexibility on dates.
+
+Kind regards,
+Daniel Mercer",check_hotel_offers,
+"northgate pharmacy's automated line is useless. it asked for my birth date three times then sent me back to the start. i'm still on hold trying to get a real person so i can sort out marta's prescription. do you have a direct number for the pharmacy desk, or can someone there call for me. room 412.",,in_prompt
+"Hello innkeeper. My parents are celebrating FORTY years together, and I’m told this is a big deal. They want a QUIET room facing the river, not some closet overlooking the parking lot. Do you have a package for this occasion that includes dinner and flowers? Ideally something that says “congratulations” without turning into a loud circus. Their names are Frank and Dolores. Please tell me what’s included, the price, and whether the room is actually quiet and actually faces the river.",check_hotel_offers,
+"hi. tomas set up a seaside room for my birthday trip, booking might be under his name. my passport renewal is stuck so i may have to drop it. we already paid cash. what happens to that money if we cancel. full refund, partial, or credit. can you check the booking and let me know before i decide. thanks",cancellation_fees,
+"Good afternoon. I am taking my mother to Westmere to see the gardens and need two rooms for one night. Please let me know the usual rate for each room and whether both can be reserved together. Regards, Michael Hartley.",book_hotel,
+"To the Front Desk,
+
+This is Richard Halstead in Room 412. My bank card has been retained by the cash machine in the lobby, near the restaurant entrance. I attempted to retrieve it, but the machine will not release it, and I have not left the area.
+
+I have already contacted my bank through their app, and the chat window has done nothing but repeat the same three replies. I am not willing to continue with that. I need a member of your staff to come to the lobby and assist me, or to put me in direct contact with the bank or the company that operates the machine. I would also like the name of whoever is responsible for the machine on your premises.
+
+Please confirm that a person is coming. I will wait by the machine.
+
+Richard Halstead, Room 412",,not_in_prompt
+"hi, need a room for 2 nights this saturday, my brothers wedding is in town and the last train home leaves before the dancing ends so id rather just walk upstairs to bed. can you sort something? name is jamie ellis, 1 person, sat and sun night. what will it cost and how late can i check in? thanks",book_hotel,
+"Good afternoon,
+
+I saw the notice in your window regarding the night porter position. I would like to apply and have my CV ready to send. Could you please tell me where I should send it, or whether I should bring it to the desk in person?
+
+Thank you.
+
+Kind regards,
+Daniel Marsh",,not_in_prompt
+"Dear Hotel Management,
+
+I am writing to make a formal grievance concerning the loss of a ring from my room and the refusal of your staff to record my report.
+
+I am staying in Room 412 and checked in on Friday, 18 December. On the evening of Saturday, 19 December, after my room had been cleaned, I found the small safe in my room open. My grandmother's ring, a gold band set with a small sapphire, was missing from it. The ring is of great sentimental value to me and I am very distressed by its loss.
+
+I reported the matter to the person on duty at the front desk that evening. I asked for the incident to be recorded, but he told me to come back after the weekend and declined to write anything down. I was not given a report number or any written acknowledgment. I found this response most unsatisfactory, particularly as the matter concerns a missing item of personal property.
+
+I therefore ask that you treat this as a formal grievance. Please arrange for the following: a written acknowledgment of this complaint and a formal incident report; a review of the safe and housekeeping records for Room 412, together with any access or key records; and confirmation of what steps are being taken to investigate and recover my ring. I would also be grateful for the name and contact details of the manager responsible for handling this matter.
+
+I would appreciate a written response by Tuesday, 22 December. Please let me know if you require any further details from me.
+
+Yours sincerely,
+
+Mr. Arthur Whitfield",file_complaint,
+"Hi there! I'm checking in at the Larkspur Inn around noon today, and I'm in the middle of moving to a new flat in Riverton. I'll have a duffel bag and a backpack with me, and I've got a dentist appointment right after I arrive — no way I'm hauling those into the chair with me, ha! Could I leave my bags at the front desk while I'm at the appointment, and pick them up when I come back? Just let me know if that's OK or if there's somewhere else on site I should stash them. Thanks so much!",store_luggage,
+"Hi there! Quick favor — I’m trying to report a lost card through Linden Bank’s website, but their chat keeps sending canned replies and looping me back to a menu. I really need a real person, like right now! Could the front desk help me get through to an actual human, or point me to the nearest branch? I’m in room 614, name’s Casey. Thanks!",human_agent,
+"This is Harold Perkins. I took the pottery class at Cedar House Inn and, like an idiot, handed over my phone number, birthday, and home address. I want ALL of that erased from your records — phone, birthday, address, the works. Not ""archived,"" not ""kept for internal use,"" GONE. Send me a written confirmation when it's done, and don't make me ask twice.",,not_in_prompt
+"hi! i stayed at the cedar fork inn this weekend and paid in cash, and my work will only repay me if i have a proper receipt. could you send me a bill or receipt with the name Moss & Bell Studio and tax number 41-3058 on it? that would help me so much! thanks!!",invoices,
+"Hello, this is Noah Kim in room 205 here at Pinecrest Suites. I just wanted to check in ahead of time about a small parcel that should be arriving tomorrow morning—it's got my presentation clicker in it, and I'm giving a talk tomorrow afternoon so I'm a little anxious about it getting lost or misrouted. Could the front desk team please hold it for me under the name Noah Kim and ring room 205 as soon as it comes in? Could you also let me know what the typical process is for deliveries like this—will the courier bring it to the desk, or might it get sent up to the room directly, and is there a specific time window I should expect it? I'm happy to come down and collect it myself if that's easier for you. Also, just in case, is there someone I should ask for if the day team changes shifts? Thank you so much, I really appreciate your help with this.",,not_in_prompt
+"Dear Larkspur Inn front desk,
+
+Hello, this is Mira Chen, I am staying with you in room 412, well I am in room 412 now, and I wanted to tell you about a package that is coming for me. It is my thyroid medicine, my sister Dorothy is mailing it to me at the Larkspur Inn, and it should land on Tuesday, this coming Tuesday. The trouble is I will be at the museum on Tuesday, so I will not be there when it comes, that is my worry.
+
+Could you please have the lobby desk hold it for Mira Chen, just keep it there at the lobby desk, please don't send it up to the room, I am afraid I would miss it if it went to the room. And then the moment it shows up, could you send word to room 412, a note or a call or whatever is easiest, just so I know my thyroid medicine has arrived. It is a small package, my sister Dorothy mailed it, and it should get there Tuesday. If it comes a little early, please still hold it at the lobby desk for Mira Chen and send word to room 412 the moment it shows up.
+
+Thank you very much, sorry to go on and on, I just get a little nervous about my medisin, I appreciate it.
+
+Mira Chen
+Room 412",,not_in_prompt
+"hi bellweather lodge!! i just got off the overnight train at kestrel station, 7:05 this morning, and i have a giant backpack and no cash for a cab haha. could someone please come pick me up at the station and bring me straight to the lodge? my name is jamie and my booking should be under jamie foster. i'll be waiting right by the main exit, thank you so much!!",shuttle_service,
+"Hey, quick favor — I'm stuck on a work call till 1 p.m. today and would love to keep the room till then so I'm not doing it from the lobby. Any chance of a late checkout? Thanks! — Sam",check_out,
+"Good afternoon. I am writing to let you know that I have twisted my ankle on the steps outside the Copper Kettle Cafe, and it is starting to swell. Could you please tell me where the nearest pharmacy is and arrange a taxi to take me back to my room, Room 214? I am at the cafe now and would very much appreciate your help. Thank you, Margaret Ellis.",,in_prompt
+"hi sam, quick q about my booking. my ferry docks at 8:40 am. family lunch at my parents starts at noon. any chance i could come earlier and get the room and keys in time to drop my stuff? not looking for anything fancy, just somewhere to leave my bags before lunch. i know check in is usually later so no worries if not. thanks",check_in,
+"Dear Nell, hello, this is Arthur Finch, I think the booking is under Finch, or maybe my late wife's name, no, it should be Finch, room for one, I booked it a while back. Anyway, I am driving up to the coast tonight and I expect to get there very early, at dawn, because it was a long drive and I kept going. I would so much like to have a nap before my sister Doreen's picnic, she has it at midday, or maybe one o'clock, I should ring her, but the thing is I wondered if you could possibly let me have the room and the keys when I get there, rather than waiting until the afternoon like the usual check-in time. I know it is early, very early, and I dont want to be a nuisance, but if the room is ready, or even if it isnt quite ready and I could just sit in it, that would be lovely. Just for a nap, you see, before the picnic. Is that at all possible? I would be ever so grateful. Sorry if I am rambling, I am a bit confused from the driving. Thank you kindly, Arthur Finch.",check_in,
+"Hi, I'm staying in room 710 and the Wi-Fi keeps dropping during my work calls, so I'd really appreciate some help. Could you let me know the best way to reach support by chat or phone?",customer_service,
+"Good afternoon,
+
+My name is Margaret Whitfield. A pipe burst under my kitchen sink yesterday, and the plumber has told me the floor must dry for a few days before the repairs can be finished. I wonder whether you could arrange a quiet room for me for three nights, starting this evening, so that I have somewhere peaceful to sleep while the work is going on.
+
+I am 67 and would be grateful for a room away from the street and the lift, if one is available. Could you please let me know the rate and confirm the booking by return message?
+
+With thanks and kind regards,
+Margaret Whitfield",book_hotel,
+"Dear Lena,
+
+I arrive on the overnight bus at 5:30 and have nowhere to wait until the afternoon. I am asking whether you can give me the keys and let me rest in my room as soon as I reach the building. Please confirm that this is possible and tell me how to collect the keys if the front desk is not yet staffed. My reservation is under Thomas Reed.
+
+Thomas Reed",check_in,
+"hi im locked out of room 412, door shut behind me and my puppy is inside barking, coat and keycard are in the room. can someone come up asap before he chews thru the sofa, im in the hall by the elevator. pls hurry",,not_in_prompt
+"Good morning. My daughter Priya's bus back to Leeds does not depart until 6 p.m., and the cafe downstairs is too noisy to wait in comfortably. I would like to keep our room until 3 p.m. today. Please confirm whether this is possible and whether there is an additional charge. My name is Margaret Whitfield, room 412.",check_out,
+"To the Alder Inn Front Desk,
+
+I am writing to confirm whether my car may remain in the hotel parking lot overnight. I will be attending my brother's wedding at the Alder Inn this Saturday and driving in from a nearby town. I plan to leave the car parked overnight and collect it the following morning.
+
+Please confirm whether overnight parking is permitted for wedding guests and whether any permit or registration is required. My name is Gerald Whitmore.
+
+Thank you,
+Gerald Whitmore",book_parking_space,
+"Hi, this is Alex Mercer in room 412. I'm here for the work conference and my car has a lot of tools in it. I'd rather not leave it out in the open lot. Can you set aside a spot for it, maybe in the garage or somewhere gated, until Friday? I can move it whenever works for you. Thanks.",book_parking_space,
+"Hello Mosswood Inn Front Desk,
+
+I’m writing about my upcoming reservation, confirmation MW-58214, under my name, Daniel Whitaker, for two adults arriving Friday, January 15, and checking out Sunday, January 17. I planned this as a quiet weekend with my brother, and I’m very much looking forward to it, but I’m a little worried because the total room charge is coming out higher than the cash budget I had set aside.
+
+Could you please let me know whether my rewards can be used to pay for part of the stay, even if they won’t cover the whole room charge? I’d like to understand how much of the balance could be paid with rewards, whether there is a minimum or maximum amount I can apply, and whether taxes or any other fees would still need to be paid separately in cash. If partial rewards payment is possible, do I need to redeem them before I arrive, or can the front desk apply them when I check in? And if there is a remaining cash balance, would I be able to pay that at check-in by debit card or cash?
+
+I’m sorry for all the questions; I just want to make sure I understand the options before the weekend gets any closer and I don’t want to risk anything going wrong with the reservation. Could you also confirm whether the reservation will stay secure while I look into this? Thank you very much for your help.
+
+Best regards,
+Daniel Whitaker",redeem_points,
+Hi there! Quick one — I'm standing in the hallway by room 208 and my key card just stopped working after dinner. Could you let me know the best way to reach your support team by phone or chat so I can get back in? Room's under Jamie. Thanks so much!,customer_service,
+"Hi there! I'm just checking in at the Sunward Inn with my little one, and it's a pretty warm night out there. Before we settle in, can you confirm whether the room includes air conditioning? Just want to make sure my toddler stays comfortable tonight! Thanks so much!",check_hotel_facilities,
+"hi. my red sketchbook was on the bench outside the courtyard. i went inside for tea and when i came back it was gone. can you check if anyone handed it in? if not can someone help me search around the bench area. im in room 214, name sam. thanks",,in_prompt
+found a blue scarf on the bench near the garden. couple in 309 said they lost one. can you tell them its at the front desk. i left it there for them. thanks,,not_in_prompt
+"Good morning,
+
+My name is Margaret Ellery, and I am part of the reading group booking for the farm stay from Friday 22 to Sunday 24 January 2027. I am writing before making any decision, as the dates have unfortunately come to clash with my exams.
+
+Could you kindly let me know the cancellation terms that apply to my place in the group booking, and how much money I would lose if I withdrew now? I would also be grateful to know whether there is any difference between cancelling today and waiting a little longer.
+
+I have not cancelled anything yet, and I have not yet told the organiser. Thank you for your help.
+
+Yours sincerely,
+Margaret Ellery",cancellation_fees,
+"hey, want to raise a formal grievance. yesterday around 3pm i was at the sink in my room and saw a staff member going through my open bag. i asked him what he was doing and he said he was only tidying up. i don't buy that, he was clearly going through my stuff.
+
+i went to the desk after and the manager there (think his name was marco?) just told me to keep my things locked and wouldn't give me the staff member's name. that's not ok. i want to know who went through my bag and why, and i want the manager's reply looked at too, cos telling a guest to lock up is not a real answer to a staff member searching their bag.
+
+please log this as a formal complaint and let me know what u find. thx.",file_complaint,
+"Subject: Reservation change — Margaret Ellison, confirmation OG-48217
+
+I have a reservation at Orchard Gate for Saturday, 10 April 2027, checking out Sunday, 11 April 2027, under the name Margaret Ellison, confirmation OG-48217. The wedding I am attending has been moved to Sunday, so I need to shift my stay by one day: arrival Sunday, 11 April, and departure Monday, 12 April.
+
+Please make this change and confirm it by return message. If the rate will change or a fee will apply, tell me before you process it.",change_hotel_reservation,
+"Hello, this is Maya Ellis — I have a two-week work stay booked at Lakeside Lodge and I’m hoping my small terrier, Pip, can stay with me in my room. Could you please let me know whether pets are allowed and if there are any pet fees or rules I should follow? Thank you!",bring_pets,
+I stayed in room 811 and believe I left my charger there. Please confirm whether anyone has found it. I also need the email address or chat option for your support team so I can follow up directly. Thank you. — Richard Halstead,customer_service,
+room 412. sink is covered in toothpaste and hair. get it cleaned and bring 3 extra pillows. friends are here at 6.,,in_prompt
+"Subject: Question about bringing a cat on my stay
+
+Dear Lodge Manager,
+
+I'm sorry to bother you with this, but I have a situation I'm really worrid about and I'm hoping you can help. My name is Carol Bennett and I have a reservation with you from December 27 to December 31. I'm taking care of my neighbor's cat, Tofu, while she is away that same week, and the person who was going to watch Tofu if I travel has fallen through. I really don't want to move Tofu to another sitter because she is very shy and gets upset easily, and honestly I think it would be less stressful for her to just come with me if that is at all possible.
+
+So my question is, can I bring Tofu to the lodge with me? She is an indoor cat, very quiet, and I would bring her own litter box and food. I would of course pay any pet fee and follow whatever rules you have. I just need to know if cats are allowed in the room, and if there are any restrictions I should know about.
+
+I know this is a lot to ask, especially over the holidays, so thank you for reading. Please let me know either way so I can make plans. I'm happy to call if that's easier.
+
+Thank you,
+Carol Bennett",bring_pets,
+"Hello,
+
+My name is Arthur Bennett, and I have a reservation at the Maple Court Inn for December 28 through December 30 under confirmation number MC-48217. I booked the room for a conference near the airport, but the conference has now shifted to a video call. Since I will not be traveling, I would like to cancel the booking and have it dropped.
+
+Could you please confirm the cancellation and let me know whether any charges apply? Thank you very much.",cancel_hotel_reservation,
+"hey, got a car with me. need a spot held for it the whole weekend, not just tonight. can you reserve one for me? room's under daniel mercer. just tell me where to park and that it'll still be mine tomorrow.",book_parking_space,
+"Hey, it's Maya Chen — I've got the farmhouse booked for our family reunion the weekend of June 18, but my brother's date just shifted and I'm thinking about cancelling the whole thing. Can you tell me what I'd still owe if I cancel now, including any cutoff dates or fees?",cancellation_fees,
+"I'm in town for a pottery class at the Kiln Studio and need a room for three nights, Dec 21 to 24. I'd like a place near the bus stop. Is there a discount for class attendees?",check_hotel_offers,
+hey linden inn. room 214. woke up burning up and shaking so hard i can barely stand. my phone's dead. who's on the night desk? need someone there now and the nearest 24h clinic or doctor. not later. now.,,not_in_prompt
+"Good morning, I hope this is the right place to ask—I have a reservation at the Royal Oak in Ashby under the name Michael Hartley (booking reference RO-482917), and I’m arriving today around 10:00, which I realise is several hours before the room is likely to be ready. The thing is, I’m meeting a friend for coffee nearby and I’ll have two heavy bags with me, and they’re already slowing me down more than I’d like, so I was wondering whether I could drop them at reception when I arrive and leave them somewhere secure until check-in later? Could you also tell me what time check-in is, whether there is a luggage room or similar, whether there’s any charge for storing bags, and whether I need to show my booking reference or ID when I drop them off? If there’s any chance the room might be ready earlier than the usual check-in time, I’d be very grateful to know, but I completely understand if that isn’t possible. Should I ring ahead before I arrive, or is it fine just to come to reception with the bags? Sorry to ask so many questions—I just want to make sure I’m not turning up with two cases at the wrong moment. Many thanks, Michael Hartley.",store_luggage,
+Hey! Me and my friend are eyeing a long weekend at Cedar Lane Lodge in early May—do you guys have a package that includes breakfast and a guided trail walk? Thanks!,check_hotel_offers,
+"hi, im looking to book a sit down dinner for 32 people at harbour view hotel next month for my parents 40th anniversery, mara and ted. we need a seperate private room, not the main restaurant, and cake at the end. ideally sat 16 jan around 6.30. can you let me know if the room is free, per head cost and menu options? also need a couple veggie options. im in a rush so please email or call back asap. thanks, josh",host_event,
+"Dear Sunflower Lodge Reservations,
+
+I hope you do not mind my messaging rather than calling straight away, but I found a small paper slip with a booking number on it for the Sunflower Lodge in Bath, and the dates are smudged, so I am a little anxious about getting it wrong. My name is Claire Whitfield, and the number on the slip looks like SL-27419. The dates look as though they might be 12–15 June, but they could possibly be 12–15 July, and I cannot make out the room type either—it might say twin or double. Could you please check whether SL-27419 is a live booking under my name and confirm the exact dates and the room for me? I plan to call the desk and read the number aloud so you can check it, but could you also tell me the best time to call and whether I should ask for reservations or reception? I am worried about misreading the smudged numbers, so I will be very happy to repeat the number slowly if that helps. Thank you very much for your patience.
+
+Kind regards,
+Claire Whitfield",check_hotel_reservation,
+"Hi front desk! Quick favor — I'm in room 214 and I've locked myself out on the balcony while watering the plants. The sliding door shut behind me, my friend Lena is asleep inside and not answering, and the doorbell is out of reach. Could someone come up and knock loudly on the room door to wake her, or help me get back in? I'm out here in my hoodie and it's a little chilly, so any help would be great! Thanks — Sam",,not_in_prompt
+"my dad just got out of the hospital and his dr says he shouldn't be alone his first week of recovery. he's about an hr away from me so i'd rather stay near him and visit during the day than drive back and forth every night.
+
+can u set me up for 4 nights, check in mon dec 21 and check out fri dec 25? quiet room if u have one, and is parking extra? i think ur pretty close to his place already.
+
+booking name is Alex Rivera. also what's the cancel policy if his dates shift?
+
+thx",book_hotel,
+"I've stayed at Alder and Oak Lodge every summer for the last ten years and have built up a sizable rewards balance. This year I'd like to know if my rewards can cover the entire bill instead of me paying the full amount. Is that possible, and what would I need to do? My reservation is under Alex Morgan.",redeem_points,
+"Hello Millbrook Lodge, this is Gerald, I’m one of the fellas with Arlo’s Roofing, we stayed with you for three nights, the whole crew did, and I’m trying to get the paperwork sorted for my boss Arlo. He wants one bill for the whole group, not seperate ones for each of us, just one reciept or invoise for all the crew, so he can settle up with the boys. Could you please make it out under Arlo’s Roofing and put our tax number on it, it’s 63-7580, that’s six three, seven five eight zero. I think I gave the front desk my name, Gerald, but I’m a little muddled on what all I gave them, sorry. We was there three nights, all of us from Arlo’s Roofing, and the boss wants the one bill under the buisness name with that tax number, 63-7580. If you need the room numbers or anything else, please just let me know and I’ll try to find them out. Thank you kindly, Gerald.",invoices,
+"Hi Rosewood team, this is Maya in Room 304—the road crew is jackhammering right under my window and I have a work call in ten minutes, so could you please help stop the noise or move me to a quieter room right away? Thank you!",,in_prompt
+"hi front desk!! this is lexi in room 412, my sister mira is staying down the hall in room 416 and i have to catch a cab in like five mins!! can you please tell her the dinner plan moved to seven instead of six? thank you so much!!",,not_in_prompt
+"Front Desk:
+
+I have a 5:30 a.m. train from Tern Street Station tomorrow, Monday, 21 December. Please arrange a driver from the Briarcliff Hotel to collect me at 4:40 a.m., or earlier if your drive-time estimate requires it, so I arrive with time to spare.
+
+I would like to confirm this tonight rather than look for a cab in the dark. My name is Margaret Ellison, Room 412. Please let me know the driver details and the cost.",shuttle_service,
+"I am staying in a private room at Rosewood Hostel and am traveling with my dog, Juno. Please confirm whether Juno is permitted to stay in my room. If there are any conditions, fees, or restrictions, tell me what they are.",bring_pets,
+"Hi, this is Karen Whitfield in room 412. Im sorry to bother you so late but I really dont know what else to do. The ice machine out in the hallway has been rattling against the wall for the last hour or so and its driving me crazy, every time it kicks on it makes this loud banging and I cant get to sleep at all. Its 11pm now and I have an early morning tomorrow so Im getting a bit worried about being exhausted, I didnt want to call the front desk if it was nothing but I dont think I can sleep through this. Is there any way someone could come take a look or maybe turn it off for the night, or if theres another room available I could move to, I would really appreciate it. Thank you so much and sorry again for the trouble.",,in_prompt
+"hey, im currently working at a café but larkspur hotel is way closer to my place so id love to move over. any opening on the morning team? i can bring my cv in whenever works for u. thx",,not_in_prompt
+"hi!! this is maya sterling, i'm staying with you guys this weekend for my cousin's wedding and i'm so excited!! quick question, i've got a pretty big rewards balance from all the trips i've taken over the years, and i was wondering if i could use some of it to cover part of my room total? like a partial payment or something? just let me know if that's possible and what info you need from me! thanks so much!!",redeem_points,
+"hi, my flights not till 8pm and the morning is just sitting there. im supposed to check out at 11 but can i keep the room till 4? happy to pay something extra if thats needed. room 412, sam. thanks",check_out,
+"just packing up and honestly kinda sad to leave. the quiet mornings on the porch + that hammock were exactly what i needed, and the outdoor shower was a whole vibe lol. thx for making it feel so easy. where do guests usually write about their stay — guestbook, google, somewhere else? i'd love to add a note. — sam",leave_review,
+"Hello, I have a five-night reservation at Rosewood Row under Alex Morgan, and my friend has hurt her knee and cannot use stairs. Could you please move us to a ground-floor room that we can enter without any steps?",change_hotel_reservation,
+"Hi Pinewick Inn! I'm Maya, and I'm hoping to book a quiet birthday dinner for my dad—he's turning 70—on Saturday around 6pm for six of us, including my 8-year-old nephew. Could you let me know what dishes your cooks are preparing at the moment, and whether you've got any drinks for children? I'd also love to sort out a cozy table if that's possible. Thanks so much!",host_event,
+"Hi there! Hope you're having a good morning! I'm Maya in room 412—I just woke up in your lovely city with a whole morning free and absolutely no plans. Could you suggest a couple of things worth seeing nearby, ideally within walking distance? And which taxi rank is the easiest one for me to walk to from the hotel? Thanks so much!",,in_prompt
+Hey there! Just checked in for a work trip and turns out my company's only covering two of my four nights — any chance I could put the other two on my rewards balance? I've got a decent stash of points and would love to use 'em.,redeem_points,
+"Subject: Reservation FG-48217 — Request to Release Two Nights
+
+Good morning,
+
+I hold a two-night reservation at the Foxglove Inn, arriving Tuesday, 22 December and departing Thursday, 24 December, under the name Margaret Ellison, confirmation FG-48217.
+
+My flight to Denver has been moved a day earlier, to 21 December, and the two nights I reserved no longer fit my schedule. I would like to release both nights and cancel the reservation in full.
+
+Please confirm the cancellation by return message and let me know whether any charge applies. If you are able to waive it given the change was made by the airline, I would appreciate it.
+
+Regards,
+Margaret Ellison
++1 303 555 0182",cancel_hotel_reservation,
+"Hello Beacon Lodge team, this is a somewhat anxious message from one of the Low Tide Four guys—we stayed with you while we played our two shows, and now our band treasurer is asking me for the bill for the whole stay, and I’m really hoping you can help me sort it out before I get another reminder! I need a proper receipt or invoice made out to Low Tide Four, and our tax number is 09-5326—could you please make sure that number appears correctly on it? I’m sorry, I don’t have the exact invoice number in front of me, but the booking was under Low Tide Four, and I believe the treasurer’s name is Marla Finch, so it could be emailed to marla@lowtidefour.com or sent to me here and I’ll forward it straight away. Could you also itemize the rooms and any extras, and let me know if the receipt will show the two show nights separately or as one stay? If you need anything else from me—like a billing address or confirmation of who paid—please just tell me, and thank you so much for your patience, I really appreciate it.",invoices,
+"Hello, this is Nora Whitfield—I have a reservation with you under my name, confirmation QH-482917, and I’m arriving on the 8:15 a.m. train on Sunday. My little brother’s graduation is at 1:00 p.m., and I’m a bit anxious about the timing. Could you please let Owen at the entrance know I’ll be arriving around 8:30–8:45 and ask whether it might be possible to get into my room and get my keys early enough to change and be on my way by about 11:30? If the room isn’t ready that early, could I at least leave my bag and get a key, and is there somewhere I could change? Could you also tell me who I should speak to if Owen isn’t at the entrance when I arrive, and whether I should call ahead? I’d be very grateful for any guidance—thank you so much.",check_in,
+"Hi, this is Linda Carter in cabin 12 at Pinecrest. Ive been shivvering under the blankets for hours and I cant seem to get warm, and now my lips are going numb and my head is pounding really bad. Im getting worried and I dont think I can walk up the path to the main office by myself. Could someone please come down and check on me or call for medical help? I know the host in the office is always kind, so Im hoping someone can send help soon.",,not_in_prompt
+"Hi there! I just got back from a long hike on the Hollowoak trail and my legs are done for the day, so could I please have a bowl of chili and a ginger ale sent up to Cabin 12? That would be wonderful, thank you so much!",,in_prompt
+"Hello, my name is Margaret Doyle and Ive just finished a hospitality course at Northside College. I was hoping to ask if the manager has a minute to talk about work, as Id really like to get my first job here at the Harbour View Hotel. I know I dont have much experience yet and Im quite nervous about asking, but I worked hard on the course and Im very willing to learn and take on shifts whenever needed. Is there any chance the manager could spare a few minutes today, or let me know wether there is a better time to come back? Thank you for your time, Margaret Doyle.",,not_in_prompt
+"I stayed at your Cedar Court Hotel in Denver on May 12 and 13, two nights, and now my boss at Northstar Tile wants PROOF I was actually there for the trade show so my travel days get approved. Apparently my word isn't good enough anymore.
+
+Please send me a letter confirming my stay: check-in May 12, check-out May 14, under the name Harold Plimpton, reservation #CC-88417. A simple statement on hotel letterhead with the dates and my name is plenty. I don't need a glowing review of my personality, just the facts.
+
+Email it to hplimpton@northstartile.com or send it to the address on file. Sooner would be better — I've got a pile of paperwork and exactly zero patience left.",check_hotel_reservation,
+"Hello, I’m writing because I’m getting in very late after a really long trip and I’m quite worried about where to sleep tonight. My cousin was going to let me stay in her spare room, but she just had a new baby and the room is full now, so that plan fell apart. Could you please hold a room for me for three nights, starting tonight, so I can get some sleep and recover before I move on? My flight lands around 11:40pm and I’ll come straight there, so I’d be very grateful if you could keep the room for a late check-in. My name is Marianne Kowalski and I can call ahead or pay a deposit if you need one. Sorry for the short notice, I’m just very tired and anxious about arriving so late. Thank you, Marianne",book_hotel,
+"Hello Priya,
+
+I am arriving at 7 a.m. on the night train and have a meeting at 9 a.m. Could you please let me into my room and hand over the keys when I arrive? Please let me know if this is possible. My reservation is under James Whitfield.
+
+Thank you,
+James Whitfield",check_in,
+"Hello, this is Doris Whitfield, I'm staying with you for my neice's wedding, I think I'm in room 118, I'd have to check the card. I'm a little flustered about something and I hope you can help me. My cat Nori is with me, well she's not with me right now, she's at home, but my cat sitter had to leave town suddenly, her sister took sick, and I don't have anyone else to watch Nori. She needs her medecine twice a day, morning and night, and I don't want to miss giving it to her. So I wanted to ask, very politely, if Nori could stay in my room with me while I'm there for the wedding. She is a quiet cat, she mostly sleeps, she would stay in her carrier when I go out, and I would keep the room tidy and pay any pet fee you have, of course. I just don't know what else to do and I didn't want to just bring her without asking. Could you please let me know if that is alright? Thank you very much, and sorry if I'm rambling a bit. Doris Whitfield",bring_pets,
+"hi! this is room 412, we got back super late from a wedding and tomas is still asleep lol. i know checkout is at 11 and the room is promised to someone else, but is there any way we could keep it until 1 p.m.? we're driving home after and could really use the extra sleep! thank you so much!",check_out,
+hi. friend recommended linden house inn. what's the normal rate for one room for 2 nights in april? say april 17-19. thanks,check_hotel_prices,
+"landing at quillfeather at 2:10pm today from bramblewick, staying at the dovetail inn. bad knee so i can't manage my bags alone — can u send a car to the airport? under elliot parker, flight bw 482. thx",shuttle_service,
+"To whoever's at the front desk —
+
+Stayed three nights in Room 4, checking out today, and I need you to point me somewhere. Where do guests normally go to write about their stays? Because I've got THINGS TO SAY, and for once they're not complaints.
+
+The room was spotless — I looked, believe me, I'm the type who looks. Bed was soft enough that my back stopped arguing with me for the first time in years. And the bread in the morning was still WARM. I don't know who's baking it, but tell them I said so and tell them I meant it, which is not something I say often.
+
+So where do I put this? Some website? A book on the counter? A guest ledger? Just point me at it and I'll fill it in. I'm not much for typing on a phone but I'll manage, and I'd rather people hear it from a guest than from some glossy brochure.
+
+One complaint, since I'm not a saint: the hallway carpet ate my slipper for about a minute. I'll let it go. THIS ONCE.
+
+— Harold P., Room 4",leave_review,
+"hi! this is jordan, i just started a new job in riverton and my apartment isn't ready yet, so i need a place for about two weeks starting jan 4. do you offer a longer-stay discount? i'd love to book with you if so! thanks!!",check_hotel_offers,
+"just set my phone down on the lobby table while signing that form for mara and when i turned back it was gone. battery was already low so it might be dead by now, but can u guys help me look for it asap? it's a black iphone in a clear case with a cracked corner. i'm alex, room 412. thx",,in_prompt
+"Dear Reservations Manager,
+
+I am writing about our hiking group’s bunkhouse booking for August under the name Helen Marsh, booking reference BH-4827. My knee surgery has been moved forward, so I expect to withdraw from the trip. Before I cancel, please confirm in writing exactly what portion of the payment already made is at risk, what cancellation deadline applies, and whether the booking can be transferred to another member of my group or to a substitute guest. Please also confirm whether any refund or credit is available on medical grounds and what documentation you require. I would appreciate a response today so I can make a decision without further delay.
+
+Helen Marsh",cancellation_fees,
+"To the Manager,
+
+I'm writing to file a formal grievance about Room 412, which I checked into on 18 December under the name Harold Finch. The shower has black mold running along the grout and sealant, and the lock on the bathroom door is broken. Neither is a cosmetic issue. One is a health hazard, the other means I can't secure a door in a room I'm PAYING for.
+
+I reported both to your housekeeper, Maria, on the morning of the 19th. Her response was that it had been like that for WEEKS. Weeks. So I'd like to congratulate your maintenance team on its impressive commitment to doing absolutely nothing. I also enjoy how the ""report it and we'll handle it"" speech at check-in turned out to be pure fiction.
+
+I want this recorded as a formal grievance: unsafe, unsanitary conditions and a failure to act. I expect the mold treated, the lock repaired, and a written response from management. I'd also like to discuss a refund for the nights affected, since the room wasn't fit for the rate I was charged.
+
+I'll be following up in person if I don't hear back today.
+
+Harold Finch, Room 412",file_complaint,
+"Hi Cedar House! This is Maya Thompson — I booked two rooms for the weekend of January 15–17 for my daughter's choir trip to Springfield. Unfortunately the trip's been postponed, so I need to cancel both rooms. Could you confirm the cancellation and let me know if there's anything I need to do on my end? Thanks so much, and hopefully we'll be back another time!",cancel_hotel_reservation,
+"Hi there! I stayed at Pinecrest Lodge back in October for my cousin's wedding and I honestly haven't stopped talking about it since. The room was spotless, the courtyard was perfect for the reception, and Maria at the front desk was so sweet every single time we passed through. I've been telling friends and coworkers they should stay there, but I'd love to put it in writing somewhere that actually helps future travelers find you. Where do you usually send guests who want to leave a review? Google, TripAdvisor, your own website, somewhere else? Just point me to the right spot and I'll happily share the whole glowing rundown!",leave_review,
+"Dear Harbor View Hotel,
+
+My name is Harold Pemberton and I am writing about my reservaton, I think it was for December 18th, maybe the 19th, I get a little mixed up with the dates sometimes. I am 72 now so please excuse me if I ramble a bit.
+
+When I arrived at Harbor View, the room I had rented was already occuppied. There was somebody else in it, or at least that is what I was told, and I could not use the room at all. I paid $150 for that room, one hundred and fifty dollars, and I never got to use it. Not even for one night. I had to go and find a diffrent place to stay, which was very upsetting and I was tired from the travel. So I paid the $150 to you and then I had to pay again somewhere else, which I did not expect.
+
+I have the reciept for the $150, or I think I do, I can look for it if you need it. I am not very good with the emails but my daughter can help me send it if you want. I just would like to ask if you could please give me a refnd for the $150, since I never got to stay in the room. I am sorry to bother you about this, I know you are busy, especially near the holidays, but I am a little confused about it all and I would be very grateful for your help.
+
+Please let me know what I should do. Thank you very much for your time.
+
+Kind regards,
+Harold Pemberton",get_refund,
+"Hello, this is Arthur Bennett in room 312. I just stepped off the elevator on the third floor and saw a man in a gray hoodie trying the handles of several room doors. He glanced at me and then walked quickly toward the stairwell. I felt uneasy and wanted to let the front desk know right away. Could you please have someone look into it? Thank you.",,not_in_prompt
+"Subject: Room reservation for six nights
+
+Dear Reception Team,
+
+I have just relocated to the city for a short work assignment and have not yet secured accommodation. Could you please arrange a room for me for six nights, checking in this evening, 20 December, and checking out on the morning of 26 December?
+
+A quiet room with a desk would be ideal. I expect to arrive late this evening, so late check-in would be appreciated. Please confirm availability and the nightly rate, and let me know whether a company invoice can be provided at checkout.
+
+Kind regards,
+James Whitfield",book_hotel,
+"This is David Marchetti in room 312. I arrived a short while ago after driving since dawn and have a sore throat, so I would rather not go back out. Could you send up a hot soup and a pot of tea, please? I am on the third floor. Charge both to the room. Thank you.",,in_prompt
+"To the management at Pine Lake:
+
+I paid a $120 deposit for a cabin booking. The owner cancelled the trip one week before the scheduled date, and the deposit has not been returned. Please refund the $120 to the card used for payment, or confirm when it will be issued.
+
+Regards,
+David Harmon",get_refund,
+"Hey, just got to the lobby and the front desk is empty. how do i call support so someone can help me get into room 122? thx",customer_service,
+hi. my train gets into harrowmere station at 6:15am. blue finch is 20 mins by cab and i'm not sorting a taxi that early. can someone from the hotel meet me at the station? dan marsh,shuttle_service,
+"hi! this is room 12 at the cobblefen motor court, sorry to bother you this late! the kids are finally asleep in the next bed so i really cant leave the room. any chance someone could bring up a pot of coffee and two muffins? plain ones are fine, whatever you got! just a quiet knock would be great so we dont wake them up. thank you so much!!",,in_prompt
+I'm in Room 8. The wifi won't connect on my laptop or my phone. Both just keep spinning when I try to join the guest network. Can someone help? I just need to send a quick message home. Thanks.,,in_prompt
+"Hi Cora, hope you dont mind me messaging, I'm a bit worried about our arrival timing and wondered if you could help. My train gets into Ashford at 9:30 in the morning on the 22nd, and I had hoped to freshen up before lunch with my aunt, who I havent seen in a long while. I was wondering if it might be possible to have the green room and the keys that early, even if its just to drop my bag and freshen up, as I know normal check in is much later. I completely understand if the room isnt ready, but if there is any way to arrange it I would be very grateful. My booking is under the name Brenda Hollis, and I can come straight to reception when I arrive. Sorry for the bother and thank you, Brenda",check_in,
+"Hi Maple Court team! Quick change to my booking — I'm currently down for two nights starting this Friday, but my sister's wedding has moved to Saturday, so I'd love to shift my arrival to Saturday and still stay two nights, checking out Monday. Is that doable without messing up my rate? Happy to sort out any difference, just let me know! Thanks a bunch — Alex Morgan",change_hotel_reservation,
+"hey, i stayed with u for the trade show in leeds and paid for the room with my bakery’s shop card. can u send a receipt/invoice made out to Tilda’s Crumb with our tax number on it? VAT no: GB 482 9173 65. my bookkeeper needs it to log the trip. thx",invoices,
+Good morning. I am staying at Willow House this weekend as a guest and treating my friend Bea to celebrate her graduation. I am writing to confirm the details of our package. Does the package include two meals and a bottle of cider? Please confirm exactly what is included and whether any supplement is payable. Thank you.,check_hotel_offers,
+"hi, im at cobble hill lodge in room 214 with my two kids for school break. the room total is really stretching my budget and i have a bunch of loyalty rewards saved up — can those cover part or all of the bill? how do i apply them before checkout? thanks",redeem_points,
+me and my friend Mara are getting to the Harborview around 10am and our room won't be ready yet. can we leave our 2 bags at the front desk and pick them up this afternoon? reservation's under Alex Rivera. thx,store_luggage,
+"woke up w a rash spreading up my arm and a fever that won't break. im in room 4, name's alex. mrs hale is down the hall but dont wanna knock this late or wander out alone like this. can someone come check on me or send help? thx",,not_in_prompt
+"Hi, this is Daniel in room 414 on the fourth floor, I need to report something that just happened and Im a bit worried. I was coming back from the ice machine and saw a person in a bright red jacket standing at the door across from mine, room 413, and they were leaning in and looking through the peephole even though I know thats not their room because I saw them come out of the stairwell by themselves. Then they moved on to the next door down the hall and kept looking up and down the hallway like they were checking if anyone was watching. I dont know if theyre a guest or not but they didnt seem to have a key or anything and I dont want them trying another door before someone gets up here. Can you please send a staff member or security to the fourth floor right away, and maybe dont let them know it was me who called? Thank you.",,not_in_prompt
+"Good morning,
+
+My name is Arthur Pendleton, and I play for a local five-a-side team. We have just won our local cup, and I would like to bring all fourteen players and their partners to the Larkspur Hotel for a celebration dinner on Saturday 26 December. That would be twenty-eight of us in total.
+
+Could you please let me know whether you have a private dining room available that evening, and whether you offer a set menu or buffet for a group of this size? A few of our party have dietary requirements, so I would be grateful if you could send me some menu details.
+
+Please also let me know what deposit you would require to secure the booking.
+
+Kind regards,
+Arthur Pendleton",host_event,
+"Hello there, this is the front desk I hope, yes, this is Margaret Ellery in room 412, or maybe 421, I get those two mixed up, the one with the blue cardigan on the chair anyway. Now I have a bit of a pickle, you see. I promised my friend Tessa, Tessa Bright, that I would meet her by the pool today, the swimming pool, downstairs, the one near the towels, but my train leaves early, very early, it's the morning train, and I won't be able to, I'm so sorry about it. Could you please tell her for me? If she comes asking, tell her Margaret had to go for the train and I will be back on Thursday, Thursday, yes, back Thursday so we can meet by the pool then, any time she likes, and tell her I'm very sorry and I didn't forget her, it's just the train. Thursday. Thank you kindly, you're very good. Margaret Ellery, room 412, or 421, one of those.",,not_in_prompt
+"hey, quick q — does the hotel have a pool and gym? wanted to swim tmr morning before the family dinner stuff. thx",check_hotel_facilities,
+"quick favor – my bus gets in at noon and my cousin’s wedding starts at 4, so i’ve got nowhere to change. any chance tomas could let me into my room and grab the keys a few hrs before normal check-in? would really save me. thx",check_in,
+"Hi, I'm in Room 8. Can you tell me if the room has air conditioning? Also wondering if there's a kettle for tea. It's pretty hot today. Thanks.",check_hotel_facilities,
+"hi, im having lunch with tomas at cedarwick house tomorrow and im not sure what the kitchen makes. could you send me the list of dishes and drinks availble at noon? thanks",check_menu,
+"Good afternoon. I am staying in room 412, and I have just called Kestrel Mobile about a charge on my bill that I do not recognise. Their recorded voice keeps looping through the options and will not let me explain what happened. Could you please help me reach a real person who can look at my account? Thank you.",human_agent,
+"Good morning,
+
+I wanted to tell you how much I enjoyed my stay at the Clover Inn. The harbor lights from my balcony were the best part of my trip, and I would love to share a few happy words about them. Is there a spot online—a guest book, review page, or social media page—where happy guests post their stories?
+
+Thank you for a lovely visit.",leave_review,
+"hi, im checking out friday morning but my flights not till late that night. can i leave my bags with you for the day so i can wander the old town hands free? thanks",store_luggage,
+"Hi there, this is Greg Halloran, I have a reservation at Harbor View Lodge for this Saturday under Halloran, confirmation HV-48217, it was supposed to be a quiet anniversary weekend for me and my wife Dana. She came down with the flu yesterday, fever and body aches, and the doctor said she needs to stay home and rest, so I really dont think we can make it. I hate to do this but I'd rather let the room go than drag her out there or bring sickness into the lodge. Is there any way you could cancel the Saturday booking without the late fee, or maybe move it to a later date if that's easier for you? I booked the anniversary package with the sparkling wine too, so I'm kinda worried about what that means for the charges. Please let me know what you can do, and thanks for understanding.",cancel_hotel_reservation,
+hi. flight gets in just after midnight tonight. buses stop before then. can you sort me a room for one night so i can sleep and start fresh in the morning. name is dan reeves. landing around 12:50am. need late check in. how late can i get in. thanks,book_hotel,
+"Hello, this is Maya Chen. My bill from the Blue Door Inn shows two room charges for the same night, though I only stayed once, so could you please return the extra $95?",get_refund,
+"hey, what's the normal cost for one room for one night? my teammate priya's getting married in glenwood and i'm trying to figure out if i can afford to come down for the party, probably a sat night in jan. just one room, one person. thx",check_hotel_prices,
+Good evening. I left a green jacket on the chair by the fireplace earlier this afternoon after speaking with Theo. It is no longer there. Could you please have the staff check the area and ask whether anyone has turned it in? I am in room 412 and can be reached at extension 412. Thank you. — James Whitfield,,in_prompt
+"hi!! this is mia thompson, i put a deposit down on the mountain lodge for new year's eve (dec 31) and i'm so excited about it but my sister just told me her wedding is the same night!! before i call it off, can you send me the cancellation rules and tell me how much of my deposit i would lose if i cancel now? thanks so much!!",cancellation_fees,
+"To the front desk at the Saffron Door Inn:
+
+This is Harold Pemberton, room 214. My friend Nora arranged this room as a birthday gift, which was generous of her. The breakfast and the extra night, however, are apparently on MY tab, so I’d like to know whether my loyalty rewards can cover those charges before somebody cheerfully runs my card.
+
+I’ve stayed here enough times that those points ought to be good for SOMETHING besides a polite nod. Can you apply them to the breakfast and the additional night? If not, tell me exactly what they will cover and what I’ll be billed for. And please don’t make me explain this to three different people at checkout.
+
+Thanks,
+Harold Pemberton",redeem_points,
+"hi. im at harbor view inn, room 412, name jordan lee. my accountant dana sato said keep every receipt from the work trip. can you send me a bill that shows my company sato design and tax number 27-6641? itemized if you can. thanks.",invoices,
+"Hello Pine & Plait, I hope you can help me. I booked a room for one guest, reservation P&P-48217, from 27 to 30 December under the name Elaine Porter, but my cousin Denise will now be staying with me for the whole time. I didnt realise when I booked that she woudl be able to come, and now I am worried the booking is only for one person and that she wont be allowed in or that there will be a problem at check in. Could you please add her to my booking as a second guest, and let me know if there is any extra charge or if the room needs to be changed for two people? I am sorry for the late notice and any trouble this causes, I just want to make sure everything is correct before we travel. Thank you very much, Elaine Porter",change_hotel_reservation,
+"hi, room 412. my phone charger died so no alarm. can the desk call my room at 5:00? need to catch the 6:15 train to bramwell. thanks",,in_prompt
+"Subject: Formal grievance – leak in room 412 and poor response from front desk
+
+Hi there,
+
+I'm writing to file a formal grievance about a leak in my room, 412, and the response I got from your front desk last night. I'm usually pretty easygoing, but this one really needs to be on record!
+
+The room above mine had a leak, and brown water dripped onto my bed all night. It soaked the bedding and made the room unpleasant to sleep in. I took photos and showed them to the clerk on duty, Marcus, this morning. His response was basically that the building is old and then he handed me a towel. No offer to move me, no maintenance call, no apology that felt like one, and no real solution!
+
+I'd like this treated as a formal complaint. Please confirm the leak has been reported and fixed, and let me know what you're doing about the room, the bedding, and the poor response I received. I'd also like to discuss compensation for the night, since I paid to sleep in a room that wasn't fit for it.
+
+Could a manager get back to me about this? I'd appreciate a proper response, not just another towel!
+
+Thanks,
+Jess Morgan
+Room 412",file_complaint,
+"Hello, I hope someone can help me with this, I am staying with my nephew who is 11 and he has a serious nut allergy, not just a preference, so I have to be really careful about what he eats. We were planning to come to Alder Court for dinner and I am quite worried about the menu, could you please tell me which dishes are safe for him and whether the kitchen can confirm there is no nuts or nut oil or cross contamination in the dishes? Also, what drinks does the kitchen have, like juices or soft drinks or anything else, because I want to know what he can have with his meal. If it helps to know, his name is Leo and we are arriving this evening around 7, so any advice you can give me before then would be really appreciated, thank you very much.",check_menu,
+"Subject: Invoice request – Pellow Audio Ltd
+
+Dear Wren House,
+
+I stayed at the hotel recently while visiting my sister in Bath. My employer will cover the stay provided the paperwork names the company. Please could you issue an amended bill or invoice for my stay showing Pellow Audio Ltd and tax number 55-0831.
+
+Please send it to me by email as a PDF. If you need my reservation details or any further information, let me know.
+
+Kind regards,
+Daniel Mercer",invoices,
+hi. need to book a birthday party for my daughter poppy. she turns 8 in april. 18 kids. want a magic show and a big table for cake. what dates do you have in april and what does it cost. do you sort the magician or do i. reply asap.,host_event,
+"hi, im lookin at a solo writing break in clearwater. need a plain room for three nights, one person. whats the normal nightly rate for one room? not lookin for anything fancy, just quiet. maybe jan 12 to 15. thanks, sam",check_hotel_prices,
+"Hello there, this is Walter Finch, I'm staying in suite 12 at the Harbor View, yes suite 12. I'm sorry to bother you, but the smoke alarm in the kitchinette is making a chirping noise, a little beep every thirty seconds or so, maybe twenty seconds, I'm not sure. It's been going on for a while and I just want to sit on the couch and read my book in peace, I'm 72 and I can't reach up to it and I don't want to fool with it. Could someone please come take a look or put a new battery in it? I think maybe it's the battery, I don't know. I'm in suite 12, the kitchinette is right there by the sitting room. Sorry again, thank you very much. Walter Finch.",,in_prompt
+"Hello, this is Jamie Walsh in room 412. Northline Tiles paid for my room, so could you please send me a copy of the receipt with the company name and tax number 19-4472 shown clearly? Thank you so much.",invoices,
+"Good evening. This is Arthur Benning, room 412. Ten years with my partner on Friday, and I'd like ONE decent meal without phoning around like some sort of detective. So: please book a WINDOW table at the Orchard Room for Friday at eight. Two of us. It's an anniversary, so if they can manage a small something without turning it into a Broadway production, that would be lovely. Confirm it back to me, please — I'm old, not psychic.",,in_prompt
+"Hello, I’m afraid our family reunion at Pinehurst has been called off, so I’d like to cancel my four-night guesthouse booking as soon as possible. My name is Daniel Mercer, and the booking is for the 24th of December—please let me know if you need any further details.",cancel_hotel_reservation,
+"Hi, this is Alex—my brother and I are staying at Pine Lodge for our cousin’s wedding, and our budget is tighter than expected. Would you offer any discount if we stay three nights and skip the daily cleaning?",check_hotel_offers,
+"I’m at the Harbor View visiting my aunt Phyllis in room 214, and I’m driving my own car. Can your lot keep it there for the afternoon while I’m with her, or am I supposed to circle the block like a vulture? If there’s a fee, a permit, or some parking pass I need, tell me NOW instead of springing it on me later. I’d rather not come back to find it towed because nobody bothered to mention the rules. — Frank Delaney",book_parking_space,
+"Hi there, I just wanted to say thank you again for such a lovely anniversary weekend at the Marlow Arms. The fire in the lobby was so cozy and the cake you brought up at nine was such a sweet surprise, my husband Ray and me both really appreciated it. I wasnt sure where I should share my thanks so other people can find the place — is there a review site or guestbook you'd prefer? I dont want to post it in the wrong spot and have it get lost. Thank you again, Denise",leave_review,
+"room 315. knocked a glass of juice onto the desk lamp, it's wet and i don't want it getting worse. what's the phone number or email for support? send it asap.",customer_service,
+"heads up - just saw a guy in the lobby with a big backpack ask a kid for their room number, then he walked off fast when the parent came over. he also seems to be watching which elevator buttons people press. maybe have someone keep an eye on him? thx",,not_in_prompt
+"This is Harold Perkins. I booked a two-night stay at the Willow Inn for my cousin's wedding, reservation #WI-48217, checking in December 26. The wedding has now been moved to next month, so I need that reservation called off and those dates freed up. I'd appreciate a confirmation that it's canceled and that I won't be charged for rooms I'm not using. I'm grumpy about the wedding shuffle, not at you folks, but I'd like this handled without a lot of runaround. Thanks.",cancel_hotel_reservation,
+"Dear Kingsley Hotel,
+
+I am organising a quiz night to raise money for the village hall roof fund. We would like to hire a room for 60 people on a Saturday evening, with a simple supper served halfway through the event.
+
+Please could you let me know whether you have a suitable room available in February or March, what the hire charge would be, and what supper options you can offer for a group of this size. We would also welcome details of any AV equipment available and any accessibility considerations.
+
+Kind regards,
+Helen Marsh
+Village Hall Roof Fund Committee",host_event,
+"My back has been tight all week, and the hot springs are right across the square. Could you book me a deep-tissue treatment at the Larkspur Spa tomorrow after breakfast, around 10:30? I'm in room 214 under Jordan Ellis. Please confirm whatever time they have open.",,in_prompt
+"The clinic's automated line keeps looping. I press every number and none of them gets me to the nurse's desk. Can someone at the front desk help me reach a real person there? I just need to know if my test results are ready. My name is Sam Rivera, room 412.",,not_in_prompt
+"Hey Alder Street Inn folks, I stayed with you for three nights in April (the 14th–17th) under Jules Mercer, and my manager at Larkspur Studio is auditing travel records — could you send over a short letter confirming those dates for the audit? Thanks a ton!",check_hotel_reservation,
+"hey hotel, quick q before i head out. marta at the front desk was amazing - she remembered my name, my dog biscuit, and that i drink my coffee black. honestly made a stressful trip way better. where do guests usually post this kinda thing? i wanna give her a propper public shoutout. thanks, jordan room 412",leave_review,
+Hi there! I'm planning a quiet weekend in Ashgrove with my partner and wanted to check the usual nightly rate for one room on Friday and Saturday. Could you let me know how much that would come to? Thanks so much! — Sam,check_hotel_prices,
+"Good evening,
+
+I am stopping at the Quill Hotel for one night on my way home and would like to ask whether the front desk could hold a parking spot for my car this evening. I would prefer not to have to move it in the morning before I set off again. My name is Arthur Bennett, and I will be checking in later tonight.
+
+Thank you very much.",book_parking_space,
+"Hey there—just got back to room 214 and the AC is blowing straight warm air, so it's a bit of a sauna in here. I called the front desk to get someone out, but could you make sure it's fixed before bedtime?",,in_prompt
+"Hey night desk, it's Maya in 412—my key card's decided not to work and I'm juggling two grocery bags up here, so could someone come unlock the door before my arms give out? Phone's dead and the baby monitor's gone quiet inside, so a quick rescue would be amazing.",,not_in_prompt
+"Hello there, this is Mrs. Dorothy Pemberton, I am so sorry to bother you this late. My train is running late, very late indeed, the 6:15 I think it was, or maybe the 6:20, and the rain is coming down something awful out here. I have not had a bite since lunch, not a thing, and my stomach is quite empty. Could you please ask the night clerk to send up a turkey sandwitch and a cup of cocoa to my room, if it is not too much trouble. Just the sandwich and the cocoa, that would be lovely. I am a little confused about what time I will get in but I wanted to ask ahead. Thank you kindly, Mrs. Pemberton",,in_prompt
+"Good morning,
+
+This is Margaret Ellison in room 214. Our anniversary stay has been lovely, but the bill for our four nights is higher than we had planned. Could you please tell me whether my rewards points can be applied toward part of the balance, and how many points I have available?
+
+Thank you very much.
+
+Margaret Ellison",redeem_points,
+"hi. i have 4 nights booked at harbor light cottages aug 9-13 under dave miller. new job starts that week and i cant get away. can i move the whole stay to the following week, aug 16-20? same room if possible. let me know if thats ok or if theres a price difference. thanks. dave",change_hotel_reservation,
+"room 412. lost my map at wren street market, got a bag of peaches and no directions. send a taxi for the riverfront. and give me one thing worth seeing on the way, quick. not in the mood to wander.",,in_prompt
+"Just got in after a LONG drive and tried to take a shower in Room 114. Turned the handle and got a thin trickle of COLD water. That's it. Not a shower — a leak with delusions of grandeur. I've seen stronger drips from a bad faucet. Please FIX THIS tonight or tell me where the actual hot water is hiding. I'm 64 and not in the mood to bathe with a teaspoon. — Harold M., Room 114",,in_prompt
+"To the Lobby Desk at Maple Street Stay,
+
+I am expecting a prescription refill delivery from Crestview Pharmacy this afternoon. I will be attending my son's school play and will not be in my room when it arrives. Please have the lobby desk watch for the delivery and make certain that it reaches room 308 without delay.
+
+Thank you,
+Lena Ortiz
+Room 308",,not_in_prompt
+"Front desk — this is Walter in 507. I stepped into the hallway to grab a towel off the cart and the door clicked shut behind me. Phone and key card are sitting on the desk inside, and Mara is waiting in the room. So I’m now LOCKED OUT in the corridor. Send someone up with a key, please, before I spend the afternoon glaring at the door like a fool.",,not_in_prompt
+"booked a king for 3 nights, now here with my brother. need two separate beds. switch me to a room with two twins. name: dan mercer",change_hotel_reservation,
+"Subject: Cancellation — reservation under Harold Bennett, weekend of January 15–17
+
+I booked a weekend at your mill for my parents’ anniversary, and my father has just informed me they can’t travel. So the whole plan is off. I’d like to cancel the reservation under Harold Bennett for January 15–17 and get a straight answer: do I lose the ENTIRE amount, or only part of it? If there are fees or a deposit kept, tell me exactly how much and what the cancellation terms are. I’d rather hear the bad news now than find out later. Please confirm by email.",cancel_hotel_reservation,
+"Hi, I'm arriving at nine in the morning but my lunch with Mina isn't until twelve. Could I drop my bag off and get the room and keys by nine fifteen? I'd like to put my bag away and freshen up first. Please let me know if that's possible. Thanks.",check_in,
+came in earlier with a printed cv for the weekend desk helper thing. manager wasn't there. can i just leave it at the front desk or what. name's marcus reed. tell me who to give it to.,,not_in_prompt
+"Hello, I’m Claire from the Maple Street Neighbourhood Watch, and we’d love to hold our December meeting over dinner at the Beacon Hotel instead of the community centre. Could you let me know if you can seat 16 of us on the evening of Saturday 26 December and what dinner options you’d recommend?",host_event,
+"Hi, this is Diane Harper in room 507, and Im really worried because the air conditioning is blowing warm air and I cant get to sleep. Ive tried adjusting teh thermostat a couple times but its still not cooling, and I have an early morning tomorrow so Im kind of panicking. Could you tell me the quickest way to contact the hotels support team by chat? Is there a chat button in the app or on the website, and if so where do I find it? Sorry for the messy message, Im just very tired and need help as soon as possible.",customer_service,
+"Hey there, Callum here — my printout for Lakeview House only shows Windermere and no dates. Could you confirm the dates I'm booked for and which room I'm due to have?",check_hotel_reservation,
+hi. trying to get a message to nora in room 218. whats the best email for your support team? want to send it there so someone can help. thanks,customer_service,
+"hey, confirm my booking before i leave. should be under alex mercer for friday and saturday, 2 nights. is that what you have?",check_hotel_reservation,
+"hi its alex mercer, i booked at the copper kettle for fri 12 to sun 14 feb under my name. can u pls confirm thats the right weekend and its the room with the windw seat? need to be sure, planning something important. thanks",check_hotel_reservation,
+"hi cedar lodge!! this is alex morgan, i had a booking for dec 18 to dec 20, confirmation #cl-48217. my company paid $310 for the two nights, but we had to cancel because of a family emergency. i know you got the $310 and it hasn't been sent back yet. could you please send the refund as soon as you can? thank you so much!!",get_refund,
+"Dear Lobby Desk, hello, this is Mr Albert Finch, I am in Room 214 I think it is, the one with the window looking on the street, yes. I am a bit confused about the times, you see, my train to Bristol goes at 4.40 in the afternoon, the 4.40, and I was told the room is promised to someone else at noon, at 12 o'clock. I wonder, could I please keep the room a little longer, only until 2 pm, just till two o'clock, so I have somewhere to sit with my bag before I go for the train? I know noon is the usual time and someone else is coming, I dont want to be a bother, but if it is at all possible to stay till 2 pm, 2 o'clock, I would be very grateful, and of course I can pay a bit more if that is how it works. Sorry if I have got the room number wrong, I think it is 214. Thank you very much, Albert Finch.",check_out,
+"Good afternoon. I am hosting a small family gathering of ten at Maple Quay and want to make sure everyone is well fed. Could you please tell me which dishes the kitchen prepares for groups, and which drinks are included with them? Kind regards, Daniel Hart.",check_menu,
+"I paid $240 up front for two nights at the Willow Inn. Then the owner called to say the place is closed for repairs. I never got a room. Please put the $240 back on my card. My name is Sam Rivera, booking was for Dec 26 to 28. Let me know when the refund goes through.",get_refund,
+"Good morning,
+
+I am staying in room 412 and have a late flight this afternoon after a family lunch. As the room is needed for a new guest at noon, I wondered whether it might be possible to keep it until 2 p.m. so that I can change my clothes before the taxi arrives. I would of course be happy to pay any extra charge for this, or to move to another room if that is easier for you.
+
+With thanks and kind regards,
+Margaret Ellison",check_out,
+"Good morning. This is room 214. I woke up with a high fever and chills, and my legs are too weak to get out of bed. I feel very ill. Please send a doctor to my room as soon as possible. Thank you.",,not_in_prompt
+"Hey there! Had a bit of a rough week here with the cold shower and the wifi constantly dropping, and I'd love to give other travelers a heads-up about what to expect. Where do guests usually go to write a review of the place?",leave_review,
+"Good morning, this is Daniel Whitfield in room 412 — I’m so sorry to bother you, and I hope this message reaches the front desk okay. I’ve woken up with a nasty cold on what is supposed to be my checkout morning, and I really don’t feel well enough to get packed and leave by the usual 10 a.m. time; I think I just need another two hours to rest in bed before I can manage the journey home. Would it be possible for me to stay in the room until noon today instead? I wanted to ask as early as I could so it doesn’t cause any trouble with housekeeping or anyone else checking in. Could you let me know if that would be okay, whether there would be any extra charge for the late checkout, and if I need to do anything at reception or if my key card will still work until then? Also, should I put the “Do Not Disturb” sign on the door so housekeeping doesn’t come in while I’m resting, or would you prefer I let them know directly? I’m happy to call down or come to the desk if you need me to confirm anything, and I’ll make sure to be out by noon if you can allow it. Thank you so much for your understanding — I really appreciate it.",check_out,
+"Dear Bramley Cottage Reservations Team,
+
+I’m writing about my booking for a week’s writing stay at your cottage in Bramley, from Monday 11 January to Monday 18 January 2027, under the name Helen Marsh. I paid £485 in full on 3 December, and I was so looking forward to it. Unfortunately, my landlord has now told me that I have to move out of my flat that same month, so everything has become rather unsettled and I don’t think I can go ahead with the stay. I’m quite anxious about it all, to be honest, and I’d be very grateful if you could clarify what the rules say about the money I’ve already sent. Am I entitled to a refund, or part of one, given the circumstances, and is there a deadline I need to meet to cancel? Could you also tell me whether you might consider moving the booking to another week later in the year instead, and if so whether there would be any charge for that? I’d be happy to send proof of the landlord’s notice if that helps. Please could you let me know as soon as you can, as I don’t want to get this wrong or miss anything, and do tell me if there is a particular person or department I should be speaking to. Thank you very much for your help and patience.
+
+Kind regards,
+Helen Marsh",cancellation_fees,
+"Hello Front Desk, this is Margaret Ellison, room reservation under Ellison, we just got in a little while ago with my sister Dorothy, we drove a long ways today and Im a bit turned around I think. The nice young man at the desk said the two nights come to $486.50 with the tax and all, and honestly I thought it was going to be more like three hundred and something, maybe I misheard when I booked, Im not sure. Anyway I have a good pile of loyalty rewards points, I think its around 182,000 points, well thats what it said last time I looked, my grandson helps me with the app sometimes. I wanted to ask if those rewards can cover the whole stay, both nights, the room and the tax too if thats how it works. I dont quite understand how the points turn into dollars, so Im sorry if this is a silly question. Could you check for me please and let me know if the points can take care of the whole two nights, or if I have to pay something extra. Thank you kindly, and sorry for rambling on, its been a long day. Margaret Ellison, room 214 I believe, thank you again.",redeem_points,
+"hi. cancel my briarwood inn booking. dayton job ended early so the week is off. reservation under jake moran, week of dec 27. confirm it's canceled and no charge.",cancel_hotel_reservation,
+"hi do you have a gym? staying at calder house til fri, trying to keep up my morning workouts. if theres one is it open early, like 6am? im in room 214 under james",check_hotel_facilities,
+"hey lobby desk - im in room 412, lena. my trains not till tonight and its pouring out there. any chance i can stay in the room till 4pm and head out once the rain eases? happy to pay extra if needed. thanks",check_out,
+"hi its sam, im booked for the may holiday at the beach flat, ref maybe 4821. my car just died and needs a new engine so i cant come. ines talked me into this and now im stuck pulling out. before i cancel can you tell me what the owners keep from my deposit. thanks",cancellation_fees,
+"Hi there! Quick heads-up about something a bit odd I saw just now, around 3:15pm on the 6th floor. I was waiting by the elevator and noticed a woman in a dark coat standing at one of the guest room doors, maybe 612, trying a key card over and over. It didn't seem to work, and when she noticed me she slipped the card away and hurried off toward the stairs. She was maybe 30s, dark hair, dark knee-length coat, carrying a small bag. Could be nothing, maybe she just had a faulty key, but the hiding-and-hurrying part felt off so I figured I'd mention it. Happy to chat with anyone if you need more details. Thanks!",,not_in_prompt
+"I'm in room 214 and checkout is at noon. My train isn't until six, and I'd like to spend the afternoon at the museum. Could I leave my suitcase with the front desk after I check out and pick it up before I head to the station?",store_luggage,
+"hey, heading to the juniper hotel soon to help nora set up, im coming by car and have a cake with me. is there anywhere i can leave the car while im helping her set up? dont wanna leave the cake baking in the car. thanks",book_parking_space,
+"Hello, I hope you can help me with something. I have a room booked at the Orchard Lane Guesthouse under the name Margaret Ellery, and I am arriving on the last train tonight, Sunday, which gets into Pellow Central Station at 12:05 a.m. I am a bit worred about getting from the station to the guesthouse that late at nite, and I would realy like to arrange a car to collect me and drive me to Orchard Lane before I leave home. Could you please let me know if you can arrange this, and whether the driver can meet me at the station exit with my name, and what the cost would be? I would be very grateful for a reply as soon as you can, as I am nervus about the late arrival. Many thanks, Margaret Ellery.",shuttle_service,
+"Dear Bluebird Cabin team,
+
+I’m writing about my stay at the Bluebird Cabin under the name Jordan Ellis, confirmation number BB-48217. I checked in on December 18 and checked out on December 19, and I was charged $140 for a second night even though I left after just one night because the heat was broken. I did speak with the owner, Chris, who agreed that the extra $140 should be returned to me, so I just wanted to follow up and make sure the refund is being processed. Could you please confirm that the $140 refund has been approved, let me know when I should expect it to appear, and tell me whether it will go back to the same card I used for the booking? I’m a little anxious about this and would really appreciate a written confirmation or receipt if possible. Please let me know if you need any additional details from me, such as my confirmation email or the date I spoke with Chris, and thank you very much for your help.
+
+Sincerely,
+Jordan Ellis",get_refund,
+"Hello, I’m staying at your hotel in room 412 under the name Daniel Harper, and I’m at the station right now because the ticket machine has just taken £18.60 from my debit card for the 14:18 to York but printed no ticket and no receipt. I pressed the help button and it connected me to a bot, which couldn’t find my trip at all, and now I’m standing beside the machine feeling quite anxious because I don’t know whether the payment was recorded or whether I’ll be charged and still have no ticket. The machine is number 4471 on Platform 2, and this happened at about 1:05 pm. Could you please contact the station and ask for a real person to come and check the machine, or at least give me a number that reaches an actual person there? Should I stay by the machine in case someone needs to see it, or should I go to the ticket office, and will they be able to print the ticket or refund me if I have my card and the exact time? Could you call me back on 07700 900123 as soon as you can, or let me know who I should speak to? I’m sorry to bother you, but I really need a person at the station to sort this out rather than the bot. Thank you.",human_agent,
+"Good morning. I stayed at Hilltop Barn recently, and the host, Margaret, cooked me breakfast herself and then drove me to the station. That went well beyond what I expected. I would like to put a public review somewhere, and I would appreciate it if you could tell me which site you would prefer I use. Thank you.",leave_review,
+"i want to make a formal complaint. my train got in after midnight, i asked for a late meal, and a kitchen worker yelled that i was too much trouble. another guest heard it and stared at me in the hall. not acceptable. log this and get back to me. room 412, sam.",file_complaint,
+"Good morning,
+
+This is Margaret Ellis. My sister and I have just got off the early ferry, and we have four bags between us. We were hoping to go up to the bakery while we wait, but neither of us wants to haul four bags up the hill. Would it be possible to leave them with you at reception until our room is ready? We would be very grateful.
+
+Kind regards,
+Margaret Ellis",store_luggage,
+"To whoever at the front desk actually reads these,
+
+My parcel says DELIVERED on the courier's website. It is not at my door. I have looked. Twice. Unless the hallway carpet swallowed it, it never got here.
+
+I tried your online helper and all it does is spit the same tracking link at me over and over, like that's going to magically produce a box. I don't need a link, I can read. I need a HUMAN on the phone who can tell me where the thing went or call the courier themselves.
+
+So please have someone call my room — I'm in 412, name's Gerald Voss — or give me a direct number that rings a desk and not a robot. Today, if possible. I'm 64 and I don't have all WEEK to play detective with your tracking page.
+
+Gerald Voss, Room 412",human_agent,
+"Hello Marlow Hotel, my name is Daniel Whitfield and I have a reservation with you arriving today, 20 December, under confirmation number MH-48217. I will be driving in with a rental car, but I have a train ticket for tomorrow morning and will be away for a few days, returning on Wednesday the 23rd. I would like to leave the rental car at the hotel while I am away, and I wanted to ask whether that is allowed before I arrive, as I am a little anxious about getting a parking ticket or finding the car has been moved. If it is allowed, could you please let me know whether there is a charge for keeping it there for those nights, whether I need a parking permit or to display anything on the dashboard, and whether I should leave the keys with reception or keep them with me? Also, is the car park secure and covered, and should I give you the registration number at check-in? I would be very grateful if you could confirm how this works and whether I need to book the space in advance. Thank you very much, Daniel Whitfield.",book_parking_space,
+"Front desk — I'm here with my sister in Room 214, and we'd like to swim before breakfast. Does this place even HAVE a pool, and if so, what time does it open? I'm not interested in hearing it opens at 9 after we've already eaten. Some straight answers would be appreciated. — Frank",check_hotel_facilities,
+"To the Fernway Suites Accounts Office:
+
+I was informed at the front desk that my bill for five nights totals $840. I have sufficient loyalty rewards to cover most of that amount and would like them applied to this bill. Please confirm the rewards applied, the remaining balance, and provide an updated statement. My reservation is under the name Martin Caldwell, room 412.
+
+Regards,
+Martin Caldwell",redeem_points,
+"Hi there, I’m enjoying a cup of tea in the lobby and was hoping someone could show me the list of dishes for dinner and let me know what drinks the inn serves. Thanks so much!",check_menu,
+hey!! this is mia in room 309. the shower wont turn off and water is running onto the floor right now. how do i reach someone by phone?? can you call me or send me the support number asap? please help!!,customer_service,
+"Dear Mr. Bennett,
+
+I hope this message finds you well. My partner Sam and I have had a very busy month at our bakery, and we would love a quiet night away just the two of us. I saw that you offer a midweek deal that includes a small cake and a late start on Sunday, and I wanted to ask for a few details, if you do not mind. Would the deal be available on Tuesday 22 December or perhaps Tuesday 5 January, and is it for one night or two? I am not sure whether the late start on Sunday means a later breakfast or a later checkout, so could you confirm the time and whether it is included in the rate? Also, is the small cake chosen by you or by us, and could it be made without nuts, as Sam has a mild allergy? Finally, is parking included, and what would the total price be for the two of us? I am sorry for all the questions, and I would be very grateful for your help.
+
+Kind regards,
+Nora",check_hotel_offers,
+Hey Sunrose Lodge! My sister Mira’s staying with me and she’s strictly plant-based — could you let me know what the kitchen can make for her and send over the full dish list before dinner? Thanks!,check_menu,
+"hi, this is sam, staying at pinecone cabin this weekend. my dog sitter broke her leg so i have biscuit with me, hes a corgi, very quiet and house trained. is it ok if he stays with me in the cabin? sorry for the short notice. let me know if theres a pet fee or anything. thanks",bring_pets,
+"Just got off a LONG train ride and my stomach is growling loud enough to wake the dead. I'm at Luma Inn and want to eat before bed, so what meals and drinks are you actually serving tonight? Give me the options and the hours, please. And if the kitchen is closed, say so plainly instead of pointing me at some sad vending machine. — Arthur",check_menu,
+"I’m Alex Rivera, one of three guests on the cabin reservation for Dec 27–30 under my name. My work trip now overlaps, so I may need to back out. Before I tell my friends, can you tell me what the cancellation policy is and exactly how much of our payment would be lost if I cancel my share? Does removing one guest affect the whole booking, and is there a deadline or any option to change dates?",cancellation_fees,
+"hey, it's Alex in room 12 (booking under Alex Morgan). my training course now wraps up on Wednesday instead of Thursday, so I need to drop the last night and head out a day early. can u update my booking to check out Wednesday? lemme know if that changes the total or if there's any fee. thx",change_hotel_reservation,
+hi my flight got moved to later and the airline app keeps sending me a link that wont open. can i talk to someone at the desk or call? need to know what to do next,human_agent,
+"To the Hotel Manager,
+
+I am writing to make a formal grievance about my stay in Room 412 last night, 19 December. The smoke alarm in my room was beeping every 30 seconds all through the night, and I could not sleep at all. I called down to the night clerk and he said he could not help me until the morning, which left me with nowhere to go. I am 52 and I was very worried about the alarm, so I ended up sleeping in the chair with my coat pulled over my ears. This is not acceptable and I feel I was left without any proper help or sleep. Please treat this as a formal complaint and tell me what you are going to do about it, including some kind of refund or compensation for the night. I would like a reply from the manager as soon as posible.
+
+Yours faithfully,
+Martin Hayes",file_complaint,
+"This is Harold Bennett. I stayed at Maple House for three nights, checked out today, and we agreed on $270. My card was charged $360. That’s $90 more than I agreed to, unless your front desk has started rounding up for fun.
+
+Please refund the extra $90 to my card and send me confirmation. I’d rather not spend my week chasing this.",get_refund,
+"Good morning,
+
+My brother and his family are passing through Millbrook next month and would like a room near the river. Could you tell me what one room costs for a normal weeknight stay, perhaps on a Tuesday or Wednesday in the middle of the month?
+
+Thank you,
+Arthur Bennett",check_hotel_prices,
+"To the Front Desk, Cinderwood Arms,
+
+My flight has been delayed and I will land at Yarrowfield Airport at 1:15 a.m. on 21 December. I am travelling alone and do not wish to search for a taxi at that hour. Please arrange for a driver to meet me inside the terminal, in the arrivals hall, holding a sign with my name.
+
+My reservation is under Eleanor Voss. Please confirm the driver’s name and the exact meeting point, and charge the fare to my room.
+
+Eleanor Voss",shuttle_service,
+"hi, this is alex morgan in room 412. i want to make a formal grievance about last night. at around 2am a staff member tried to enter my room with the wrong key card and woke me up. this morning the front desk just called it a mix-up and didnt even apologize. thats not ok, i was shaken up and couldnt get back to sleep. please log this as a formal complaint and have a manager respond in writing. thanks",file_complaint,
+"Hi, my name is Dan Whitaker, I’m driving up to see my cousin in Northfield and its been a really long day on the road so I just need a single room for one night. I’m a bit worried about the cost becuase I’m on a tight budget and I don’t want any surprises at check in. Could you please tell me how much a single room is at your regular rate for tonight, and if that includes taxes or if theres anything extra? Sorry if this is a silly question, I just want to know the price before I get there. Thanks very much.",check_hotel_prices,
+what's for breakfast? can i get the list of dishes and drinks,check_menu,
+"quick q - my kennel just closed suddenly and i'm driving to blue heron inn today for 3 nights with my beagle ollie. can he stay in my room? he's 3, crate-trained, quiet, good with ppl. reservation's under sam miller. lmk asap pls, thx",bring_pets,
+"I am writing to make a formal grievance about my room allocation and the reply I received from reception. On 19 December I asked for a quiet room because I have a 6 a.m. shift. The clerk gave me room 412, which is beside the lift and next to a loud party. When I called reception to report this, the person on duty laughed and said I should have asked again. That response was dismissive and unacceptable. I want the room move reviewed and a written apology for how my complaint was handled. Please confirm who will respond to this grievance. My name is Alex Morgan and my booking reference is AM-261219.",file_complaint,
+"Dear Regency Hotel,
+
+I’m writing becuase I’m helping organise a full day away from the office for myself and eight colleagues — nine of us in total. We need to get out of our ususal workplace and have some proper talks without constant interruptions, so I’m looking for a quiet meeting room at the Regency for Thursday 14th January, from about 9am until 4.30pm. It’s important the room is away from the lobby, lifts and any noisy function, as some of us are soft spoken and I’m a bit worried we’ll be distracted. We would also like lunch brought in to us at 12 noon, so could you let me know if you can arrange that, or whether we can have something delivered and eat in the room. Could you tell me if the room is availble, what the cost would be, and whether parking is included? Sorry for all the questions, I just want to make sure the day goes smoothly.
+
+Many thanks,
+Joan Whitfield",host_event,
+"Dear Hotel Team,
+
+I stayed in room 604 and left my blue jacket behind. I am already at the airport. Could you please send me the email address for your support team so I can follow up about recovering the jacket?
+
+Thank you,
+Daniel Foster",customer_service,
+"Hey Pinewood! You mentioned my room won't be free till three, but I've got a job interview across town at one and can't exactly show up dragging my packed bag — any chance you could hold it at the desk for me before then?",store_luggage,
+"Good afternoon,
+
+My name is Arthur Penrose. A friend of mine, Mina, has spoken highly of the Larkfield Hotel and says it is a quiet place, so I am considering staying with you for a few nights early next month. Before I book, could you kindly let me know whether the rooms include air conditioning and a kettle?
+
+Many thanks,
+Arthur Penrose",check_hotel_facilities,
+"hey so i checked my bill and theres a $45 breakfast charge on there. i never ate at the willow. not once. front desk said it got added by mistake. room 12, checked out this morning. can you take that off and refund the $45. thanks",get_refund,
+"hi! this is maya, i have a booking at quarry house for three nights in one room (dec 27 to dec 30) and my mom is now going to stay with me too! she needs a bathroom with grab bars, so could we switch to a room that has one? it would need to fit both of us for the three nights. can you let me know if you have one available and what the price difference would be? thanks so much!!",change_hotel_reservation,
+"Hello, I hope you can help me. My old school freind Jonah is getting marred in Pinecrest and I am coming for the weekend, and I need somewhere to sleep for two nights, the Friday and the Saturday, well I think it is Friday and Saturday, I get a bit mixed up with the days sometimes. Could you please tell me what the reglar cost is for a room for those two nights? Just the normal room, nothing fancy, it is only me. I am 72 now and a little confuzed with all this booking business, so sorry if this is a silly question. Thank you very much for your help.
+
+Best wishes,
+Arthur Bell",check_hotel_prices,
+"Dear Hotel Management,
+
+I am writing to make a formal grievance about an incident this evening, December 20, in room 412, and about the way I was treated when I reported it. I returned to my room at approximately 9:00 p.m. and found the door propped open and a stranger’s coat lying on my bed. I had not left the door open, I do not know the coat’s owner, and I have no idea how long the door had been open or who may have been in my room.
+
+I went to the front desk immediately and spoke with a clerk named Daniel. I explained what I had found, and he said he would look into it tomorrow and then walked away. I was left standing there, feeling frightened and dismissed, with no reassurance that the room was secure, no offer to inspect it, and no clear explanation of what would happen next.
+
+I would like a written response from a manager addressing the following: How was my door left propped open, and by whom? Whose coat is on my bed, and has it been secured? Was anyone else given access to my room, and can you confirm from the lock records or CCTV whether anyone entered while I was out? Why did Daniel tell me he would look into it tomorrow instead of helping me immediately? Can you provide an incident report number and confirm that this will be treated as a security issue rather than a simple mix-up? Please also tell me whether my room is safe for me to stay in tonight and whether the lock should be changed.
+
+I am very anxious about this and would appreciate a prompt reply from the manager, ideally by phone or email tonight or first thing tomorrow. Please keep the coat secure and do not return it to anyone until you have confirmed who it belongs to. Thank you for your attention to this matter.
+
+Sincerely,
+Elena Marsh
+Room 412
+[Your contact details]",file_complaint,
+"Hi Alderwick Inn! This is Dana Whitlock — we're booked with you tonight and landing at Vellmoor Airport at 11:40 p.m. with two very sleepy kids and three suitcases. Could you have a driver waiting at arrivals with a car seat for our youngest? I'd love to just grab the kids and go, no taxi hunt at midnight! Please let me know if you need our flight number or booking ref. Thanks so much!",shuttle_service,
+Hey! The self-serve kiosk locked my card after I fumbled the code twice and now it just loops back to the start screen — any chance I could grab a real person at the front desk? Thanks!,human_agent,
+"Hello, I hope you can help me. We are coming to stay at the Fenwick Hotel for three nights, arriving this Friday, and I am starting to get my packing sorted out but I keep worrying about whether I will have what I need in the room. I am a bit particular about my tea in the morning and I always bring my own tea bags with me when I travel, but I dont want to pack them if there is already a kettle in the room. Could you kindly let me know if the rooms have a kettle in them, and if so whether there are cups and milk provided aswell? My booking is under the name of Mrs Diane Whitlock, just in case you need to check the room type. Sorry for the bother, I just like to be organised and it is our first time staying with you. Many thanks, Diane",check_hotel_facilities,
+"Hello Willow Bend, this is Arthur Bennett, I hope you are well. I am writing about my resevation at Willow Bend, the one for two grown-ups and one kid. Well, now our younger child will be joining us too, so I need to change it, please. It should be two grown-ups and two kids instead of two grown-ups and one kid. I think the booking is under my name, Arthur Bennett, and maybe my wife Eleanor, though I get a little confused with all these numbers. The dates should stay the same, arriving on the 8th of January I believe, for three nights. I am sorry for the trouble. Could you please update the booking to two grown-ups and two kids, and let me know if there is any extra cost or if you need anything else from me? I want to make sure the little one has a spot. Again, sorry, it is two grown-ups and two kids now, not one kid. Thank you very much. Arthur Bennett",change_hotel_reservation,
+"Hello there, this is Margaret Dolan — I think I may have called before, but I’m a little mixed up on it. I’m arriving at the Harbor View Inn on Tuesday, and it’s supposed to be rainy all week, and I’ll have my little dog, Pip, with me. I’m hoping for a cozy room, nothing fancy, and I surely don’t want to spend extra if I can help it. Could you tell me what promotions you have for rainy-week stays? Is there a special rate, or maybe the dog stays free, or something like that? Please excuse me if I’m repeating myself. Thank you kindly.",check_hotel_offers,
+"Good evening. My train gets into Bramford late tonight, and I have not eaten since this morning. Before I ring the front desk, could you kindly let me know what food and drinks the kitchen would still have available at that hour? Thank you very much.",check_menu,
+"Dear Sir or Madam, hello there,
+
+I am writing to you about my booking at your lake cabins, the ones by the lake, for next month. My name is Walter Pruitt — I think the booking is under my name, Walter Pruitt, yes, or maybe it was under my cousin's name, Mira, Mira Callahan, I'm not so sure which one we put it under, I'm sorry. We booked a cabin for two people, me and my cousin Mira, we were going to come up and stay for a few days, it was January the 15th to the 18th, I believe, January 15 through the 18th, next month. It's a cabin with two beds, I think, and a kitchenette, or maybe it was one bed, I'd have to look at the paper. I'm 72 now, so I forget these things sometimes, forgive me.
+
+Well the thing is, sir or madam, I promised Mira I would take her to the lake, she's been wanting to see the lake for a long while now, and she's my cousin and I said Walter you take her to that lake cabin. But I just got a new job, well it's not so new, I start next week, that's the trouble, the new job starts that week, the same week as the cabin, the 15th, so I can't take off, I can't up and go to the lake the first week of a new job, they wouldn't like that. So I need to cancel, I need to back out of the booking. I feel awful about it but I don't see another way.
+
+What I want to know is how much money would I lose. Do you keep the deposit, or the whole thing? Is there a fee for cancelling? Would I get anything back at all, even part of it back? I don't have the paper with me right now, I'm sorry, I know I should know what it says, but I don't remember. If you could tell me in a letter or however you do it, whatever the amount is you keep, and how much I'd get back if anything, I'd be very grateful. I don't want to cause a fuss, I just want to know where I stand before I go ahead and cancel it.
+
+Thank you very much for your time, I appreciate it kindly. Sorry for going on and on.
+
+Yours truly,
+Walter Pruitt",cancellation_fees,
+"Hello, I'm Daniel Whitmore, and I'm arriving at Wren Valley Station on the 9:50 p.m. bus tonight. Would the owners of Mossgate Guesthouse be able to pick me up at the station? I'd rather not walk the two miles down the dark road in the rain with my backpack, so I'd be very grateful—please let me know if that's possible.",shuttle_service,

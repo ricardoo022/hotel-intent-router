@@ -1,0 +1,119 @@
+{
+  "kanvas": 1,
+  "title": "hotel-intent-router",
+  "groups": [],
+  "tasks": [
+    {
+      "id": "G-01",
+      "title": "M5 B1: package the model and time it",
+      "state": "done",
+      "at": "2026-12-16T13:43:20Z",
+      "by": "claude",
+      "desc": "Convert the final model to ONNX. Done when it gives the same intent on all 280 validation messages and its speed (target: 95% under 20 ms) and size are saved.",
+      "notes": [
+        {
+          "at": "2026-12-16T13:45:51Z",
+          "by": "claude",
+          "text": "Ricardo approved this in the conversation on 2026-12-16. The board approval itself is still his click."
+        },
+        {
+          "at": "2026-12-16T13:52:59Z",
+          "by": "claude",
+          "text": "Renamed to match the M5 plan."
+        },
+        {
+          "at": "2026-12-16T16:29:17Z",
+          "by": "agent",
+          "text": "Task 1 (model utilities): approved. Task 2 (ONNX export): implementing. Task 3 (latency): pending."
+        },
+        {
+          "at": "2026-12-16T16:31:59Z",
+          "by": "agent",
+          "text": "✅ T1 approved. 🏗️ T2 building. ⏳ T3 pending."
+        }
+      ]
+    },
+    {
+      "id": "G-02",
+      "title": "M5 B2: the model as a service in Docker",
+      "state": "todo",
+      "deps": ["G-01"],
+      "yolo": true,
+      "at": "2026-12-16T13:52:59Z",
+      "by": "claude",
+      "desc": "Send a message, get the intent and confidence. Done when the running container gives the same 280 answers as B1 and works without internet."
+    },
+    {
+      "id": "G-03",
+      "title": "M7 E1: LLM backup that can say 'none of these'",
+      "state": "proposed",
+      "deps": ["G-02"],
+      "at": "2026-12-16T13:52:59Z",
+      "by": "claude",
+      "desc": "Done when the new prompt is scored on the 280 validation messages. About $0.30 of paid calls: I ask before running.",
+      "notes": [
+        {
+          "at": "2026-12-16T13:55:43Z",
+          "by": "claude",
+          "text": "Moved to M7: M5 is deploy only."
+        }
+      ]
+    },
+    {
+      "id": "G-04",
+      "title": "M7 X1: choose the hand-over cut-off",
+      "state": "proposed",
+      "deps": ["G-03"],
+      "at": "2026-12-16T13:53:49Z",
+      "by": "claude",
+      "desc": "Table per cut-off: how many right, how many go to the LLM, cost. Done when Ricardo picks one and it is frozen.",
+      "notes": [
+        {
+          "at": "2026-12-16T13:55:43Z",
+          "by": "claude",
+          "text": "Moved to M7."
+        }
+      ]
+    },
+    {
+      "id": "G-05",
+      "title": "M7 B3: LangGraph router with pretend hotel actions",
+      "state": "proposed",
+      "deps": ["G-02", "G-04"],
+      "at": "2026-12-16T13:53:58Z",
+      "by": "claude",
+      "desc": "Confident messages go to their action, unsure ones to the LLM, 'none of these' to reception. Done when all 23 actions and every failure case are tested.",
+      "notes": [
+        {
+          "at": "2026-12-16T13:55:43Z",
+          "by": "claude",
+          "text": "Moved to M7."
+        }
+      ]
+    },
+    {
+      "id": "G-06",
+      "title": "M7 X2: test the router on new messages",
+      "state": "proposed",
+      "deps": ["G-05", "G-07"],
+      "at": "2026-12-16T13:53:59Z",
+      "by": "claude",
+      "desc": "Model alone, LLM alone and hybrid on messages nobody has used. Done when accuracy, cost and speed are saved for all three.",
+      "notes": [
+        {
+          "at": "2026-12-16T13:55:43Z",
+          "by": "claude",
+          "text": "Moved to M7."
+        }
+      ]
+    },
+    {
+      "id": "G-07",
+      "title": "M7 B4: write the new message set",
+      "state": "proposed",
+      "at": "2026-12-16T13:55:43Z",
+      "by": "claude",
+      "desc": "At least 100 hotel messages and 50 off-list ones nobody has used, labelled and checked. Done when none is a near-copy of our data."
+    }
+  ]
+}

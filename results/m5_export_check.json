@@ -1,0 +1,12 @@
+{
+  "max_confidence_diff": 3.63e-06,
+  "onnx_path": "models/onnx/distilbert_varied_seed42.onnx",
+  "onnx_sha256": "830c9338edf490f319ce49a606fc8261d60dfca123c64514a0bf77c318f92c8d",
+  "pytorch_matches": 280,
+  "pytorch_total": 280,
+  "rows_over_0_001": 0,
+  "scaled_rows": 280,
+  "scaled_same_intent": 280,
+  "source_model_sha256": "99b083cc2079d5464fe92ad9648c5ee8dbdbd9e656d98059a28bc60900be950f",
+  "temperature": 1.037444
+}

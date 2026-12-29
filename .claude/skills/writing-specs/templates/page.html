@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="color-scheme" content="light dark"><title>FEATURE NAME: one line on what changes</title><style>
+body{margin:0;background:var(--background,#fff);color:var(--foreground,#171717);font:14px/1.45 var(--font-sans,system-ui,sans-serif)}
+h1{font-size:19px;margin:0 0 2px}h2{font-size:13px;margin:22px 0 8px;color:var(--muted-foreground,#666);font-weight:600}
+p{margin:0}.sub{color:var(--muted-foreground,#666)}
+svg{width:100%;height:auto;display:block;margin-top:16px}
+svg text{fill:var(--foreground,#171717);font:14px var(--font-sans,system-ui,sans-serif);text-anchor:middle}
+svg .s{font-size:12px;fill:var(--muted-foreground,#666)}svg .b{font-weight:600}
+.box{fill:var(--card,#fff);stroke:var(--border,#bbb);stroke-width:1.5}.new{stroke:var(--chart-1,#2563eb);stroke-width:2.5}
+.ln{fill:none;stroke:var(--muted-foreground,#666);stroke-width:1.5}.hd{fill:var(--muted-foreground,#666)}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:7px 10px 7px 0;border-bottom:1px solid var(--border,#ddd);vertical-align:top}th{font-size:12px;color:var(--muted-foreground,#666);font-weight:600}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 28px}ul{margin:0;padding-left:18px}li{margin:3px 0}
+</style></head><body>
+<h1>FEATURE NAME: one line on what changes</h1><p class="sub">One sentence, plain words: what the user gets and why it matters.</p>
+<div id="picture"><svg viewBox="0 0 720 130" role="img" aria-label="Replace this with one sentence that describes the diagram.">
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path class="hd" d="M0 0L8 4L0 8z"/></marker></defs>
+<g class="ln" marker-end="url(#a)"><path d="M142 65H208"/><path d="M362 65H428"/></g>
+<rect class="box" x="10" y="36" width="132" height="58" rx="8"/><text x="76" y="62" class="b">Before</text><text x="76" y="80" class="s">what exists today</text>
+<rect class="box new" x="210" y="36" width="152" height="58" rx="8"/><text x="286" y="62" class="b">New part</text><text x="286" y="80" class="s">what this adds</text>
+<rect class="box" x="430" y="36" width="132" height="58" rx="8"/><text x="496" y="62" class="b">Result</text><text x="496" y="80" class="s">what the user sees</text></svg></div><p class="sub">Blue outline = new in this feature</p>
+<h2>It is done when</h2><table id="done-when"><tr><th>WHEN</th><th>the project SHALL</th></tr>
+<tr><td>a situation</td><td>the observable result</td></tr>
+<tr><td>another situation</td><td>another observable result</td></tr></table>
+<div class="two"><div id="risks"><h2>Risks and data changes</h2><ul><li>What could go wrong, or what stops</li><li>Data, results or models that change (or "none")</li></ul></div>
+<div id="not-changing"><h2>Not changing</h2><ul><li>Things the reader might fear are touched</li></ul></div></div>
+<h2>Split into 1 PR</h2><table id="pr-plan"><tr><th>PR</th><th>What you get</th><th>Estimated lines</th></tr>
+<tr><td>1</td><td>What works end to end after this PR</td><td>250</td></tr></table>
+</body></html>

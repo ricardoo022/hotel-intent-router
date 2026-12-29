@@ -1,0 +1,16 @@
+{
+  "machine": "arm64 Apple M4",
+  "max_ms": 8.938,
+  "mean_ms": 5.145,
+  "median_ms": 4.921,
+  "min_ms": 3.866,
+  "model_size_mb": 268.035,
+  "onnx_path": "models/onnx/distilbert_varied_seed42.onnx",
+  "original_model_size_mb": 267.897,
+  "p95_ms": 8.259,
+  "threads": 1,
+  "timed_messages": 280,
+  "total_texts": 280,
+  "val_data_rows": 280,
+  "warmup_runs": 3
+}

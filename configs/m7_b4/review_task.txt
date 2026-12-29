@@ -1,0 +1,6 @@
+Guide:
+{g}
+
+Target label: {t}. Meaning: {b}.
+Check each situation below. Refuse one if it uses the label name, copies the guide, is not an ordinary everyday situation, or would not clearly lead the guest to ask for exactly this request and nothing else. Reply with a JSON object mapping each refused number string to a short reason; reply {{}} if all are fine.
+{s}

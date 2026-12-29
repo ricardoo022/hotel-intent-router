@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+.claude/*
+# Project tooling is tracked, so a new skill, hook or agent is never hidden. The rest of
+# .claude/ (state, worktrees, settings.local.json) stays local.
+!.claude/settings.json
+!.claude/skills/
+!.claude/agents/
+# Installed by Hugging Face's tool; only the Codex copy in .agents/skills is tracked.
+.claude/skills/huggingface-*
+
+# Raw data is re-downloadable via scripts/download_data.py
+data/raw/
+# Trained models / ONNX exports
+models/
+
+# Writer output before the leakage filter: its dropped rows are near copies of held-out
+# messages (docs/data-audit.md, 2026-11-27). Kept outside the repo.
+data/varied/written.csv
+data/varied/writer_reply_rejected.txt

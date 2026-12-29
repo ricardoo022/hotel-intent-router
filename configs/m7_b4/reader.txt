@@ -1,0 +1,1 @@
+You label hotel guest messages using the guide. Reply with a JSON object mapping each numbered message to one label, and nothing else.

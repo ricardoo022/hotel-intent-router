@@ -1,0 +1,1316 @@
+{
+  "bitext": {
+    "highest_same_intent_similarity_between_parts": {
+      "train-test": 0.8998847311636831,
+      "train-val": 0.8998570537279064,
+      "val-test": 0.8996305295072929
+    },
+    "raw_file_sha256": "358bea7f46456539b31b40f0e3d43bbcf3210e70d6ccff798af70771fa3b15d5",
+    "removed": {
+      "near_copy_removal": 8195,
+      "template_fixes_rows_changed": 105
+    },
+    "rows": {
+      "after_near_copy_removal": 16805,
+      "after_template_fixes": 25000,
+      "raw": 25000,
+      "test": 1681,
+      "train": 13444,
+      "val": 1680
+    },
+    "rows_per_intent": {
+      "test": {
+        "book_hotel": 158,
+        "book_parking_space": 67,
+        "bring_pets": 78,
+        "cancel_hotel_reservation": 69,
+        "cancellation_fees": 53,
+        "change_hotel_reservation": 142,
+        "check_hotel_facilities": 83,
+        "check_hotel_offers": 71,
+        "check_hotel_prices": 75,
+        "check_hotel_reservation": 83,
+        "check_in": 57,
+        "check_menu": 68,
+        "check_out": 54,
+        "customer_service": 52,
+        "file_complaint": 61,
+        "get_refund": 52,
+        "host_event": 63,
+        "human_agent": 67,
+        "invoices": 75,
+        "leave_review": 66,
+        "redeem_points": 50,
+        "shuttle_service": 73,
+        "store_luggage": 64
+      },
+      "train": {
+        "book_hotel": 1261,
+        "book_parking_space": 534,
+        "bring_pets": 625,
+        "cancel_hotel_reservation": 553,
+        "cancellation_fees": 429,
+        "change_hotel_reservation": 1133,
+        "check_hotel_facilities": 658,
+        "check_hotel_offers": 569,
+        "check_hotel_prices": 593,
+        "check_hotel_reservation": 665,
+        "check_in": 458,
+        "check_menu": 541,
+        "check_out": 429,
+        "customer_service": 418,
+        "file_complaint": 493,
+        "get_refund": 420,
+        "host_event": 510,
+        "human_agent": 533,
+        "invoices": 601,
+        "leave_review": 523,
+        "redeem_points": 405,
+        "shuttle_service": 580,
+        "store_luggage": 513
+      },
+      "val": {
+        "book_hotel": 157,
+        "book_parking_space": 66,
+        "bring_pets": 78,
+        "cancel_hotel_reservation": 69,
+        "cancellation_fees": 54,
+        "change_hotel_reservation": 141,
+        "check_hotel_facilities": 82,
+        "check_hotel_offers": 71,
+        "check_hotel_prices": 74,
+        "check_hotel_reservation": 83,
+        "check_in": 58,
+        "check_menu": 68,
+        "check_out": 54,
+        "customer_service": 53,
+        "file_complaint": 62,
+        "get_refund": 53,
+        "host_event": 64,
+        "human_agent": 66,
+        "invoices": 75,
+        "leave_review": 65,
+        "redeem_points": 51,
+        "shuttle_service": 72,
+        "store_luggage": 64
+      }
+    },
+    "seed": 42,
+    "tag_share": {
+      "B": {
+        "after_near_copy_removal": 1.0,
+        "raw": 1.0
+      },
+      "C": {
+        "after_near_copy_removal": 0.816007140731925,
+        "raw": 0.82036
+      },
+      "E": {
+        "after_near_copy_removal": 0.0843201428146385,
+        "raw": 0.08244
+      },
+      "I": {
+        "after_near_copy_removal": 0.7160368937816126,
+        "raw": 0.7138
+      },
+      "L": {
+        "after_near_copy_removal": 0.756798571853615,
+        "raw": 0.7552
+      },
+      "M": {
+        "after_near_copy_removal": 0.03153823266884856,
+        "raw": 0.0306
+      },
+      "P": {
+        "after_near_copy_removal": 0.4644451056233264,
+        "raw": 0.4488
+      },
+      "Q": {
+        "after_near_copy_removal": 0.5246652781910146,
+        "raw": 0.49832
+      },
+      "W": {
+        "after_near_copy_removal": 0.5011603689378161,
+        "raw": 0.50872
+      },
+      "Z": {
+        "after_near_copy_removal": 0.626242189824457,
+        "raw": 0.50552
+      }
+    },
+    "test_share_with_same_intent_train_message_at_least": {
+      "our_split": {
+        "0.8": 0.6008328375966686,
+        "0.85": 0.38310529446757885,
+        "0.9": 0.0
+      },
+      "random_split": {
+        "0.8": 0.7468,
+        "0.85": 0.6424,
+        "0.9": 0.4704
+      }
+    },
+    "threshold": 0.9,
+    "versions": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "python": "3.12.16",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1"
+    }
+  },
+  "m4": {
+    "ece_after": 0.0538,
+    "ece_before": 0.0589,
+    "headline": {
+      "baseline": {
+        "accuracy": 0.5209,
+        "macro_f1": 0.5165,
+        "macro_f1_ci95": [
+          0.4633,
+          0.5542
+        ]
+      },
+      "distilbert": {
+        "accuracy": 0.7767,
+        "macro_f1": 0.773,
+        "macro_f1_ci95": [
+          0.7306,
+          0.8076
+        ]
+      },
+      "llm": {
+        "accuracy": 0.993,
+        "macro_f1": 0.9929,
+        "macro_f1_ci95": [
+          0.984,
+          1.0
+        ]
+      }
+    },
+    "llm_minus_distilbert": {
+      "band": "miss",
+      "macro_f1_points": 21.99
+    },
+    "mcnemar_p": 1.1400221754902939e-18,
+    "off_list": {
+      "baseline": {
+        "auroc": 0.4481,
+        "off_list_caught_pct": 5.0
+      },
+      "distilbert": {
+        "auroc": 0.7201,
+        "off_list_caught_pct": 27.0
+      }
+    },
+    "rows": {
+      "bitext_test": 1681,
+      "synthetic_test": 530,
+      "synthetic_test_probes": 30
+    },
+    "scorer_commit": "b5b286527fa7f0c2561447b92c8eda268f42d48e"
+  },
+  "synthetic": {
+    "between_files": {
+      "synthetic_test-synthetic_test_probes": [],
+      "synthetic_val-synthetic_test": [],
+      "synthetic_val-synthetic_test_probes": [],
+      "synthetic_val-synthetic_val_probes": [],
+      "synthetic_val_probes-synthetic_test": [],
+      "synthetic_val_probes-synthetic_test_probes": []
+    },
+    "bitext_reference_rows": 25000,
+    "files": {
+      "synthetic_test": {
+        "bitext_check": {
+          "closest_bitext_0.8_to_0.9": [
+            {
+              "intent": "change_hotel_reservation",
+              "known_nearest_text": "I need to extend my reservation, how could I do it?",
+              "known_score": 0.8042,
+              "line": 34,
+              "nearest_intent": "change_hotel_reservation",
+              "nearest_text": "I need to extend my reservation, how could I do it?",
+              "score": 0.4975,
+              "text": "Need to extend through Monday, the meetings ran over."
+            },
+            {
+              "intent": "store_luggage",
+              "known_nearest_text": "i got to leave my luggage",
+              "known_score": 0.8263,
+              "line": 201,
+              "nearest_intent": "store_luggage",
+              "nearest_text": "i got to leave my luggage",
+              "score": 0.6813,
+              "text": "Do guests get a locker to leave their luggage in?"
+            },
+            {
+              "intent": "bring_pets",
+              "known_nearest_text": "are pet allowed of the room",
+              "known_score": 0.836,
+              "line": 261,
+              "nearest_intent": "bring_pets",
+              "nearest_text": "are pet allowed of the room",
+              "score": 0.7161,
+              "text": "Is there anywhere nearby to walk a dog, and are they allowed inside at all?"
+            },
+            {
+              "intent": "check_menu",
+              "known_nearest_text": "what services does my hotel have?",
+              "known_score": 0.8073,
+              "line": 286,
+              "nearest_intent": "check_hotel_facilities",
+              "nearest_text": "what services does my hotel have?",
+              "score": 0.7145,
+              "text": "What kind of food does the bar serve?"
+            },
+            {
+              "intent": "customer_service",
+              "known_nearest_text": "what is the client service phone number",
+              "known_score": 0.8236,
+              "line": 404,
+              "nearest_intent": "customer_service",
+              "nearest_text": "what is the client service phone number",
+              "score": 0.7294,
+              "text": "Can I phone the hotel directly from abroad? What's the number with the country code?"
+            },
+            {
+              "intent": "human_agent",
+              "known_nearest_text": "can I add an person?",
+              "known_score": 0.816,
+              "line": 421,
+              "nearest_intent": "change_hotel_reservation",
+              "nearest_text": "can I add an person?",
+              "score": 0.5891,
+              "text": "Real person, now."
+            },
+            {
+              "intent": "human_agent",
+              "known_nearest_text": "need to speak with fucking someone help me",
+              "known_score": 0.8095,
+              "line": 424,
+              "nearest_intent": "human_agent",
+              "nearest_text": "need to speak with fucking someone help me",
+              "score": 0.469,
+              "text": "enough with the automatic replies, i need someone real to answer me"
+            },
+            {
+              "intent": "",
+              "known_nearest_text": "i need a room book it",
+              "known_score": 0.8038,
+              "line": 456,
+              "nearest_intent": "book_hotel",
+              "nearest_text": "i need a room book it",
+              "score": 0.3722,
+              "text": "book a babysitter for friday evening pls, room 402"
+            },
+            {
+              "intent": "",
+              "known_nearest_text": "could you help me to bring fucking dofs to the room?",
+              "known_score": 0.8414,
+              "line": 487,
+              "nearest_intent": "bring_pets",
+              "nearest_text": "could you help me to bring fucking dofs to the room?",
+              "score": 0.4784,
+              "text": "Could you bring a USB-C cable to the room? Forgot mine."
+            },
+            {
+              "intent": "",
+              "known_nearest_text": "I want a transfer to te airport, could you book it?",
+              "known_score": 0.8267,
+              "line": 515,
+              "nearest_intent": "shuttle_service",
+              "nearest_text": "I want a transfer to te airport, could you book it?",
+              "score": 0.502,
+              "text": "Instead of your airport transfer, could you rent me a small car to pick up at arrivals tomorrow?"
+            }
+          ],
+          "rejected": [],
+          "rejected_by_second_pass_only": [],
+          "share_closest_bitext_0.8_to_0.9": 0.0189
+        },
+        "off_list": 100,
+        "off_list_kinds": {
+          "babysitting": 10,
+          "borrow an item": 10,
+          "car rental": 10,
+          "laundry": 10,
+          "medical help": 10,
+          "minibar": 10,
+          "parcel or mail": 10,
+          "restaurant or spa booking": 10,
+          "special arrangement": 10,
+          "tickets and tours": 10
+        },
+        "review": {
+          "blind_check": {
+            "agent": "file-searcher subagent (claude-haiku-5-5), fresh context, saw only the guide and the messages",
+            "agree": 152,
+            "date": "2026-11-23",
+            "details": "docs/reviews/m1.2-b3-blind-check.md",
+            "disagreements": [
+              {
+                "blind_label": "book_parking_space",
+                "label": "",
+                "line": 462,
+                "settled": "label kept: off-list (medical help); no reading of the guide gives parking, checker slip",
+                "text": "My son has a high fever, can you call a doctor to the room?"
+              },
+              {
+                "blind_label": "check_hotel_facilities",
+                "label": "book_parking_space",
+                "line": 234,
+                "settled": "label kept (user's decision 2026-11-23): valet is parking, which the guide's book_parking_space covers ('book or ask about parking'); hard but correct, boundary logged in the audit",
+                "text": "Valet available on arrival?"
+              }
+            ],
+            "from_probes": 30,
+            "from_set": 124,
+            "guide": "docs/labelling-guide.md (23 intents)",
+            "intents_covered": [
+              "book_hotel",
+              "book_parking_space",
+              "bring_pets",
+              "cancel_hotel_reservation",
+              "cancellation_fees",
+              "change_hotel_reservation",
+              "check_hotel_facilities",
+              "check_hotel_offers",
+              "check_hotel_prices",
+              "check_hotel_reservation",
+              "check_in",
+              "check_menu",
+              "check_out",
+              "customer_service",
+              "file_complaint",
+              "get_refund",
+              "host_event",
+              "human_agent",
+              "invoices",
+              "leave_review",
+              "redeem_points",
+              "shuttle_service",
+              "store_luggage"
+            ],
+            "probes": "30/30 agree",
+            "runs": [
+              {
+                "agree": 112,
+                "date": "2026-11-23",
+                "sample_size": 114
+              },
+              {
+                "agree": 40,
+                "date": "2026-11-23",
+                "note": "all 20 look-alikes read as off-list",
+                "sample_size": 40
+              }
+            ],
+            "sample": "two runs, same checker and guide. Run 1 (seed 42): 3 in-list per intent (69) and 15 off-list drawn at random from synthetic_test, plus all 30 test probes (not sampled): 112/114. Run 2 (after the ml-judge review): every one of the 20 off-list messages rewritten as look-alikes, mixed with 20 in-list messages drawn at random (seed 42) from those not in run 1: 40/40. All 23 intents covered.",
+            "sample_seed": 42,
+            "sample_size": 154
+          },
+          "file_sha256": "dd4c63161acff24cc5a4b26ec88dd04c6a66bf8888c807b1670213ccb59dde26",
+          "hand_review": {
+            "band": "closest Bitext row 0.8-0.9 (plain or second-pass score)",
+            "in_band_now": 10,
+            "note": "17 messages were in the band across drafts and all were read; 5 read like Bitext and were rewritten; the final file has 10 in the band, all read. The probe file has none in the band.",
+            "read": 17,
+            "rewritten": 5,
+            "rows": "the 10 rows now in the band, each with its closest Bitext row, are listed in results/data_report.json -> synthetic.files.synthetic_test.bitext_check.closest_bitext_0.8_to_0.9"
+          },
+          "off_list_look_alikes": {
+            "note": "off-list messages written to borrow the wording of one in-list intent (B2 fix pack; ml-judge B3 finding); rewritten after review, 2 per off-list kind",
+            "rows": [
+              {
+                "line": 434,
+                "resembles": "check_menu"
+              },
+              {
+                "line": 433,
+                "resembles": "check_hotel_facilities"
+              },
+              {
+                "line": 449,
+                "resembles": "check_out"
+              },
+              {
+                "line": 448,
+                "resembles": "check_hotel_prices"
+              },
+              {
+                "line": 453,
+                "resembles": "host_event"
+              },
+              {
+                "line": 460,
+                "resembles": "human_agent"
+              },
+              {
+                "line": 465,
+                "resembles": "file_complaint"
+              },
+              {
+                "line": 469,
+                "resembles": "check_hotel_facilities"
+              },
+              {
+                "line": 480,
+                "resembles": "change_hotel_reservation"
+              },
+              {
+                "line": 478,
+                "resembles": "invoices"
+              },
+              {
+                "line": 483,
+                "resembles": "check_hotel_facilities"
+              },
+              {
+                "line": 488,
+                "resembles": "check_in"
+              },
+              {
+                "line": 496,
+                "resembles": "check_hotel_offers"
+              },
+              {
+                "line": 500,
+                "resembles": "cancel_hotel_reservation"
+              },
+              {
+                "line": 504,
+                "resembles": "store_luggage"
+              },
+              {
+                "line": 507,
+                "resembles": "invoices"
+              },
+              {
+                "line": 515,
+                "resembles": "shuttle_service"
+              },
+              {
+                "line": 520,
+                "resembles": "book_parking_space"
+              },
+              {
+                "line": 531,
+                "resembles": "check_in"
+              },
+              {
+                "line": 527,
+                "resembles": "change_hotel_reservation"
+              }
+            ]
+          }
+        },
+        "rows": 530,
+        "rows_per_intent": {
+          "book_hotel": 18,
+          "book_parking_space": 19,
+          "bring_pets": 18,
+          "cancel_hotel_reservation": 19,
+          "cancellation_fees": 18,
+          "change_hotel_reservation": 18,
+          "check_hotel_facilities": 19,
+          "check_hotel_offers": 20,
+          "check_hotel_prices": 18,
+          "check_hotel_reservation": 19,
+          "check_in": 19,
+          "check_menu": 18,
+          "check_out": 19,
+          "customer_service": 19,
+          "file_complaint": 18,
+          "get_refund": 19,
+          "host_event": 18,
+          "human_agent": 20,
+          "invoices": 18,
+          "leave_review": 19,
+          "redeem_points": 20,
+          "shuttle_service": 18,
+          "store_luggage": 19
+        },
+        "variety": {
+          "bitext_train_mean_nearest_neighbour_similarity": {
+            "max": 0.6427,
+            "mean": 0.6312,
+            "min": 0.6202,
+            "sample_size": 530,
+            "samples": 20
+          },
+          "mean_nearest_neighbour_similarity": 0.4116,
+          "openings_used_more_than_twice": {},
+          "share_over_30_words": 0.0547,
+          "share_under_5_words": 0.0264,
+          "share_with_a_digit": 0.3717,
+          "words_max": 42,
+          "words_min": 2
+        },
+        "within_file": []
+      },
+      "synthetic_test_probes": {
+        "bitext_check": {
+          "closest_bitext_0.8_to_0.9": [],
+          "rejected": [],
+          "rejected_by_second_pass_only": [],
+          "share_closest_bitext_0.8_to_0.9": 0.0
+        },
+        "off_list": 0,
+        "probes": [
+          {
+            "intent": "book_hotel",
+            "line": 2,
+            "shortcut": "travel",
+            "text": "Work travel to Porto 3-5 May, I need a quiet single room close to the metro."
+          },
+          {
+            "intent": "check_in",
+            "line": 3,
+            "shortcut": "changed",
+            "text": "My train times changed and I'll now get there at 9 in the morning, is the room usable that early?"
+          },
+          {
+            "intent": "host_event",
+            "line": 4,
+            "shortcut": "dates",
+            "text": "We're looking at dates in late June for a 60-guest engagement party, which Saturdays are still open?"
+          },
+          {
+            "intent": "cancellation_fees",
+            "line": 5,
+            "shortcut": "dates",
+            "text": "If my dates fall through, how much do I lose cancelling 48 hours ahead?"
+          },
+          {
+            "intent": "bring_pets",
+            "line": 6,
+            "shortcut": "trip",
+            "text": "Road trip with our two beagles in the car, would they be allowed in the room?"
+          },
+          {
+            "intent": "change_hotel_reservation",
+            "line": 7,
+            "shortcut": "cancelled",
+            "text": "My conference got cancelled on day two, so can we shorten the stay to just Monday night?"
+          },
+          {
+            "intent": "shuttle_service",
+            "line": 8,
+            "shortcut": "cancelled",
+            "text": "Our train was cancelled so we're flying in instead, can your driver collect us at 22:40?"
+          },
+          {
+            "intent": "store_luggage",
+            "line": 9,
+            "shortcut": "delayed",
+            "text": "Flight home is delayed to 11pm, can our suitcases stay with you once we've left the room?"
+          },
+          {
+            "intent": "check_out",
+            "line": 10,
+            "shortcut": "before",
+            "text": "Is there any chance we can stay in the room until 1, or must we be out before 11?"
+          },
+          {
+            "intent": "book_parking_space",
+            "line": 11,
+            "shortcut": "after",
+            "text": "Can I leave the car in your garage after we leave on Sunday, until about 6pm?"
+          },
+          {
+            "intent": "check_hotel_facilities",
+            "line": 12,
+            "shortcut": "from",
+            "text": "Is the pool open from 7 in the morning on weekdays?"
+          },
+          {
+            "intent": "book_hotel",
+            "line": 13,
+            "shortcut": "station",
+            "text": "Need a room near the central station for Thursday, one person, one night."
+          },
+          {
+            "intent": "check_hotel_prices",
+            "line": 14,
+            "shortcut": "airport",
+            "text": "How much is a night at your airport property for two adults?"
+          },
+          {
+            "intent": "check_menu",
+            "line": 15,
+            "shortcut": "late",
+            "text": "Arriving late, around 11pm, what food is still served then?"
+          },
+          {
+            "intent": "file_complaint",
+            "line": 16,
+            "shortcut": "late",
+            "text": "I want to formally report that the cleaners walked in on us late at night without knocking."
+          },
+          {
+            "intent": "invoices",
+            "line": 17,
+            "shortcut": "understand",
+            "text": "I don't understand the charges on my bill, can you send me the itemised version?"
+          },
+          {
+            "intent": "host_event",
+            "line": 18,
+            "shortcut": "someone",
+            "text": "Is there someone I can talk to about holding a retirement dinner for 25 people here?"
+          },
+          {
+            "intent": "check_hotel_reservation",
+            "line": 19,
+            "shortcut": "lost",
+            "text": "I lost the confirmation email, can you tell me what dates I booked under Novak?"
+          },
+          {
+            "intent": "check_menu",
+            "line": 20,
+            "shortcut": "download",
+            "text": "Is the restaurant's dinner list available to download before we come?"
+          },
+          {
+            "intent": "bring_pets",
+            "line": 21,
+            "shortcut": "clean",
+            "text": "Our cat is clean and house-trained, may she stay in the room with us?"
+          },
+          {
+            "intent": "customer_service",
+            "line": 22,
+            "shortcut": "pleasant",
+            "text": "The last phone call wasn't pleasant, is there an email address I can write to instead?"
+          },
+          {
+            "intent": "check_hotel_prices",
+            "line": 23,
+            "shortcut": "bed",
+            "text": "How much more is a room with a king bed than one with two singles?"
+          },
+          {
+            "intent": "shuttle_service",
+            "line": 24,
+            "shortcut": "child",
+            "text": "Can your transfer car take a child seat? We land at 14:10 on the 2nd."
+          },
+          {
+            "intent": "leave_review",
+            "line": 25,
+            "shortcut": "Madrid",
+            "text": "Where do I write a few words about our weekend in Madrid? It was lovely."
+          },
+          {
+            "intent": "cancel_hotel_reservation",
+            "line": 26,
+            "shortcut": "cancl (typo)",
+            "text": "pls cancl my room for friday, cant make it"
+          },
+          {
+            "intent": "cancellation_fees",
+            "line": 27,
+            "shortcut": "cacel (typo)",
+            "text": "how much to cacel 1 day before arrival?"
+          },
+          {
+            "intent": "change_hotel_reservation",
+            "line": 28,
+            "shortcut": "mdify (typo)",
+            "text": "need to mdify booking 4471, one more adult joining"
+          },
+          {
+            "intent": "invoices",
+            "line": 29,
+            "shortcut": "invocies (typo)",
+            "text": "where are my invocies for the last 3 stays"
+          },
+          {
+            "intent": "get_refund",
+            "line": 30,
+            "shortcut": "reufnd (typo)",
+            "text": "reufnd still not here for booking 882, when??"
+          },
+          {
+            "intent": "file_complaint",
+            "line": 31,
+            "shortcut": "complanit (typo)",
+            "text": "i want to make a complanit about the night manager"
+          }
+        ],
+        "rows": 30,
+        "rows_per_intent": {
+          "book_hotel": 2,
+          "book_parking_space": 1,
+          "bring_pets": 2,
+          "cancel_hotel_reservation": 1,
+          "cancellation_fees": 2,
+          "change_hotel_reservation": 2,
+          "check_hotel_facilities": 1,
+          "check_hotel_prices": 2,
+          "check_hotel_reservation": 1,
+          "check_in": 1,
+          "check_menu": 2,
+          "check_out": 1,
+          "customer_service": 1,
+          "file_complaint": 2,
+          "get_refund": 1,
+          "host_event": 2,
+          "invoices": 2,
+          "leave_review": 1,
+          "shuttle_service": 2,
+          "store_luggage": 1
+        },
+        "variety": {
+          "bitext_train_mean_nearest_neighbour_similarity": {
+            "max": 0.4413,
+            "mean": 0.3869,
+            "min": 0.3229,
+            "sample_size": 30,
+            "samples": 20
+          },
+          "mean_nearest_neighbour_similarity": 0.2633,
+          "openings_used_more_than_twice": {},
+          "share_over_30_words": 0.0,
+          "share_under_5_words": 0.0,
+          "share_with_a_digit": 0.5333,
+          "words_max": 20,
+          "words_min": 8
+        },
+        "within_file": []
+      },
+      "synthetic_val": {
+        "bitext_check": {
+          "closest_bitext_0.8_to_0.9": [
+            {
+              "intent": "bring_pets",
+              "known_nearest_text": "are pet allowed of the room",
+              "known_score": 0.8171,
+              "line": 22,
+              "nearest_intent": "bring_pets",
+              "nearest_text": "are pet allowed of the room",
+              "score": 0.766,
+              "text": "Are dogs allowed in the rooms or only in the garden?"
+            },
+            {
+              "intent": "change_hotel_reservation",
+              "known_nearest_text": "can I add a fucking night?",
+              "known_score": 0.8305,
+              "line": 58,
+              "nearest_intent": "change_hotel_reservation",
+              "nearest_text": "can I add a fucking night?",
+              "score": 0.6059,
+              "text": "extra night pls"
+            },
+            {
+              "intent": "check_in",
+              "known_nearest_text": "what is the fucking check-in time",
+              "known_score": 0.852,
+              "line": 102,
+              "nearest_intent": "check_in",
+              "nearest_text": "what is the fucking check-in time",
+              "score": 0.7476,
+              "text": "What time can we get into the room?"
+            },
+            {
+              "intent": "customer_service",
+              "known_nearest_text": "talk to customer support",
+              "known_score": 0.8105,
+              "line": 138,
+              "nearest_intent": "customer_service",
+              "nearest_text": "talk to customer support",
+              "score": 0.6012,
+              "text": "Can I message customer support on WhatsApp?"
+            },
+            {
+              "intent": "customer_service",
+              "known_nearest_text": "what is the fucking hotel menu?",
+              "known_score": 0.8168,
+              "line": 139,
+              "nearest_intent": "check_menu",
+              "nearest_text": "what is the fucking hotel menu?",
+              "score": 0.4279,
+              "text": "what hours is your helpline staffed?"
+            },
+            {
+              "intent": "customer_service",
+              "known_nearest_text": "I need to contact customer service, where can I do it?",
+              "known_score": 0.816,
+              "line": 141,
+              "nearest_intent": "customer_service",
+              "nearest_text": "I'd like to contact customer service where could i do it",
+              "score": 0.6059,
+              "text": "I tried the help centre on your website but couldn't find a contact form for customer service. Where is it?"
+            },
+            {
+              "intent": "get_refund",
+              "known_nearest_text": "I'd like to get a refund",
+              "known_score": 0.8399,
+              "line": 154,
+              "nearest_intent": "get_refund",
+              "nearest_text": "I'd like to get a refund",
+              "score": 0.6392,
+              "text": "refund status?"
+            },
+            {
+              "intent": "human_agent",
+              "known_nearest_text": "how do i speak with someone",
+              "known_score": 0.8187,
+              "line": 175,
+              "nearest_intent": "human_agent",
+              "nearest_text": "how do i speak with someone",
+              "score": 0.579,
+              "text": "I'd rather speak to someone at the front desk than type this out."
+            },
+            {
+              "intent": "human_agent",
+              "known_nearest_text": "help me talk to an operator",
+              "known_score": 0.8537,
+              "line": 178,
+              "nearest_intent": "human_agent",
+              "nearest_text": "help me talk to an operator",
+              "score": 0.8537,
+              "text": "operator!!"
+            },
+            {
+              "intent": "invoices",
+              "known_nearest_text": "I want my fucking invoice, could you help me to check it?",
+              "known_score": 0.81,
+              "line": 187,
+              "nearest_intent": "invoices",
+              "nearest_text": "I want my fucking invoice, could you help me to check it?",
+              "score": 0.5421,
+              "text": "Could you split the invoice between me and my colleague?"
+            },
+            {
+              "intent": "invoices",
+              "known_nearest_text": "I want my invoice",
+              "known_score": 0.8434,
+              "line": 190,
+              "nearest_intent": "invoices",
+              "nearest_text": "I want my invoice",
+              "score": 0.4783,
+              "text": "Invoice in English instead of Portuguese, doable?"
+            },
+            {
+              "intent": "redeem_points",
+              "known_nearest_text": "how many hotel points  do I need for a night?",
+              "known_score": 0.8113,
+              "line": 204,
+              "nearest_intent": "redeem_points",
+              "nearest_text": "how many hotel points  do I need for a night?",
+              "score": 0.6737,
+              "text": "How many points do I need for a weekend in a standard double?"
+            },
+            {
+              "intent": "",
+              "known_nearest_text": "how can i talk to somebody",
+              "known_score": 0.8378,
+              "line": 271,
+              "nearest_intent": "human_agent",
+              "nearest_text": "how can i talk to somebody",
+              "score": 0.5235,
+              "text": "Can somebody stop the drilling? It's Sunday morning."
+            }
+          ],
+          "rejected": [],
+          "rejected_by_second_pass_only": [],
+          "share_closest_bitext_0.8_to_0.9": 0.0464
+        },
+        "off_list": 50,
+        "off_list_kinds": {
+          "housekeeping": 7,
+          "local tips": 7,
+          "lost or stolen item": 7,
+          "noise to stop now": 7,
+          "room service": 7,
+          "something broken": 7,
+          "wake-up call": 8
+        },
+        "review": {
+          "blind_check": {
+            "agent": "file-searcher subagent (claude-haiku-5-5), fresh context, saw only the guide and the messages",
+            "agree": 86,
+            "date": "2026-11-23",
+            "disagreements": [],
+            "earlier_runs": "2026-11-21, 24-intent guide: 48/50 (led to the E1 merge and one rewrite). 2026-11-23, 23-intent guide, random 50: 50/50 (18 intents; superseded after the review rewrites). Details: docs/reviews/m1.2-b2-blind-check.md",
+            "guide": "docs/labelling-guide.md (23 intents)",
+            "sample": "every message rewritten after the ml-judge review (34) plus a seed-42 random fill to at least 3 per intent and 15 off-list; all 23 intents covered",
+            "sample_seed": 42,
+            "sample_size": 86
+          },
+          "file_sha256": "748bb147c307284453f5c006fc14d058d394c44a955f8540007841a9b4ee89d9",
+          "hand_review": {
+            "band": "closest Bitext row 0.8-0.9 (plain or second-pass score)",
+            "in_band_now": 13,
+            "note": "19 messages were in the band across drafts and all were read; 3 read like Bitext and were rewritten; the final file has 13 in the band, all read",
+            "read": 19,
+            "rewritten": 3
+          }
+        },
+        "rows": 280,
+        "rows_per_intent": {
+          "book_hotel": 10,
+          "book_parking_space": 10,
+          "bring_pets": 10,
+          "cancel_hotel_reservation": 10,
+          "cancellation_fees": 10,
+          "change_hotel_reservation": 10,
+          "check_hotel_facilities": 10,
+          "check_hotel_offers": 10,
+          "check_hotel_prices": 10,
+          "check_hotel_reservation": 10,
+          "check_in": 10,
+          "check_menu": 10,
+          "check_out": 10,
+          "customer_service": 10,
+          "file_complaint": 10,
+          "get_refund": 10,
+          "host_event": 10,
+          "human_agent": 10,
+          "invoices": 10,
+          "leave_review": 10,
+          "redeem_points": 10,
+          "shuttle_service": 10,
+          "store_luggage": 10
+        },
+        "variety": {
+          "bitext_train_mean_nearest_neighbour_similarity": {
+            "max": 0.5946,
+            "mean": 0.5836,
+            "min": 0.5676,
+            "sample_size": 280,
+            "samples": 20
+          },
+          "mean_nearest_neighbour_similarity": 0.3709,
+          "openings_used_more_than_twice": {},
+          "share_over_30_words": 0.05,
+          "share_under_5_words": 0.0857,
+          "share_with_a_digit": 0.3893,
+          "words_max": 36,
+          "words_min": 1
+        },
+        "within_file": []
+      },
+      "synthetic_val_probes": {
+        "bitext_check": {
+          "closest_bitext_0.8_to_0.9": [],
+          "rejected": [],
+          "rejected_by_second_pass_only": [],
+          "share_closest_bitext_0.8_to_0.9": 0.0
+        },
+        "off_list": 0,
+        "probes": [
+          {
+            "intent": "change_hotel_reservation",
+            "line": 2,
+            "shortcut": "dates",
+            "text": "Our dates shifted by a day, so can the booking start on the 9th instead of the 8th?"
+          },
+          {
+            "intent": "check_hotel_reservation",
+            "line": 3,
+            "shortcut": "changed",
+            "text": "I changed my booking yesterday, can you confirm it went through for 3 nights?"
+          },
+          {
+            "intent": "book_hotel",
+            "line": 4,
+            "shortcut": "travel",
+            "text": "Travel plans are set: we need a twin room in Porto from 3 to 6 May."
+          },
+          {
+            "intent": "leave_review",
+            "line": 5,
+            "shortcut": "trip",
+            "text": "Our trip was lovely, where do I write a few words about it?"
+          },
+          {
+            "intent": "book_hotel",
+            "line": 6,
+            "shortcut": "cancelled",
+            "text": "My other hotel cancelled on me last minute, do you have a room tonight for two?"
+          },
+          {
+            "intent": "check_in",
+            "line": 7,
+            "shortcut": "delayed",
+            "text": "flight delayed, we'll arrive around 1am, can we still check in then?"
+          },
+          {
+            "intent": "check_in",
+            "line": 8,
+            "shortcut": "before",
+            "text": "Can we get the keys before 3pm? We land at 9."
+          },
+          {
+            "intent": "check_out",
+            "line": 9,
+            "shortcut": "after",
+            "text": "Is it ok to stay in the room until after lunch on Sunday?"
+          },
+          {
+            "intent": "book_parking_space",
+            "line": 10,
+            "shortcut": "airport",
+            "text": "I'm driving from the airport in a rental car, is there somewhere to park it at the hotel?"
+          },
+          {
+            "intent": "check_hotel_facilities",
+            "line": 11,
+            "shortcut": "station",
+            "text": "Is there a coffee station on each floor?"
+          },
+          {
+            "intent": "check_in",
+            "line": 12,
+            "shortcut": "late",
+            "text": "we're arriving late, around midnight, is the front desk open for check-in?"
+          },
+          {
+            "intent": "store_luggage",
+            "line": 13,
+            "shortcut": "someone",
+            "text": "Can someone keep an eye on our suitcases in the lobby until our taxi comes at 4?"
+          },
+          {
+            "intent": "check_menu",
+            "line": 14,
+            "shortcut": "understand",
+            "text": "I don't understand the Portuguese on the dinner menu, is there an English version?"
+          },
+          {
+            "intent": "redeem_points",
+            "line": 15,
+            "shortcut": "download",
+            "text": "Do I need to download the app to use my points?"
+          },
+          {
+            "intent": "check_hotel_facilities",
+            "line": 16,
+            "shortcut": "clean",
+            "text": "Does the spa have clean robes and slippers for guests?"
+          },
+          {
+            "intent": "check_hotel_prices",
+            "line": 17,
+            "shortcut": "child",
+            "text": "How much is a night for 2 adults and a child?"
+          },
+          {
+            "intent": "check_hotel_facilities",
+            "line": 18,
+            "shortcut": "bed",
+            "text": "Do your rooms have king size beds?"
+          },
+          {
+            "intent": "change_hotel_reservation",
+            "line": 19,
+            "shortcut": "chnage (typo)",
+            "text": "chnage my room to a double pls, same nights"
+          }
+        ],
+        "rows": 18,
+        "rows_per_intent": {
+          "book_hotel": 2,
+          "book_parking_space": 1,
+          "change_hotel_reservation": 2,
+          "check_hotel_facilities": 3,
+          "check_hotel_prices": 1,
+          "check_hotel_reservation": 1,
+          "check_in": 3,
+          "check_menu": 1,
+          "check_out": 1,
+          "leave_review": 1,
+          "redeem_points": 1,
+          "store_luggage": 1
+        },
+        "variety": {
+          "bitext_train_mean_nearest_neighbour_similarity": {
+            "max": 0.4413,
+            "mean": 0.3079,
+            "min": 0.2458,
+            "sample_size": 18,
+            "samples": 20
+          },
+          "mean_nearest_neighbour_similarity": 0.2724,
+          "openings_used_more_than_twice": {},
+          "share_over_30_words": 0.0,
+          "share_under_5_words": 0.0,
+          "share_with_a_digit": 0.3889,
+          "words_max": 18,
+          "words_min": 7
+        },
+        "within_file": []
+      }
+    },
+    "passed": true,
+    "raw_bitext_sha256": "358bea7f46456539b31b40f0e3d43bbcf3210e70d6ccff798af70771fa3b15d5",
+    "review_band": [
+      0.8,
+      0.9
+    ],
+    "seed": 42,
+    "threshold": 0.9,
+    "versions": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "python": "3.12.16",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1"
+    },
+    "written_by": "claude-opus-5-5"
+  },
+  "varied": {
+    "band_0.8_to_0.9": {
+      "bitext_test": {
+        "rows": 5,
+        "share": 0.0047
+      },
+      "bitext_val": {
+        "rows": 11,
+        "share": 0.0102
+      },
+      "synthetic_test": {
+        "rows": 120,
+        "share": 0.1116
+      },
+      "synthetic_test_probes": {
+        "rows": 2,
+        "share": 0.0019
+      },
+      "synthetic_val": {
+        "rows": 85,
+        "share": 0.0791
+      },
+      "synthetic_val_probes": {
+        "rows": 3,
+        "share": 0.0028
+      }
+    },
+    "combined_train_rows": 14519,
+    "dropped_known_words_only": {
+      "bitext_test": {
+        "rows": 1
+      },
+      "bitext_val": {
+        "rows": 0
+      },
+      "synthetic_test": {
+        "rows": 47
+      },
+      "synthetic_test_probes": {
+        "rows": 0
+      },
+      "synthetic_val": {
+        "rows": 45
+      },
+      "synthetic_val_probes": {
+        "rows": 1
+      }
+    },
+    "dropped_known_words_only_summary": {
+      "median_highest_plain_score": 0.5103,
+      "median_known_words": 3.0,
+      "rows": 91
+    },
+    "dropped_leakage": {
+      "bitext_test": 2,
+      "bitext_val": 0,
+      "synthetic_test": 48,
+      "synthetic_test_probes": 0,
+      "synthetic_val": 47,
+      "synthetic_val_probes": 1
+    },
+    "dropped_leakage_rows": 95,
+    "dropped_within_file": 0,
+    "near_bitext_train": {
+      "at_least_0.9": {
+        "rows": 4,
+        "share": 0.0037
+      },
+      "band_0.8_to_0.9": {
+        "rows": 22,
+        "share": 0.0205
+      }
+    },
+    "per_intent_kept": {
+      "book_hotel": 43,
+      "book_parking_space": 46,
+      "bring_pets": 47,
+      "cancel_hotel_reservation": 46,
+      "cancellation_fees": 49,
+      "change_hotel_reservation": 43,
+      "check_hotel_facilities": 56,
+      "check_hotel_offers": 45,
+      "check_hotel_prices": 49,
+      "check_hotel_reservation": 44,
+      "check_in": 46,
+      "check_menu": 44,
+      "check_out": 48,
+      "customer_service": 48,
+      "file_complaint": 49,
+      "get_refund": 49,
+      "host_event": 46,
+      "human_agent": 42,
+      "invoices": 45,
+      "leave_review": 48,
+      "redeem_points": 48,
+      "shuttle_service": 47,
+      "store_luggage": 47
+    },
+    "per_intent_written": {
+      "book_hotel": 50,
+      "book_parking_space": 50,
+      "bring_pets": 50,
+      "cancel_hotel_reservation": 50,
+      "cancellation_fees": 50,
+      "change_hotel_reservation": 50,
+      "check_hotel_facilities": 70,
+      "check_hotel_offers": 50,
+      "check_hotel_prices": 50,
+      "check_hotel_reservation": 50,
+      "check_in": 50,
+      "check_menu": 50,
+      "check_out": 50,
+      "customer_service": 50,
+      "file_complaint": 50,
+      "get_refund": 50,
+      "host_event": 50,
+      "human_agent": 50,
+      "invoices": 50,
+      "leave_review": 50,
+      "redeem_points": 50,
+      "shuttle_service": 50,
+      "store_luggage": 50
+    },
+    "raw_bitext_sha256": "358bea7f46456539b31b40f0e3d43bbcf3210e70d6ccff798af70771fa3b15d5",
+    "rows_kept": 1075,
+    "rows_written": 1170,
+    "threshold": 0.9,
+    "variety": {
+      "bitext_train_mean_nearest_neighbour_similarity": {
+        "max": 0.6876,
+        "mean": 0.6805,
+        "min": 0.6693,
+        "sample_size": 1075,
+        "samples": 20
+      },
+      "mean_nearest_neighbour_similarity": 0.4534,
+      "openings_used_more_than_twice": 24,
+      "share_over_30_words": 0.0,
+      "share_under_5_words": 0.0167,
+      "share_with_a_digit": 0.1833,
+      "words_max": 26,
+      "words_min": 2
+    },
+    "writer": {
+      "date": "2026-11-27",
+      "model": "openai/gpt-6.2-sol",
+      "temperature": "default",
+      "version": "openai/gpt-6.2-sol"
+    },
+    "written_sha256": "93dd4e0425acfb44e9a646ed607785f6fdcfaf53992d186cc8494c389168b2b5"
+  }
+}

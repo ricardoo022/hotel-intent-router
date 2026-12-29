@@ -1,0 +1,30 @@
+name: PR size
+
+# Its own workflow so that adding the label or the reason line runs it again
+# (re-running an old job would reuse the old label and description).
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited, labeled, unlabeled]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pr-size-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pr-size:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # the count starts at the fork point from the base branch
+
+      - name: Count code lines
+        env:
+          # The branch as it is now: base.sha can be older than a main merged into the PR.
+          BASE: origin/${{ github.event.pull_request.base.ref }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: python3 .github/scripts/pr_size.py --base "$BASE" --head "$HEAD" --event "$GITHUB_EVENT_PATH"

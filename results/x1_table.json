@@ -1,0 +1,287 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "declared_seed": 42,
+  "m4_row": "bitext_varied_train.csv",
+  "m3_layer1": "pass",
+  "llm": {
+    "model": "google/gemini-3.8-flash",
+    "macro_f1": 1.0
+  },
+  "rows": {
+    "bitext_only": {
+      "train_file": "bitext_train.csv",
+      "baseline": {
+        "accuracy": 0.4,
+        "macro_f1": 0.4023,
+        "off_list_auroc": 0.5399,
+        "probes_right": 7,
+        "probes_rows": 18,
+        "ci95": [
+          0.3313,
+          0.4508
+        ]
+      },
+      "distilbert": {
+        "42": {
+          "accuracy": 0.5478,
+          "macro_f1": 0.5269,
+          "off_list_auroc": 0.6721,
+          "probes_right": 10,
+          "probes_rows": 18,
+          "ci95": [
+            0.461,
+            0.5748
+          ],
+          "mcnemar": {
+            "only_distilbert_right": 48,
+            "only_baseline_right": 14,
+            "p_value": 1.7428522601631996e-05
+          },
+          "layer1_pass": true,
+          "train_file_recorded": false
+        },
+        "43": {
+          "accuracy": 0.5565,
+          "macro_f1": 0.5205,
+          "off_list_auroc": 0.6276,
+          "probes_right": 8,
+          "probes_rows": 18,
+          "ci95": [
+            0.4509,
+            0.5679
+          ],
+          "mcnemar": {
+            "only_distilbert_right": 50,
+            "only_baseline_right": 14,
+            "p_value": 7.069487542545679e-06
+          },
+          "layer1_pass": true,
+          "train_file_recorded": true
+        },
+        "44": {
+          "accuracy": 0.5652,
+          "macro_f1": 0.5406,
+          "off_list_auroc": 0.6063,
+          "probes_right": 9,
+          "probes_rows": 18,
+          "ci95": [
+            0.4687,
+            0.589
+          ],
+          "mcnemar": {
+            "only_distilbert_right": 55,
+            "only_baseline_right": 17,
+            "p_value": 8.14003082672391e-06
+          },
+          "layer1_pass": true,
+          "train_file_recorded": true
+        },
+        "45": {
+          "accuracy": 0.5391,
+          "macro_f1": 0.5025,
+          "off_list_auroc": 0.6415,
+          "probes_right": 8,
+          "probes_rows": 18,
+          "ci95": [
+            0.4325,
+            0.5488
+          ],
+          "mcnemar": {
+            "only_distilbert_right": 46,
+            "only_baseline_right": 14,
+            "p_value": 4.223704562267977e-05
+          },
+          "layer1_pass": true,
+          "train_file_recorded": true
+        },
+        "46": {
+          "accuracy": 0.5826,
+          "macro_f1": 0.5603,
+          "off_list_auroc": 0.5857,
+          "probes_right": 10,
+          "probes_rows": 18,
+          "ci95": [
+            0.49,
+            0.6064
+          ],
+          "mcnemar": {
+            "only_distilbert_right": 50,
+            "only_baseline_right": 8,
+            "p_value": 1.5702617754687065e-08
+          },
+          "layer1_pass": true,
+          "train_file_recorded": true
+        }
+      },
+      "summary": {
+        "macro_f1": {
+          "mean": 0.5302,
+          "sd": 0.0217
+        },
+        "accuracy": {
+          "mean": 0.5582,
+          "sd": 0.0167
+        },
+        "off_list_auroc": {
+          "mean": 0.6266,
+          "sd": 0.0331
+        },
+        "probes_right": {
+          "mean": 9.0,
+          "sd": 1.0
+        },
+        "others_passing": 4,
+        "others": 4,
+        "verdict": "pass"
+      },
+      "layer2": {
+        "gap_points": 47.31,
+        "band": "miss",
+        "gap_points_mean_seeds": 46.98
+      }
+    },
+    "bitext_varied": {
+      "train_file": "bitext_varied_train.csv",
+      "baseline": {
+        "accuracy": 0.6217,
+        "macro_f1": 0.6271,
+        "off_list_auroc": 0.6439,
+        "probes_right": 13,
+        "probes_rows": 18,
+        "ci95": [
+          0.5529,
+          0.6739
+        ]
+      },
+      "distilbert": {
+        "42": {
+          "accuracy": 0.8435,
+          "macro_f1": 0.8415,
+          "off_list_auroc": 0.7532,
+          "probes_right": 16,
+          "probes_rows": 18,
+          "ci95": [
+            0.7809,
+            0.8813
+          ],
+          "mcnemar": {
+            "only_distilbert_right": 61,
+            "only_baseline_right": 10,
+            "p_value": 4.6446053760977124e-10
+          },
+          "layer1_pass": true,
+          "train_file_recorded": true
+        },
+        "43": {
+          "accuracy": 0.8348,
+          "macro_f1": 0.8322,
+          "off_list_auroc": 0.761,
+          "probes_right": 17,
+          "probes_rows": 18,
+          "ci95": [
+            0.7751,
+            0.8708
+          ],
+          "mcnemar": {
+            "only_distilbert_right": 60,
+            "only_baseline_right": 11,
+            "p_value": 2.633328534504438e-09
+          },
+          "layer1_pass": true,
+          "train_file_recorded": true
+        },
+        "44": {
+          "accuracy": 0.8435,
+          "macro_f1": 0.8422,
+          "off_list_auroc": 0.7957,
+          "probes_right": 16,
+          "probes_rows": 18,
+          "ci95": [
+            0.7842,
+            0.8812
+          ],
+          "mcnemar": {
+            "only_distilbert_right": 63,
+            "only_baseline_right": 12,
+            "p_value": 1.693839376410126e-09
+          },
+          "layer1_pass": true,
+          "train_file_recorded": true
+        },
+        "45": {
+          "accuracy": 0.8478,
+          "macro_f1": 0.8455,
+          "off_list_auroc": 0.786,
+          "probes_right": 16,
+          "probes_rows": 18,
+          "ci95": [
+            0.7877,
+            0.8826
+          ],
+          "mcnemar": {
+            "only_distilbert_right": 62,
+            "only_baseline_right": 10,
+            "p_value": 2.6890686575861277e-10
+          },
+          "layer1_pass": true,
+          "train_file_recorded": true
+        },
+        "46": {
+          "accuracy": 0.8304,
+          "macro_f1": 0.8298,
+          "off_list_auroc": 0.7691,
+          "probes_right": 17,
+          "probes_rows": 18,
+          "ci95": [
+            0.7686,
+            0.8677
+          ],
+          "mcnemar": {
+            "only_distilbert_right": 58,
+            "only_baseline_right": 10,
+            "p_value": 2.361627111046021e-09
+          },
+          "layer1_pass": true,
+          "train_file_recorded": true
+        }
+      },
+      "summary": {
+        "macro_f1": {
+          "mean": 0.8382,
+          "sd": 0.0068
+        },
+        "accuracy": {
+          "mean": 0.84,
+          "sd": 0.0072
+        },
+        "off_list_auroc": {
+          "mean": 0.773,
+          "sd": 0.0176
+        },
+        "probes_right": {
+          "mean": 16.4,
+          "sd": 0.5477
+        },
+        "others_passing": 4,
+        "others": 4,
+        "verdict": "pass"
+      },
+      "layer2": {
+        "gap_points": 15.85,
+        "band": "miss",
+        "gap_points_mean_seeds": 16.18
+      }
+    }
+  },
+  "notes": [
+    "Off-list AUROC and the shortcut probes are read-only here: no threshold or choice uses them.",
+    "The probes are optimistic in the new-data row: its training messages were written with the same shortcut words.",
+    "Every gain is on synthetic validation messages, not on real guest messages."
+  ]
+}

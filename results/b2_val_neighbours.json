@@ -1,0 +1,43 @@
+{
+  "threshold": 0.8,
+  "rows": 230,
+  "near_rows": 39,
+  "models": {
+    "baseline": {
+      "near_right": 19,
+      "near_accuracy": 0.4872,
+      "far_right": 73,
+      "far_accuracy": 0.3822
+    },
+    "baseline_varied": {
+      "near_right": 26,
+      "near_accuracy": 0.6667,
+      "far_right": 117,
+      "far_accuracy": 0.6126
+    },
+    "distilbert": {
+      "near_right": 25,
+      "near_accuracy": 0.641,
+      "far_right": 101,
+      "far_accuracy": 0.5288
+    },
+    "distilbert_varied": {
+      "near_right": 36,
+      "near_accuracy": 0.9231,
+      "far_right": 158,
+      "far_accuracy": 0.8272
+    }
+  },
+  "paired_between_training_sets": {
+    "baseline": {
+      "only_varied_right": 52,
+      "only_bitext_right": 1,
+      "p_value": 1.199040866595169e-14
+    },
+    "distilbert": {
+      "only_varied_right": 73,
+      "only_bitext_right": 5,
+      "p_value": 1.4966458740841218e-16
+    }
+  }
+}

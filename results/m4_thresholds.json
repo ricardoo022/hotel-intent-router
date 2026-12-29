@@ -1,0 +1,269 @@
+{
+  "rule": "keep 95% of 230 in-list synthetic val rows: 219th highest confidence; kept if confidence >= threshold",
+  "distilbert": {
+    "threshold": 0.439642,
+    "threshold_without_temperature": 0.451186,
+    "same_routing_without_temperature": true,
+    "off_list_auroc": 0.7537,
+    "performance": {
+      "in_list_kept": 219,
+      "in_list_to_reception": 11,
+      "in_list_kept_pct": 95.2174,
+      "in_list_to_reception_wrong": 8,
+      "in_list_to_reception_right": 3,
+      "off_list_caught": 11,
+      "off_list_missed": 39,
+      "off_list_caught_pct": 22.0
+    },
+    "uncaught_off_list": [
+      {
+        "text": "Someone took my bag from the lobby while I was checking out!",
+        "predicted": "store_luggage",
+        "confidence_raw": 0.9946,
+        "confidence_scaled": 0.9927
+      },
+      {
+        "text": "Please change the sheets, my son spilled juice on the bed.",
+        "predicted": "change_hotel_reservation",
+        "confidence_raw": 0.9931,
+        "confidence_scaled": 0.9908
+      },
+      {
+        "text": "A dog has been barking in the room next to ours for an hour.",
+        "predicted": "bring_pets",
+        "confidence_raw": 0.9893,
+        "confidence_scaled": 0.986
+      },
+      {
+        "text": "best way to get a taxi to the stadium?",
+        "predicted": "shuttle_service",
+        "confidence_raw": 0.9869,
+        "confidence_scaled": 0.9834
+      },
+      {
+        "text": "Could you ring my room at 6 tomorrow? I've got an early airport transfer and don't trust my phone.",
+        "predicted": "shuttle_service",
+        "confidence_raw": 0.9741,
+        "confidence_scaled": 0.9677
+      },
+      {
+        "text": "Can we have fresh towels, please?",
+        "predicted": "check_hotel_facilities",
+        "confidence_raw": 0.9705,
+        "confidence_scaled": 0.9633
+      },
+      {
+        "text": "There's been no hot water in the shower since we checked in yesterday.",
+        "predicted": "check_hotel_facilities",
+        "confidence_raw": 0.9672,
+        "confidence_scaled": 0.9593
+      },
+      {
+        "text": "Ordering dinner to the room: one margherita, one Caesar salad. Name's Ivanova, 6th floor.",
+        "predicted": "check_menu",
+        "confidence_raw": 0.9665,
+        "confidence_scaled": 0.9588
+      },
+      {
+        "text": "Breakfast in bed tomorrow at 8 for two, please: eggs, toast, orange juice.",
+        "predicted": "check_menu",
+        "confidence_raw": 0.9649,
+        "confidence_scaled": 0.9569
+      },
+      {
+        "text": "need extra pillows in 604",
+        "predicted": "change_hotel_reservation",
+        "confidence_raw": 0.964,
+        "confidence_scaled": 0.9558
+      },
+      {
+        "text": "Could we get two club sandwiches and a pot of tea sent to room 410?",
+        "predicted": "check_menu",
+        "confidence_raw": 0.9565,
+        "confidence_scaled": 0.9471
+      },
+      {
+        "text": "Where's the nearest pharmacy?",
+        "predicted": "check_hotel_facilities",
+        "confidence_raw": 0.9563,
+        "confidence_scaled": 0.9466
+      },
+      {
+        "text": "Is the pharmacy next to the train station open late on Sundays?",
+        "predicted": "check_hotel_facilities",
+        "confidence_raw": 0.9485,
+        "confidence_scaled": 0.9378
+      },
+      {
+        "text": "The people next door in 409 are shouting, can you do something?",
+        "predicted": "human_agent",
+        "confidence_raw": 0.9404,
+        "confidence_scaled": 0.9284
+      },
+      {
+        "text": "The barrier at the exit of your garage won't open and I'm stuck in the car.",
+        "predicted": "book_parking_space",
+        "confidence_raw": 0.9059,
+        "confidence_scaled": 0.8896
+      },
+      {
+        "text": "I'd like a bottle of red wine brought up to 233.",
+        "predicted": "check_menu",
+        "confidence_raw": 0.903,
+        "confidence_scaled": 0.8871
+      },
+      {
+        "text": "Any good seafood places within walking distance?",
+        "predicted": "check_menu",
+        "confidence_raw": 0.9,
+        "confidence_scaled": 0.8853
+      },
+      {
+        "text": "Would someone be able to vacuum? There's sand everywhere from the beach.",
+        "predicted": "check_hotel_facilities",
+        "confidence_raw": 0.8988,
+        "confidence_scaled": 0.8818
+      },
+      {
+        "text": "Our shower drain is blocked and the bathroom is flooding a bit.",
+        "predicted": "check_hotel_facilities",
+        "confidence_raw": 0.8956,
+        "confidence_scaled": 0.8788
+      },
+      {
+        "text": "Can you send up some ice and lemons? Room 19.",
+        "predicted": "check_menu",
+        "confidence_raw": 0.8752,
+        "confidence_scaled": 0.8566
+      },
+      {
+        "text": "Our dog knocked a glass over, could someone come and clean the floor in room 27?",
+        "predicted": "bring_pets",
+        "confidence_raw": 0.8672,
+        "confidence_scaled": 0.8475
+      },
+      {
+        "text": "AC is blowing warm air and it's 30 degrees in here",
+        "predicted": "check_hotel_facilities",
+        "confidence_raw": 0.8571,
+        "confidence_scaled": 0.8356
+      },
+      {
+        "text": "Is the beach safe for swimming with kids this time of year?",
+        "predicted": "check_hotel_facilities",
+        "confidence_raw": 0.839,
+        "confidence_scaled": 0.8173
+      },
+      {
+        "text": "Could someone bring a pot of chamomile tea up to 512 before midnight?",
+        "predicted": "check_menu",
+        "confidence_raw": 0.7784,
+        "confidence_scaled": 0.7581
+      },
+      {
+        "text": "my daughter's teddy is missing, it's a brown bunny, we left this morning",
+        "predicted": "bring_pets",
+        "confidence_raw": 0.7623,
+        "confidence_scaled": 0.7399
+      },
+      {
+        "text": "Our room hasn't been made up yet and it's 4pm.",
+        "predicted": "check_hotel_reservation",
+        "confidence_raw": 0.7603,
+        "confidence_scaled": 0.7388
+      },
+      {
+        "text": "hungry, can someone bring food up",
+        "predicted": "check_menu",
+        "confidence_raw": 0.6848,
+        "confidence_scaled": 0.6694
+      },
+      {
+        "text": "Has anyone handed in a black wallet? Lost it near the pool.",
+        "predicted": "store_luggage",
+        "confidence_raw": 0.6672,
+        "confidence_scaled": 0.6495
+      },
+      {
+        "text": "Lost and found?",
+        "predicted": "check_out",
+        "confidence_raw": 0.6693,
+        "confidence_scaled": 0.6458
+      },
+      {
+        "text": "Supermarket open on Sunday nearby?",
+        "predicted": "check_hotel_facilities",
+        "confidence_raw": 0.668,
+        "confidence_scaled": 0.6445
+      },
+      {
+        "text": "Key card stopped working, I'm locked out of 515.",
+        "predicted": "check_out",
+        "confidence_raw": 0.6525,
+        "confidence_scaled": 0.6308
+      },
+      {
+        "text": "Can I get a wake-up call for 4:45 on Thursday? Early flight.",
+        "predicted": "check_in",
+        "confidence_raw": 0.653,
+        "confidence_scaled": 0.6283
+      },
+      {
+        "text": "Set a wakeup for me tomorrow, 06:15, name Petrov",
+        "predicted": "check_hotel_reservation",
+        "confidence_raw": 0.6494,
+        "confidence_scaled": 0.6241
+      },
+      {
+        "text": "I think I left my phone charger in room 210 when I checked out yesterday.",
+        "predicted": "invoices",
+        "confidence_raw": 0.6212,
+        "confidence_scaled": 0.6002
+      },
+      {
+        "text": "there's music blasting from upstairs at 2am",
+        "predicted": "leave_review",
+        "confidence_raw": 0.5752,
+        "confidence_scaled": 0.5476
+      },
+      {
+        "text": "Our passports might still be in the room safe and we're already at the airport. Please check room 702!",
+        "predicted": "check_in",
+        "confidence_raw": 0.5215,
+        "confidence_scaled": 0.5077
+      },
+      {
+        "text": "I think I left my jacket on the airport shuttle this morning, dark green with a hood. Has the driver found it?",
+        "predicted": "shuttle_service",
+        "confidence_raw": 0.5014,
+        "confidence_scaled": 0.4838
+      },
+      {
+        "text": "Can somebody stop the drilling? It's Sunday morning.",
+        "predicted": "cancel_hotel_reservation",
+        "confidence_raw": 0.4816,
+        "confidence_scaled": 0.4581
+      },
+      {
+        "text": "noisy neighbours again, room 330",
+        "predicted": "leave_review",
+        "confidence_raw": 0.4728,
+        "confidence_scaled": 0.4545
+      }
+    ]
+  },
+  "baseline": {
+    "threshold": 0.085905,
+    "off_list_auroc": 0.6439,
+    "performance": {
+      "in_list_kept": 219,
+      "in_list_to_reception": 11,
+      "in_list_kept_pct": 95.2174,
+      "in_list_to_reception_wrong": 8,
+      "in_list_to_reception_right": 3,
+      "off_list_caught": 5,
+      "off_list_missed": 45,
+      "off_list_caught_pct": 10.0
+    }
+  }
+}

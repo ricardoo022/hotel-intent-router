@@ -1,0 +1,13 @@
+.git
+**/*.pyc
+**/__pycache__
+notebooks
+data
+.env
+.claude
+.venv
+venv
+*.lock
+.gitignore
+models
+.superpowers

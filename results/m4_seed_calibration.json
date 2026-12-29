@@ -1,0 +1,42 @@
+{
+  "42": {
+    "temperature": 1.037444,
+    "threshold": 0.439642,
+    "converged": true,
+    "rows_matching": 280,
+    "rows": 280,
+    "weights_sha256": "99b083cc2079d5464fe92ad9648c5ee8dbdbd9e656d98059a28bc60900be950f"
+  },
+  "43": {
+    "temperature": 1.134304,
+    "threshold": 0.346084,
+    "converged": true,
+    "rows_matching": 280,
+    "rows": 280,
+    "weights_sha256": "1ae474e64af24eb18693bbca49359bc68a52f8095b9e2588f4d5bf1b13155d6c"
+  },
+  "44": {
+    "temperature": 1.106904,
+    "threshold": 0.407173,
+    "converged": true,
+    "rows_matching": 280,
+    "rows": 280,
+    "weights_sha256": "3a91aa4e8d740185f0e1c4f2e8aca76ae4bfa1b1d6466f5d377b5c85908d035d"
+  },
+  "45": {
+    "temperature": 1.098825,
+    "threshold": 0.376068,
+    "converged": true,
+    "rows_matching": 280,
+    "rows": 280,
+    "weights_sha256": "88a7d93f975b064ef6928a1f23b70536a6316838fb0b1f53fda95f70ffe0356c"
+  },
+  "46": {
+    "temperature": 1.134219,
+    "threshold": 0.354278,
+    "converged": true,
+    "rows_matching": 280,
+    "rows": 280,
+    "weights_sha256": "f43ba56b7b35b13d939b1934c7f5daee52af49d8b95dbdfc8f87bfcf6ee921a2"
+  }
+}

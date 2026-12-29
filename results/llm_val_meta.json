@@ -1,0 +1,60 @@
+{
+  "model": "google/gemini-3.8-flash",
+  "temperature": 0,
+  "prompt": "You route a hotel guest's message to one action.\n\nRule: the label is what the guest wants the hotel to do or tell them right now. If two intents fit, use the \"Not this\" notes.\n\nIntents:\n\nReservations\n- book_hotel: find, look for or book a new hotel stay. Example: \"Need a double room in Lisbon for 12–14 March\". Not this: changing an existing booking is change_hotel_reservation.\n- change_hotel_reservation: modify an existing booking (dates, room, details, or add nights, guests, children, beds or rooms). Examples: \"Can I move my booking to next weekend?\", \"Can I add my sister to our booking?\"\n- cancel_hotel_reservation: cancel an existing booking. Example: \"Please cancel my stay, my flight got cancelled\". Not this: asking only what cancelling costs is cancellation_fees.\n- check_hotel_reservation: see or confirm details of an existing booking. Example: \"Can you confirm my booking under Silva?\"\n- cancellation_fees: ask about cancellation or early termination fees or policy. Example: \"Is there a fee if I cancel 2 days before?\" Not this: actually cancelling is cancel_hotel_reservation.\n\nPrices and offers\n- check_hotel_prices: ask regular room or hotel prices. Example: \"How much is a double room per night?\" Not this: deals, discounts and promotions are check_hotel_offers.\n- check_hotel_offers: ask about deals, offers, promotions, packages. Example: \"Any special offers for a weekend stay?\" Not this: a plain price is check_hotel_prices.\n- redeem_points: use loyalty or reward points. Example: \"Can I pay part of the stay with my points?\"\n\nArrival and departure\n- check_in: check in, check-in information or times, early check-in. Example: \"Can we check in at 10am?\" Not this: storing bags before check-in is store_luggage.\n- check_out: check out, check-out information or times, late check-out. Example: \"Could we leave the room at 2pm instead of 12?\" Not this: storing bags after check-out is store_luggage.\n- store_luggage: leave or collect luggage before check-in or after check-out. Example: \"Can we leave our bags at reception after checkout?\"\n- shuttle_service: book or ask about a transfer or shuttle (airport, station). Example: \"Do you have a shuttle from the airport?\" Not this: parking is book_parking_space.\n- book_parking_space: book or ask about parking at the hotel. Example: \"Is there parking for 2 cars?\"\n- bring_pets: bring pets, pet policy. Example: \"Can we bring our small dog?\"\n\nHotel services and information\n- check_hotel_facilities: ask what facilities, amenities or services the hotel or room has. Examples: \"Does the room have a kettle?\", \"Do you have a gym?\"\n- check_menu: see the hotel menu or what food is served. Example: \"What's on the dinner menu tonight?\"\n- host_event: organise an event, party or meeting at the hotel. Example: \"We'd like to host a 40-person birthday dinner\"\n\nMoney after the stay\n- invoices: get, see or download a bill or invoice. Example: \"I need the invoice with my company VAT number\"\n- get_refund: get money back. Example: \"Still waiting for the refund for my cancelled room\"\n\nFeedback and contact\n- file_complaint: make a formal complaint about the hotel, room or staff. Example: \"I want to file a complaint about how the staff treated us\"\n- leave_review: leave a review or opinion. Example: \"Where can I leave a review? Loved the stay\"\n- customer_service: contact customer service or support (call, email, talk). Example: \"What's your customer support email?\" Not this: asking only for a person or a human is human_agent.\n- human_agent: talk to a human, a person or an agent, often after the bot fails. Example: \"I don't understand, let me talk to a real person\" Not this: naming \"customer service\" is customer_service.\n\nAnswer with the one intent that fits the guest's message best.",
+  "date": "2026-11-27",
+  "served_models": [
+    "google/gemini-3.8-flash"
+  ],
+  "providers": [
+    "Google AI Studio"
+  ],
+  "invalid_answers": [],
+  "notes": [
+    "Synthetic val messages and labels were written by Claude.",
+    "The LLM got the label definitions that guided the synthetic sets.",
+    "Response time includes the network and the provider, so it is not a like-for-like comparison with a model running on a local CPU."
+  ],
+  "metrics": {
+    "rows": 230,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "bootstrap": {
+      "resamples": 2000,
+      "seed": 42
+    },
+    "invalid": 0,
+    "cost_usd": {
+      "total": 0.247047,
+      "average": 0.00107412,
+      "rows_with_cost": 230,
+      "rows_without_cost": 0
+    },
+    "response_seconds": {
+      "median": 2.811,
+      "p95": 3.688
+    },
+    "gap_to_distilbert": {
+      "llm": {
+        "macro_f1": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "distilbert_seed42": {
+        "macro_f1": 0.5269,
+        "ci95": [
+          0.461,
+          0.5748
+        ]
+      },
+      "gap_points": 47.31,
+      "band": "miss"
+    }
+  }
+}

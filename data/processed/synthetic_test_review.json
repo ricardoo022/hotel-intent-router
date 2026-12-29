@@ -1,0 +1,163 @@
+{
+  "file_sha256": "dd4c63161acff24cc5a4b26ec88dd04c6a66bf8888c807b1670213ccb59dde26",
+  "blind_check": {
+    "agent": "file-searcher subagent (claude-haiku-5-5), fresh context, saw only the guide and the messages",
+    "guide": "docs/labelling-guide.md (23 intents)",
+    "sample": "two runs, same checker and guide. Run 1 (seed 42): 3 in-list per intent (69) and 15 off-list drawn at random from synthetic_test, plus all 30 test probes (not sampled): 112/114. Run 2 (after the ml-judge review): every one of the 20 off-list messages rewritten as look-alikes, mixed with 20 in-list messages drawn at random (seed 42) from those not in run 1: 40/40. All 23 intents covered.",
+    "sample_seed": 42,
+    "sample_size": 154,
+    "agree": 152,
+    "disagreements": [
+      {
+        "line": 462,
+        "text": "My son has a high fever, can you call a doctor to the room?",
+        "label": "",
+        "blind_label": "book_parking_space",
+        "settled": "label kept: off-list (medical help); no reading of the guide gives parking, checker slip"
+      },
+      {
+        "line": 234,
+        "text": "Valet available on arrival?",
+        "label": "book_parking_space",
+        "blind_label": "check_hotel_facilities",
+        "settled": "label kept (user's decision 2026-11-23): valet is parking, which the guide's book_parking_space covers ('book or ask about parking'); hard but correct, boundary logged in the audit"
+      }
+    ],
+    "probes": "30/30 agree",
+    "date": "2026-11-23",
+    "details": "docs/reviews/m1.2-b3-blind-check.md",
+    "intents_covered": [
+      "book_hotel",
+      "book_parking_space",
+      "bring_pets",
+      "cancel_hotel_reservation",
+      "cancellation_fees",
+      "change_hotel_reservation",
+      "check_hotel_facilities",
+      "check_hotel_offers",
+      "check_hotel_prices",
+      "check_hotel_reservation",
+      "check_in",
+      "check_menu",
+      "check_out",
+      "customer_service",
+      "file_complaint",
+      "get_refund",
+      "host_event",
+      "human_agent",
+      "invoices",
+      "leave_review",
+      "redeem_points",
+      "shuttle_service",
+      "store_luggage"
+    ],
+    "from_set": 124,
+    "from_probes": 30,
+    "runs": [
+      {
+        "date": "2026-11-23",
+        "sample_size": 114,
+        "agree": 112
+      },
+      {
+        "date": "2026-11-23",
+        "sample_size": 40,
+        "agree": 40,
+        "note": "all 20 look-alikes read as off-list"
+      }
+    ]
+  },
+  "hand_review": {
+    "band": "closest Bitext row 0.8-0.9 (plain or second-pass score)",
+    "read": 17,
+    "rewritten": 5,
+    "in_band_now": 10,
+    "note": "17 messages were in the band across drafts and all were read; 5 read like Bitext and were rewritten; the final file has 10 in the band, all read. The probe file has none in the band.",
+    "rows": "the 10 rows now in the band, each with its closest Bitext row, are listed in results/data_report.json -> synthetic.files.synthetic_test.bitext_check.closest_bitext_0.8_to_0.9"
+  },
+  "off_list_look_alikes": {
+    "note": "off-list messages written to borrow the wording of one in-list intent (B2 fix pack; ml-judge B3 finding); rewritten after review, 2 per off-list kind",
+    "rows": [
+      {
+        "line": 434,
+        "resembles": "check_menu"
+      },
+      {
+        "line": 433,
+        "resembles": "check_hotel_facilities"
+      },
+      {
+        "line": 449,
+        "resembles": "check_out"
+      },
+      {
+        "line": 448,
+        "resembles": "check_hotel_prices"
+      },
+      {
+        "line": 453,
+        "resembles": "host_event"
+      },
+      {
+        "line": 460,
+        "resembles": "human_agent"
+      },
+      {
+        "line": 465,
+        "resembles": "file_complaint"
+      },
+      {
+        "line": 469,
+        "resembles": "check_hotel_facilities"
+      },
+      {
+        "line": 480,
+        "resembles": "change_hotel_reservation"
+      },
+      {
+        "line": 478,
+        "resembles": "invoices"
+      },
+      {
+        "line": 483,
+        "resembles": "check_hotel_facilities"
+      },
+      {
+        "line": 488,
+        "resembles": "check_in"
+      },
+      {
+        "line": 496,
+        "resembles": "check_hotel_offers"
+      },
+      {
+        "line": 500,
+        "resembles": "cancel_hotel_reservation"
+      },
+      {
+        "line": 504,
+        "resembles": "store_luggage"
+      },
+      {
+        "line": 507,
+        "resembles": "invoices"
+      },
+      {
+        "line": 515,
+        "resembles": "shuttle_service"
+      },
+      {
+        "line": 520,
+        "resembles": "book_parking_space"
+      },
+      {
+        "line": 531,
+        "resembles": "check_in"
+      },
+      {
+        "line": 527,
+        "resembles": "change_hotel_reservation"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+You check situations for a hotel message set. Reply with a JSON object mapping each refused number string to a short reason, and nothing else; an empty object means all are fine.

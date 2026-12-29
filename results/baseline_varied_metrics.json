@@ -1,0 +1,121 @@
+{
+  "settings": {
+    "features": {
+      "lowercase": true,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "sublinear_tf": false
+    },
+    "classifier": {
+      "C": 1.0,
+      "solver": "lbfgs",
+      "max_iter": 3000,
+      "class_weight": null,
+      "random_state": 42
+    }
+  },
+  "train_file": "bitext_varied_train.csv",
+  "train_rows": 14519,
+  "bitext_val": {
+    "rows": 1680,
+    "accuracy": 0.9893,
+    "macro_f1": 0.9913,
+    "recall_per_intent": {
+      "book_hotel": 1.0,
+      "book_parking_space": 1.0,
+      "bring_pets": 0.9872,
+      "cancel_hotel_reservation": 0.9275,
+      "cancellation_fees": 1.0,
+      "change_hotel_reservation": 0.9574,
+      "check_hotel_facilities": 1.0,
+      "check_hotel_offers": 1.0,
+      "check_hotel_prices": 1.0,
+      "check_hotel_reservation": 1.0,
+      "check_in": 1.0,
+      "check_menu": 0.9853,
+      "check_out": 1.0,
+      "customer_service": 0.9811,
+      "file_complaint": 1.0,
+      "get_refund": 1.0,
+      "host_event": 1.0,
+      "human_agent": 1.0,
+      "invoices": 0.9467,
+      "leave_review": 1.0,
+      "redeem_points": 1.0,
+      "shuttle_service": 1.0,
+      "store_luggage": 1.0
+    }
+  },
+  "synthetic_val": {
+    "in_list_rows": 230,
+    "off_list_rows": 50,
+    "accuracy": 0.6217,
+    "macro_f1": 0.6271,
+    "recall_per_intent": {
+      "book_hotel": 0.6,
+      "book_parking_space": 0.7,
+      "bring_pets": 0.8,
+      "cancel_hotel_reservation": 0.6,
+      "cancellation_fees": 0.5,
+      "change_hotel_reservation": 0.8,
+      "check_hotel_facilities": 0.3,
+      "check_hotel_offers": 0.4,
+      "check_hotel_prices": 0.7,
+      "check_hotel_reservation": 0.6,
+      "check_in": 0.5,
+      "check_menu": 0.6,
+      "check_out": 0.4,
+      "customer_service": 0.8,
+      "file_complaint": 0.2,
+      "get_refund": 0.6,
+      "host_event": 0.3,
+      "human_agent": 0.9,
+      "invoices": 0.9,
+      "leave_review": 0.7,
+      "redeem_points": 1.0,
+      "shuttle_service": 0.7,
+      "store_luggage": 0.7
+    },
+    "off_list_auroc": 0.6439
+  },
+  "synthetic_val_probes": {
+    "rows": 18,
+    "right": 13,
+    "wrong": 5,
+    "wrong_probes": [
+      {
+        "text": "Our dates shifted by a day, so can the booking start on the 9th instead of the 8th?",
+        "shortcut": "dates",
+        "gold": "change_hotel_reservation",
+        "predicted": "check_hotel_facilities"
+      },
+      {
+        "text": "I changed my booking yesterday, can you confirm it went through for 3 nights?",
+        "shortcut": "changed",
+        "gold": "check_hotel_reservation",
+        "predicted": "cancel_hotel_reservation"
+      },
+      {
+        "text": "Can we get the keys before 3pm? We land at 9.",
+        "shortcut": "before",
+        "gold": "check_in",
+        "predicted": "host_event"
+      },
+      {
+        "text": "Is it ok to stay in the room until after lunch on Sunday?",
+        "shortcut": "after",
+        "gold": "check_out",
+        "predicted": "bring_pets"
+      },
+      {
+        "text": "Do your rooms have king size beds?",
+        "shortcut": "bed",
+        "gold": "check_hotel_facilities",
+        "predicted": "change_hotel_reservation"
+      }
+    ]
+  }
+}

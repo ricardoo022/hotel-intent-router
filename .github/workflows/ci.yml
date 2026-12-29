@@ -1,0 +1,122 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  # Cancel superseded PR runs only; every push to main keeps its own result.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # "Spec PR plan" diffs from the fork point
+
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          # Same uv as local development; uv_build in pyproject.toml requires <0.14.
+          version: "0.13.6"
+          enable-cache: true
+          cache-dependency-glob: uv.lock
+          cache-python: true
+
+      # Python comes from .python-version; --locked fails if uv.lock is out of date.
+      - name: Install
+        id: install
+        run: uv sync --locked
+
+      # Four kinds of tests skip here, each for a missing input that is not in git: raw Bitext
+      # (data/raw/), the M4 checkpoint and the rest of models/ (also needed by the Docker service
+      # tests), and the live paid LLM test (RUN_LIVE_LLM=1). Nothing fakes them to make them run.
+      # -rs in pyproject.toml lists each skip; the warning puts the count on the run summary.
+      - name: Tests
+        run: |
+          set -o pipefail  # default run shell lacks it: without it, tee would hide a test failure
+          uv run pytest | tee "$RUNNER_TEMP/pytest.log"
+          skipped=$(grep -oE '[0-9]+ skipped' "$RUNNER_TEMP/pytest.log" | tail -1 || true)
+          if [ -n "$skipped" ]; then
+            echo "::warning title=Tests skipped::$skipped (CI has no raw Bitext, no models/ or M4 checkpoint, so the Docker service tests skip too, and no paid live LLM run)"
+          fi
+
+      # Specs this PR adds or changes must plan their PRs (writing-specs, "PR plan").
+      - name: Spec PR plan
+        if: ${{ !cancelled() && github.event_name == 'pull_request' }}
+        env:
+          # The branch as it is now: base.sha can be older than a main merged into the PR.
+          BASE: origin/${{ github.event.pull_request.base.ref }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: python3 .github/scripts/check_spec_plan.py --base "$BASE" --head "$HEAD"
+
+      # Each spec index must list the items in its folder.
+      - name: Spec indexes
+        if: ${{ !cancelled() }}
+        run: python3 .github/scripts/check_doc_index.py
+
+      - name: Lint
+        # Run every check even if an earlier one failed, so one CI run shows all problems.
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: uv run ruff check --output-format=github .
+
+      - name: Format
+        # Run every check even if an earlier one failed, so one CI run shows all problems.
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: uv run ruff format --check .
+
+      # .agents/ and .codex/ are generated from .claude/; a hand edit to either side is drift.
+      - name: Codex copy in sync
+        if: ${{ !cancelled() }}
+        run: python3 .github/scripts/sync_agents.py --check
+
+  # Re-runs the verify-hotel-router capture for the baseline on a clean runner and
+  # compares what it wrote with the committed results/. No model, no network: the step reads
+  # only data/processed/. A broken run still exits 0, so the verdict is cmp plus the re-score, never the exit code.
+  verify-baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          version: "0.13.6"
+          enable-cache: true
+          cache-dependency-glob: uv.lock
+          cache-python: true
+
+      - name: Install
+        run: uv sync --locked
+
+      - name: Train baseline (capture)
+        run: |
+          EVID="$RUNNER_TEMP/evidence"; OUT="$RUNNER_TEMP/out"; mkdir -p "$OUT"
+          # capture.sh returns the script's exit code; the verdict below does not depend on it.
+          .claude/skills/verify-hotel-router/scripts/capture.sh "$EVID" train-baseline -- \
+            uv run python scripts/04_train_baseline.py --out-dir "$OUT" || true
+
+      - name: Outputs match committed results/
+        run: |
+          EVID="$RUNNER_TEMP/evidence"; OUT="$RUNNER_TEMP/out"; fail=0
+          for f in baseline_metrics.json baseline_predictions_val.csv; do
+            if cmp "$OUT/$f" "results/$f"; then echo "$f identical"
+            else echo "::error title=Baseline output differs::$f differs from committed results/$f"; fail=1; fi
+          done
+          exit $fail
+
+      # cmp only proves the run matches files the same code wrote. This recomputes accuracy,
+      # macro-F1 and probes from the predictions csv with plain sklearn (no hotel_router import)
+      # and compares them with the printed summary and the committed metrics.
+      - name: Independent re-score
+        # Run even if cmp failed, so one CI run shows both problems.
+        if: ${{ !cancelled() }}
+        run: |
+          uv run python .claude/skills/verify-hotel-router/scripts/rescore.py "$RUNNER_TEMP/out" "$RUNNER_TEMP/evidence/train-baseline.out" results/baseline_metrics.json

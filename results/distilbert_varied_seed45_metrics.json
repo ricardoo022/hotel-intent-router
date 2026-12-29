@@ -1,0 +1,249 @@
+{
+  "settings": {
+    "model": "distilbert-base-uncased",
+    "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "epochs": 4,
+    "learning_rate": 2e-05,
+    "warmup_ratio": 0.1,
+    "batch_size": 32,
+    "max_length": 64,
+    "weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "seed": 45,
+    "class_weights": null
+  },
+  "train_file": "bitext_varied_train.csv",
+  "train_rows": 14519,
+  "baseline_name": "baseline_varied",
+  "device": "mps",
+  "per_epoch": [
+    {
+      "epoch": 1,
+      "bitext_val_loss": 0.070674,
+      "bitext_val_accuracy": 0.994
+    },
+    {
+      "epoch": 2,
+      "bitext_val_loss": 0.017771,
+      "bitext_val_accuracy": 0.9988
+    },
+    {
+      "epoch": 3,
+      "bitext_val_loss": 0.007705,
+      "bitext_val_accuracy": 0.9994
+    },
+    {
+      "epoch": 4,
+      "bitext_val_loss": 0.00572,
+      "bitext_val_accuracy": 0.9994
+    }
+  ],
+  "health": {
+    "healthy": true,
+    "no_nan": true,
+    "no_explosion": true,
+    "accuracy_ok": true
+  },
+  "bitext_val": {
+    "rows": 1680,
+    "accuracy": 0.9994,
+    "macro_f1": 0.9995,
+    "recall_per_intent": {
+      "book_hotel": 1.0,
+      "book_parking_space": 1.0,
+      "bring_pets": 1.0,
+      "cancel_hotel_reservation": 1.0,
+      "cancellation_fees": 1.0,
+      "change_hotel_reservation": 1.0,
+      "check_hotel_facilities": 1.0,
+      "check_hotel_offers": 1.0,
+      "check_hotel_prices": 1.0,
+      "check_hotel_reservation": 1.0,
+      "check_in": 1.0,
+      "check_menu": 1.0,
+      "check_out": 1.0,
+      "customer_service": 1.0,
+      "file_complaint": 0.9839,
+      "get_refund": 1.0,
+      "host_event": 1.0,
+      "human_agent": 1.0,
+      "invoices": 1.0,
+      "leave_review": 1.0,
+      "redeem_points": 1.0,
+      "shuttle_service": 1.0,
+      "store_luggage": 1.0
+    }
+  },
+  "synthetic_val": {
+    "in_list_rows": 230,
+    "off_list_rows": 50,
+    "accuracy": 0.8478,
+    "macro_f1": 0.8455,
+    "recall_per_intent": {
+      "book_hotel": 0.5,
+      "book_parking_space": 1.0,
+      "bring_pets": 1.0,
+      "cancel_hotel_reservation": 1.0,
+      "cancellation_fees": 1.0,
+      "change_hotel_reservation": 0.8,
+      "check_hotel_facilities": 0.8,
+      "check_hotel_offers": 0.9,
+      "check_hotel_prices": 1.0,
+      "check_hotel_reservation": 0.7,
+      "check_in": 0.7,
+      "check_menu": 0.9,
+      "check_out": 0.6,
+      "customer_service": 0.8,
+      "file_complaint": 0.7,
+      "get_refund": 0.8,
+      "host_event": 0.9,
+      "human_agent": 0.9,
+      "invoices": 0.8,
+      "leave_review": 0.8,
+      "redeem_points": 1.0,
+      "shuttle_service": 0.9,
+      "store_luggage": 1.0
+    },
+    "off_list_auroc": 0.786
+  },
+  "synthetic_val_probes": {
+    "rows": 18,
+    "right": 16,
+    "wrong": 2,
+    "wrong_probes": [
+      {
+        "text": "I changed my booking yesterday, can you confirm it went through for 3 nights?",
+        "shortcut": "changed",
+        "gold": "check_hotel_reservation",
+        "predicted": "change_hotel_reservation"
+      },
+      {
+        "text": "Can we get the keys before 3pm? We land at 9.",
+        "shortcut": "before",
+        "gold": "check_in",
+        "predicted": "check_out"
+      }
+    ]
+  },
+  "vs_baseline": {
+    "in_list_rows": 230,
+    "bootstrap": {
+      "resamples": 2000,
+      "seed": 42
+    },
+    "baseline": {
+      "macro_f1": 0.6271,
+      "ci95": [
+        0.5529,
+        0.6739
+      ]
+    },
+    "distilbert": {
+      "macro_f1": 0.8455,
+      "ci95": [
+        0.7877,
+        0.8826
+      ]
+    },
+    "mcnemar": {
+      "only_distilbert_right": 62,
+      "only_baseline_right": 10,
+      "p_value": 2.6890686575861277e-10
+    },
+    "recall_per_intent": {
+      "book_hotel": {
+        "baseline": 0.6,
+        "distilbert": 0.5
+      },
+      "book_parking_space": {
+        "baseline": 0.7,
+        "distilbert": 1.0
+      },
+      "bring_pets": {
+        "baseline": 0.8,
+        "distilbert": 1.0
+      },
+      "cancel_hotel_reservation": {
+        "baseline": 0.6,
+        "distilbert": 1.0
+      },
+      "cancellation_fees": {
+        "baseline": 0.5,
+        "distilbert": 1.0
+      },
+      "change_hotel_reservation": {
+        "baseline": 0.8,
+        "distilbert": 0.8
+      },
+      "check_hotel_facilities": {
+        "baseline": 0.3,
+        "distilbert": 0.8
+      },
+      "check_hotel_offers": {
+        "baseline": 0.4,
+        "distilbert": 0.9
+      },
+      "check_hotel_prices": {
+        "baseline": 0.7,
+        "distilbert": 1.0
+      },
+      "check_hotel_reservation": {
+        "baseline": 0.6,
+        "distilbert": 0.7
+      },
+      "check_in": {
+        "baseline": 0.5,
+        "distilbert": 0.7
+      },
+      "check_menu": {
+        "baseline": 0.6,
+        "distilbert": 0.9
+      },
+      "check_out": {
+        "baseline": 0.4,
+        "distilbert": 0.6
+      },
+      "customer_service": {
+        "baseline": 0.8,
+        "distilbert": 0.8
+      },
+      "file_complaint": {
+        "baseline": 0.2,
+        "distilbert": 0.7
+      },
+      "get_refund": {
+        "baseline": 0.6,
+        "distilbert": 0.8
+      },
+      "host_event": {
+        "baseline": 0.3,
+        "distilbert": 0.9
+      },
+      "human_agent": {
+        "baseline": 0.9,
+        "distilbert": 0.9
+      },
+      "invoices": {
+        "baseline": 0.9,
+        "distilbert": 0.8
+      },
+      "leave_review": {
+        "baseline": 0.7,
+        "distilbert": 0.8
+      },
+      "redeem_points": {
+        "baseline": 1.0,
+        "distilbert": 1.0
+      },
+      "shuttle_service": {
+        "baseline": 0.7,
+        "distilbert": 0.9
+      },
+      "store_luggage": {
+        "baseline": 0.7,
+        "distilbert": 1.0
+      }
+    }
+  },
+  "llm_gap": null
+}

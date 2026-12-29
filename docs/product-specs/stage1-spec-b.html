@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="color-scheme" content="light dark"><title>CI checks PR plan sizes and spec lists</title><style>
+body{margin:0;background:var(--background,#fff);color:var(--foreground,#171717);font:14px/1.45 var(--font-sans,system-ui,sans-serif)}
+h1{font-size:19px;margin:0 0 2px}h2{font-size:13px;margin:22px 0 8px;color:var(--muted-foreground,#666);font-weight:600}
+p{margin:0}.sub{color:var(--muted-foreground,#666)}
+svg{width:100%;height:auto;display:block;margin-top:16px}
+svg text{fill:var(--foreground,#171717);font:14px var(--font-sans,system-ui,sans-serif);text-anchor:middle}
+svg .s{font-size:12px;fill:var(--muted-foreground,#666)}svg .b{font-weight:600}
+.box{fill:var(--card,#fff);stroke:var(--border,#bbb);stroke-width:1.5}.new{stroke:var(--chart-1,#2563eb);stroke-width:2.5}
+.ln{fill:none;stroke:var(--muted-foreground,#666);stroke-width:1.5}.hd{fill:var(--muted-foreground,#666)}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:7px 10px 7px 0;border-bottom:1px solid var(--border,#ddd);vertical-align:top}th{font-size:12px;color:var(--muted-foreground,#666);font-weight:600}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 28px}ul{margin:0;padding-left:18px}li{margin:3px 0}
+</style></head><body>
+<h1>CI checks PR plan sizes and spec lists</h1><p class="sub">A plan with a too-big PR is caught before any code, using the same limits as the real PR check; and the two spec lists can't fall behind the files.</p>
+<div id="picture"><svg viewBox="0 0 720 200" role="img" aria-label="A PR with a spec goes through two checks: the plan check reads the limits from the PR size check, and the new index check compares each index with its folder.">
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path class="hd" d="M0 0L8 4L0 8z"/></marker></defs>
+<g class="ln" marker-end="url(#a)"><path d="M142 100H200L222 55"/><path d="M142 100H200L222 145"/><path d="M402 55H468"/><path d="M402 145H468"/><path d="M313 10V24" stroke-dasharray="4 3"/></g>
+<text x="313" y="8" class="s">limits 400 / 600 from pr_size.py</text>
+<rect class="box" x="10" y="71" width="132" height="58" rx="8"/><text x="76" y="97" class="b">PR with a spec</text><text x="76" y="115" class="s">page + design</text>
+<rect class="box new" x="224" y="26" width="178" height="58" rx="8"/><text x="313" y="52" class="b">Plan check</text><text x="313" y="70" class="s">row over 600 fails, 400 warns</text>
+<rect class="box new" x="224" y="116" width="178" height="58" rx="8"/><text x="313" y="142" class="b">Index check (new)</text><text x="313" y="160" class="s">list = files in the folder</text>
+<rect class="box" x="470" y="26" width="240" height="58" rx="8"/><text x="590" y="52" class="b">Red: "split this row"</text><text x="590" y="70" class="s">e.g. a row of 3,400 lines</text>
+<rect class="box" x="470" y="116" width="240" height="58" rx="8"/><text x="590" y="142" class="b">Red: "no row for x"</text><text x="590" y="160" class="s">also a dead row or a wrong status</text></svg></div><p class="sub">Blue outline = new in this feature</p>
+<h2>It is done when</h2><table id="done-when"><tr><th>WHEN</th><th>the project SHALL</th></tr>
+<tr><td>a spec plans a PR over 600 lines</td><td>fail CI and name the row, asking to split it</td></tr>
+<tr><td>a spec plans a PR of 401 to 600 lines</td><td>warn, and pass</td></tr>
+<tr><td>a design or page has no row in its index</td><td>fail CI and name the item</td></tr>
+<tr><td>an index row has no file</td><td>fail CI and name the row</td></tr>
+<tr><td>a row's status is not draft, approved or verified</td><td>fail CI</td></tr>
+<tr><td>the indexes match their folders, as on this repo</td><td>pass</td></tr></table>
+<div class="two"><div id="risks"><h2>Risks and data changes</h2><ul><li>Forgetting the index row now blocks the PR, by design</li><li>Data, results or models: none</li></ul></div>
+<div id="not-changing"><h2>Not changing</h2><ul><li>PR length limits: the plan check reads them from pr_size.py, no new number</li><li>Old specs in the old folder: not listed</li><li>The doc-keeping agent: that is PR 3</li></ul></div></div>
+<h2>Split into 1 PR</h2><table id="pr-plan"><tr><th>PR</th><th>What you get</th><th>Estimated lines</th></tr>
+<tr><td>1</td><td>Plans use the PR size limits; indexes must match their folders</td><td>220</td></tr></table>
+</body></html>

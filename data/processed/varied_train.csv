@@ -1,0 +1,1076 @@
+text,intent
+Find us somewhere near Kyoto Station for June 3.,book_hotel
+I'd like to reserve a king for two.,book_hotel
+Any vacancies after the marathon?,book_hotel
+need a bed in town asap,book_hotel
+Where could I stay with one child this Friday?,book_hotel
+Our flight was cancelled. Have you got a room tonight?,book_hotel
+The trip dates finally came through. Can I book August 2 through 6?,book_hotel
+Looking for lodging within walking distance of the embassy.,book_hotel
+"Two rooms pls, arriving Saturday.",book_hotel
+Is anything still open at your airport property?,book_hotel
+Get me a single for tomorrow if there's one left.,book_hotel
+I haven't booked yet. Could you find me somewhere with step-free access?,book_hotel
+We'll need somewhere to sleep between trains.,book_hotel
+Can someone reserve a courtyard room for me?,book_hotel
+"One adult, May 10 to 13. Please book it.",book_hotel
+What's available over the bank holiday?,book_hotel
+trying to find a clean place near campus,book_hotel
+Does your Leeds location have space next week?,book_hotel
+Need accommodation before my course starts on Monday.,book_hotel
+Could I grab the last twin showing for March 11?,book_hotel
+"Hotel for four in Bristol, any ideas?",book_hotel
+My travel plans changed and I now need a room in York.,book_hotel
+vacancy for 1?,book_hotel
+We're delayed on the motorway and won't make it home. Anything for one night?,book_hotel
+Would you help me find a hotel near the children's hospital?,book_hotel
+Got a room free for the night of the 19th?,book_hotel
+Seeking a quiet place for a solo writing trip.,book_hotel
+Nothing booked yet; we need two doubles by the station.,book_hotel
+"Please arrange accommodation for Meera Shah, 14–16 September.",book_hotel
+Fit us in for an overnight on New Year's Eve?,book_hotel
+Any space for a walk-in this late?,book_hotel
+Starting a new reservation: one double for April 9.,book_hotel
+Which of your hotels in Berlin has rooms on November 4?,book_hotel
+A family room would work. Let's book it for five nights.,book_hotel
+Could you accommodate eight cyclists on the 27th?,book_hotel
+Show me rooms I can reserve for the jazz festival.,book_hotel
+Is your smallest room free the week of Thanksgiving?,book_hotel
+We're doing the first leg by rail and need a hotel in Ghent on the way.,book_hotel
+Reserve the attic room if it's free on the 12th.,book_hotel
+I'd love to stay at the riverside branch this Saturday if there's room.,book_hotel
+Who has a twin available in Bath tomorrow night?,book_hotel
+My first choice is sold out. Find me another hotel on that side of town?,book_hotel
+"Book one night for Devon Lau, please.",book_hotel
+One more night please.,change_hotel_reservation
+Swap my twin for a queen on R872.,change_hotel_reservation
+Can you chnage the surname to Ortiz?,change_hotel_reservation
+I booked May 2 but meant May 12.,change_hotel_reservation
+Put my child on the reservation too.,change_hotel_reservation
+The airport changed my routing. Shift the whole stay back a day?,change_hotel_reservation
+Add a rollaway bed to confirmation GG15.,change_hotel_reservation
+Take Chris off the guest list; he's not coming.,change_hotel_reservation
+"My dates are set, but I need the booking in my wife's name.",change_hotel_reservation
+Please correct the email on booking 8334.,change_hotel_reservation
+I clicked single occupancy by mistake. There'll be two of us.,change_hotel_reservation
+Move the first night to after the wedding but keep the same number of nights.,change_hotel_reservation
+need to shorten stay by 1 nite,change_hotel_reservation
+Could you attach a second room to the Patel reservation?,change_hotel_reservation
+There's a typo in Niamh's name on our booking.,change_hotel_reservation
+I want the accessible double instead of the standard I reserved.,change_hotel_reservation
+The train's delayed until tomorrow. Update my stay to start tomorrow night.,change_hotel_reservation
+"Keep the 18th, drop the 19th from the reservation.",change_hotel_reservation
+Add Tuesday onto my work trip booking.,change_hotel_reservation
+"Make that two beds, not one.",change_hotel_reservation
+I'd like to transfer reservation HQ901 to the station branch.,change_hotel_reservation
+Can someone fix the contact number on my reservation?,change_hotel_reservation
+Change arrival date to 6 Feb; departure stays the same.,change_hotel_reservation
+We need a cot added for baby Leo.,change_hotel_reservation
+Switch the primary guest to Morgan Blake.,change_hotel_reservation
+"I accidentally selected July. The same dates in June, please.",change_hotel_reservation
+Could I trade my sea view for a quieter courtyard room?,change_hotel_reservation
+"With the last ferry cancelled, we need to add another night.",change_hotel_reservation
+Please amend H521 to show three adults and no children.,change_hotel_reservation
+The room's fine; just replace the phone number ending 72 with the one ending 19.,change_hotel_reservation
+I need the Thursday night added before the dates already booked.,change_hotel_reservation
+"Reassign one of our booked rooms to Priya, please.",change_hotel_reservation
+Can 4B9 be split into two rooms for the same nights?,change_hotel_reservation
+Oops wrong month on my travel booking. Make it April.,change_hotel_reservation
+My booking lists the child as 5; she's actually 9.,change_hotel_reservation
+"We want both nights still, just a week later.",change_hotel_reservation
+"Add Marcus Lin as a named guest, not the lead.",change_hotel_reservation
+"Update the reservation to a balcony room, thanks.",change_hotel_reservation
+Could you push our departure back to the 25th? We'd like two extra nights.,change_hotel_reservation
+Please put the apartment on reservation 701 instead of the studio.,change_hotel_reservation
+Late change of plans: can we move the booking to December?,change_hotel_reservation
+Can A17 and A19 be combined under one reservation?,change_hotel_reservation
+I need to chnage the guest count from six to five.,change_hotel_reservation
+Cancel room 5418.,cancel_hotel_reservation
+I won't be coming on June 14. Please release the room.,cancel_hotel_reservation
+Scrap my reservation under Ben Ives.,cancel_hotel_reservation
+"Our airport connection was cancelled, so void the hotel booking too.",cancel_hotel_reservation
+Need to call off my stay.,cancel_hotel_reservation
+I understand it's nonrefundable; cancel it anyway.,cancel_hotel_reservation
+"Please remove the entire reservation, not just the last night.",cancel_hotel_reservation
+No trip after all. Give our suite to someone else.,cancel_hotel_reservation
+Can you cancel ZP38 now?,cancel_hotel_reservation
+Work changed my assignment. I no longer need the room.,cancel_hotel_reservation
+cancel both rooms under garcia pls,cancel_hotel_reservation
+Would you close out the upcoming stay for Aisha Kemp?,cancel_hotel_reservation
+Take me off the arrivals list for the 17th.,cancel_hotel_reservation
+Please let the station hotel know I won't be using reservation S90.,cancel_hotel_reservation
+Don't keep my booking active.,cancel_hotel_reservation
+We aren't traveling anymore. Cancel the three nights I booked.,cancel_hotel_reservation
+Can someone cancel my stay before 6 tonight?,cancel_hotel_reservation
+"Just cancel it already, ref PC22.",cancel_hotel_reservation
+"I need the December reservation cancelled, not the November one.",cancel_hotel_reservation
+The conference was called off. Please cancel my room.,cancel_hotel_reservation
+"Sorry, my child is sick and we won't make it. Cancel our stay.",cancel_hotel_reservation
+I'd like to withdraw the reservation for next Thursday.,cancel_hotel_reservation
+Please undo today's booking for the king room.,cancel_hotel_reservation
+Delete reservation M762 from your system; I've made other plans.,cancel_hotel_reservation
+Our delayed departure means the entire visit is off. Cancel the hotel.,cancel_hotel_reservation
+I'm giving up my room at the airport property.,cancel_hotel_reservation
+Let go of the twin I reserved for Saturday.,cancel_hotel_reservation
+Not looking to chnage anything anymore. Cancel the booking outright.,cancel_hotel_reservation
+"cancelation please, ref 1172",cancel_hotel_reservation
+Please void the stay booked yesterday by Hana Ito.,cancel_hotel_reservation
+There's been a family emergency. We have to cancel both reservations.,cancel_hotel_reservation
+Can my prepaid booking be cancelled now? Please go ahead.,cancel_hotel_reservation
+Take the two-night booking for Owen Price off the books.,cancel_hotel_reservation
+I reserved a bed in the shared room. I need to cancel it.,cancel_hotel_reservation
+Cancel everything under the Wu confirmation number 6630.,cancel_hotel_reservation
+Turns out I don't need overnight accommodation. Release booking 331.,cancel_hotel_reservation
+"We decided not to travel after all, so please cancel the reservation.",cancel_hotel_reservation
+Could you free up the room I held for March 30?,cancel_hotel_reservation
+Booking X12 is no longer needed.,cancel_hotel_reservation
+Go ahead and cancel even though it's late.,cancel_hotel_reservation
+Please don't keep the room for us this Friday; we won't be there.,cancel_hotel_reservation
+"Cancel our stay starting tomorrow, all four nights.",cancel_hotel_reservation
+I've changed my mind about the trip. Can you cancel my hotel?,cancel_hotel_reservation
+No point keeping the extra reservation under my old email. Cancel that one.,cancel_hotel_reservation
+"Need this hotel reservation terminated, not rescheduled.",cancel_hotel_reservation
+Kindly cancel the confirmed room for Celia Moss.,cancel_hotel_reservation
+Which dates do you have for Ana Okafor?,check_hotel_reservation
+I can't find the email. Is my room still confirmed?,check_hotel_reservation
+Is W54 cancelled or active?,check_hotel_reservation
+Does my booking include a bed for my child?,check_hotel_reservation
+Was the new departure date recorded?,check_hotel_reservation
+What's my confirmation number again?,check_hotel_reservation
+"check booking for lee, sept 8",check_hotel_reservation
+Do you show two guests or three on our reservation?,check_hotel_reservation
+"My bank shows a charge, but I never saw a confirmation screen. Did it go through?",check_hotel_reservation
+"Which property did I book, airport or downtown?",check_hotel_reservation
+Can someone verify the room type for FB60?,check_hotel_reservation
+I'd like to see what rate I already reserved.,check_hotel_reservation
+Did I put the reservation in May or June?,check_hotel_reservation
+Is the travel agent's booking under Suresh visible to you?,check_hotel_reservation
+I changed sites halfway through. Which hotel ended up on the confirmation?,check_hotel_reservation
+Please verify that tomorrow night is on my booking.,check_hotel_reservation
+Can I download my reservation confirmation again?,check_hotel_reservation
+Odd question: did I book a twin or two separate rooms?,check_hotel_reservation
+Would you read back the names on reservation 661B?,check_hotel_reservation
+Is breakfast listed as included on that specific reservation?,check_hotel_reservation
+I was delayed getting the email. Did confirmation K44 actually issue?,check_hotel_reservation
+Need the details on my station branch booking.,check_hotel_reservation
+Please check if my deposit shows against my reservation.,check_hotel_reservation
+Was the booking for room 302 made under Tess or Tessa?,check_hotel_reservation
+The app is blank. Can you see the trip I reserved for Nov 3?,check_hotel_reservation
+Any record of a studio held for Luis Vega?,check_hotel_reservation
+Does my stay end on the 24th or after the weekend?,check_hotel_reservation
+I thought I'd booked before midnight. What start date is on file?,check_hotel_reservation
+"Look up Nan Hu for October 2, please.",check_hotel_reservation
+Is my $129 rate actually locked in?,check_hotel_reservation
+Want to make sure the hotel got our group's room reservations.,check_hotel_reservation
+Did you receive the chnage I submitted? Just checking what's on file.,check_hotel_reservation
+Have I already put Mara down as the second guest?,check_hotel_reservation
+Check the spelling of my name on H8R for me.,check_hotel_reservation
+Which nights are covered by the reservation I made yesterday?,check_hotel_reservation
+Could you resend the reservation summary to the email on file?,check_hotel_reservation
+I can't understand this confirmation. Is the 10th the first or last night?,check_hotel_reservation
+Can you tell me whether my room is listed as accessible?,check_hotel_reservation
+Are both of our children listed on 04163?,check_hotel_reservation
+My reservation shows pending. Is my room actually being held?,check_hotel_reservation
+What address is on my hotel booking?,check_hotel_reservation
+Not sure if I prepaid or selected pay at the hotel. What's on the booking?,check_hotel_reservation
+Is my late arrival note visible on the reservation?,check_hotel_reservation
+Show me the reservation for my April trip.,check_hotel_reservation
+How much would I lose by dropping the reservation?,cancellation_fees
+Can I back out before noon without being charged?,cancellation_fees
+What's the last date to cancel for free?,cancellation_fees
+"If my airport flight gets axed, do your cancellation terms change?",cancellation_fees
+Does leaving a night early trigger a charge?,cancellation_fees
+Not cancelling yet. Just want to know the penalty on P41.,cancellation_fees
+Is it the whole stay or just one night if I cancel late?,cancellation_fees
+Would you waive the fee for a sick child?,cancellation_fees
+Are the terms different on the two-bed room?,cancellation_fees
+Which time zone applies to the free cancellation cutoff?,cancellation_fees
+Will I forfeit the $75 deposit if we don't go?,cancellation_fees
+Can someone explain what happens if I cancel after the 14th?,cancellation_fees
+I can't understand whether the 48 hours count from arrival time or midnight.,cancellation_fees
+Rules for a no-show?,cancellation_fees
+"If the train is delayed and we abandon the trip, what will we owe?",cancellation_fees
+Does the station branch charge an admin fee for cancelling?,cancellation_fees
+Would cancelling only one of my two rooms incur a penalty?,cancellation_fees
+Where are the cancellation terms for the saver rate?,cancellation_fees
+The organizer changed dates. What would cancelling cost me?,cancellation_fees
+how late is too late to cancel free,cancellation_fees
+Is weather an exception to your cancellation policy?,cancellation_fees
+Do you return the tax when the room is cancelled?,cancellation_fees
+How is the early departure fee calculated?,cancellation_fees
+Does Saturday count toward the cancellation notice period?,cancellation_fees
+Suppose I check out two days ahead of schedule. Do I pay for those nights?,cancellation_fees
+Is there a grace period right after booking?,cancellation_fees
+Would there be a penalty at this point on booking 944?,cancellation_fees
+Please spell out the cancellation terms before I commit.,cancellation_fees
+"If we cancel the travel package, what's the hotel's portion of the penalty?",cancellation_fees
+I saw $100 on one page and $150 on another. Which is the cancellation fee?,cancellation_fees
+Can the policy be different if I booked through an agent?,cancellation_fees
+What happens to my deposit if I cancel during the free period?,cancellation_fees
+Do group blocks have stricter cancellation deadlines?,cancellation_fees
+How many days' notice do you need for a fee-free cancellation?,cancellation_fees
+My onward trip is up in the air. What are the rules if I need to stop the stay short?,cancellation_fees
+Is that cancellation charge per guest or per room?,cancellation_fees
+Do you owe the hotel anything when you cancel an unpaid booking?,cancellation_fees
+Could you tell me what I'd be charged to cancel on Friday morning?,cancellation_fees
+Can I download the full cancellation policy somewhere?,cancellation_fees
+How much of a nonrefundable booking is actually nonrefundable?,cancellation_fees
+"If someone else in the party pulls out, is there a fee to cancel their room?",cancellation_fees
+Does my free cancellation end at 11:59 on the 7th or the 6th?,cancellation_fees
+Penalty for leaving room 412 a day early?,cancellation_fees
+Would a complete cancellation cost more than dropping the last night?,cancellation_fees
+No action please: is there a charge once the reservation is confirmed?,cancellation_fees
+What does 'one night plus tax' mean on your cancellation page?,cancellation_fees
+Am I safe to cancel tomorrow without losing my advance payment?,cancellation_fees
+"Before I decide, what's the cancellation policy on three-night stays?",cancellation_fees
+"If I cancel after a date chnage, does the original deadline still apply?",cancellation_fees
+Nightly rate?,check_hotel_prices
+What do you charge for a queen on June 6?,check_hotel_prices
+Could I get the regular price of your smallest room?,check_hotel_prices
+How much for three nights at the station hotel?,check_hotel_prices
+price for a bed in the dorm pls,check_hotel_prices
+What's the base rate after the school holidays?,check_hotel_prices
+How pricey is the airport property on Saturdays?,check_hotel_prices
+"Quote two adults and a child for a single night, please.",check_hotel_prices
+"The dates aren't final, but what does a king generally cost in April?",check_hotel_prices
+I don't understand whether 180 is per guest or per room.,check_hotel_prices
+How much would the entire stay cost from the 11th through the 16th?,check_hotel_prices
+List your room categories with their standard prices.,check_hotel_prices
+How much extra is the balcony room over a regular double?,check_hotel_prices
+Does the Sunday night rate differ from Friday's?,check_hotel_prices
+Need to budget for a work trip. What rate should I put down for a single?,check_hotel_prices
+What are you asking for a suite tonight?,check_hotel_prices
+Is $239 the final room price with all charges?,check_hotel_prices
+Tell me the going rate for an accessible room.,check_hotel_prices
+Could someone give me the July rack rate?,check_hotel_prices
+What's the minimum nightly rate at this location?,check_hotel_prices
+Do your standard rooms cost more during graduation week?,check_hotel_prices
+How far does $200 go for one night here?,check_hotel_prices
+My travel dates changed to January. What does a twin run then?,check_hotel_prices
+Can I see prices in Canadian dollars?,check_hotel_prices
+Is the apartment priced per night or by the week?,check_hotel_prices
+Please calculate the room cost for seven nights beginning Feb 12.,check_hotel_prices
+What price range am I looking at for adjoining rooms?,check_hotel_prices
+How expensive is the top-floor suite?,check_hotel_prices
+I'll be arriving late on Thursday. What's the room rate that night?,check_hotel_prices
+"Standard queen, 19 October: total including tax?",check_hotel_prices
+Do you have a price list I can download?,check_hotel_prices
+Trying to compare a twin here with one downtown. What's yours?,check_hotel_prices
+Would adding a second occupant make the nightly rate higher?,check_hotel_prices
+"Plain room price, no extras.",check_hotel_prices
+What does it cost to sleep there for a week?,check_hotel_prices
+How much is room 206 when sold as a single?,check_hotel_prices
+Could you show the per-night prices separately for March 4 and 5?,check_hotel_prices
+I only need a clean room for the night. What is the usual rate?,check_hotel_prices
+The page changed from €90 to €110. Which is the current price?,check_hotel_prices
+"Before I ask my boss, what's a night's lodging going to cost?",check_hotel_prices
+Is the family room price different with two children?,check_hotel_prices
+What's the full room charge for one Tuesday in August?,check_hotel_prices
+rough cost for a double at your harbor branch?,check_hotel_prices
+Can you quote the suite in pounds rather than euros?,check_hotel_prices
+"If we travel midweek, what's your normal rate?",check_hotel_prices
+How much does an extra-large room go for on New Year's Day?,check_hotel_prices
+What's the hotel charging per room for the night after the match?,check_hotel_prices
+"Which costs more on May 8, the twin or the queen?",check_hotel_prices
+"Room total for 2 nights, just looking at prices.",check_hotel_prices
+Any deals?,check_hotel_offers
+Is the third-night-free promotion still running?,check_hotel_offers
+Got a discount for nurses?,check_hotel_offers
+Do you bundle a room with museum tickets?,check_hotel_offers
+Which dates qualify for the spring offer?,check_hotel_offers
+Is there a kids-stay-free deal for one child?,check_hotel_offers
+Can I get a reduced rate after the festival ends?,check_hotel_offers
+Looking for a travel package with breakfast thrown in.,check_hotel_offers
+Your airport branch used to do a park-and-fly bundle. Still available?,check_hotel_offers
+Any coupon codes that work right now?,check_hotel_offers
+The banner disappeared. Was the two-for-one offer cancelled?,check_hotel_offers
+What specials have you got for a late summer trip?,check_hotel_offers
+Does booking before May unlock an early-bird rate?,check_hotel_offers
+Do students get anything off at the station location?,check_hotel_offers
+"Show me your current promotions, please.",check_hotel_offers
+would love a cheap midweek deal if u have one,check_hotel_offers
+Can someone explain what's included in the winter escape offer?,check_hotel_offers
+How do I find member-only discounts?,check_hotel_offers
+I don't understand the second-room discount. Does it apply to twins too?,check_hotel_offers
+Any last-minute markdowns for tonight?,check_hotel_offers
+Where can I download your seasonal offers brochure?,check_hotel_offers
+Any bed-and-breakfast packages this month?,check_hotel_offers
+Does the 15 percent offer cover holidays?,check_hotel_offers
+We're staying a full week. Is there a long-stay special?,check_hotel_offers
+What's your best available promo for residents of Maine?,check_hotel_offers
+Has the military discount changed since last year?,check_hotel_offers
+Are children included in the family getaway package?,check_hotel_offers
+Need to know if you have a discounted conference rate for attendees.,check_hotel_offers
+Is there a deal for booking six rooms together?,check_hotel_offers
+Any promotions at the lake property between June 9 and 12?,check_hotel_offers
+The ad mentioned a complimentary spa credit with the package. Is that current?,check_hotel_offers
+Can the summer code be combined with the seniors discount?,check_hotel_offers
+Do repeat guests have access to a cheaper rate?,check_hotel_offers
+What's included in the dinner-and-stay bundle?,check_hotel_offers
+Our train's delayed and we need somewhere tonight. Any stranded traveler specials?,check_hotel_offers
+Is your honeymoon deal available to locals?,check_hotel_offers
+Have you got Black Friday pricing this year?,check_hotel_offers
+Are there any offers for Sunday nights specifically?,check_hotel_offers
+Any accessible rooms in the half-price promotion?,check_hotel_offers
+Still honoring the flyer that says book two nights and get a third?,check_hotel_offers
+Is the ski pass included in the lodge package or discounted separately?,check_hotel_offers
+What promotions apply to a king bed?,check_hotel_offers
+Could I get details of the direct-booking discount?,check_hotel_offers
+Does the weekend deal extend to Monday morning breakfast?,check_hotel_offers
+Promo code expired. Anything else I can use?,check_hotel_offers
+"Apply 20,000 rewards points to my October stay.",redeem_points
+Can I cover one night with loyalty credit and pay for the rest?,redeem_points
+"I've got enough points, but the checkout screen only shows a card option.",redeem_points
+How do I spend my hotel points at the airport branch?,redeem_points
+Please redeem the balance on member account 8712.,redeem_points
+Are reward nights usable on the dates I picked?,redeem_points
+Will you take points for a room upgrade?,redeem_points
+trying to cash in points for fri,redeem_points
+How many points would it take to pay for room 410?,redeem_points
+Can I use the travel points from my partner account here?,redeem_points
+My trip is tomorrow and I want to pay with rewards.,redeem_points
+Which button lets me apply points before payment?,redeem_points
+I don't understand why my points aren't available to spend.,redeem_points
+Can someone convert my reward balance into a free night?,redeem_points
+Use points for both rooms if the balance covers it.,redeem_points
+"With the cancelled trip, I'd rather spend those points on this stay.",redeem_points
+Is it too late to put points toward my current booking?,redeem_points
+"Redeem my complimentary night certificate on March 3, please.",redeem_points
+Do points work on twin-bed rooms too?,redeem_points
+Can I use my account rewards for a stay under my mother's name?,redeem_points
+"What's the procedure for redeeming 9,000 points at the desk?",redeem_points
+Can't find the points-and-cash option anymore. Has it changed?,redeem_points
+I'm not asking to earn points. I want to spend the ones I have.,redeem_points
+Put the full available points value toward reservation B220.,redeem_points
+Any minimum balance required to redeem at the station hotel?,redeem_points
+Can rewards cover breakfast on my stay?,redeem_points
+Is there a way to download the voucher I redeemed with points?,redeem_points
+Could I apply points after booking but before paying?,redeem_points
+Need an award night for the 22nd.,redeem_points
+Will the points I get from the delayed posting be usable for this stay?,redeem_points
+"Swap my 15,000 loyalty points for whatever room credit they buy.",redeem_points
+Can I pay this $84 balance with points?,redeem_points
+Please walk me through using two reward certificates together.,redeem_points
+"If I have a child on the booking, can I still redeem a reward night?",redeem_points
+Can the points from both memberships go toward the same night?,redeem_points
+I'd like to use rewards at checkout instead of charging the whole bill.,redeem_points
+Does your website accept points for suites?,redeem_points
+"Use my rewards for Friday, not Saturday.",redeem_points
+Do I have to redeem online or can you do it here?,redeem_points
+Would you apply my free-night award to Nguyen's booking?,redeem_points
+"30k points ready to use, what can they cover?",redeem_points
+My reward voucher expires tonight. How do I use it for next month?,redeem_points
+Is there a blackout on redeeming points over Easter?,redeem_points
+Can I pay for just the first night with rewards?,redeem_points
+I'd like to use up my points before they expire.,redeem_points
+"How much of a five-night stay could 45,000 points cover?",redeem_points
+Deduct the points now if you can.,redeem_points
+Do I need my membership card to redeem at reception?,redeem_points
+Can I get into room 217 around 11?,check_in
+Where do arrivals go when the main doors are locked?,check_in
+Could I do the arrival paperwork online before I head over?,check_in
+I'm at reception and ready to check in.,check_in
+Will you need ID for my child at check-in?,check_in
+What counts as acceptable ID when we arrive?,check_in
+My train is delayed; I'll reach the hotel after 1 a.m. Can I still get in?,check_in
+Is there an early arrival charge?,check_in
+Need to download the mobile check-in form.,check_in
+How soon can someone issue me a room key?,check_in
+Can my colleague check in ahead of me if it's my name on the room?,check_in
+"Checking in now, ref KP20.",check_in
+Is your check-in cutoff still 10pm or has it changed?,check_in
+I understand the room may not be clean yet. When can we officially check in?,check_in
+Is noon too early to get access to the room?,check_in
+How do I complete self check-in with the code?,check_in
+Can we take possession of the suite right after the ceremony?,check_in
+The first airport flight was cancelled. Is 3 a.m. too late to check in?,check_in
+What time is the earliest I can get a key at the station branch?,check_in
+"on site, where do i checkin",check_in
+Will you take a digital passport at arrival?,check_in
+Can I check in from the taxi?,check_in
+Our overnight travel gets us there at 6:20. Could you arrange early access?,check_in
+Is the desk staffed for arrivals all night?,check_in
+How long does the check-in process usually take?,check_in
+Anything to sign before you hand over the keys?,check_in
+The app says preregistration complete. Do I still need to stop at the desk?,check_in
+"Please mark that I'll be checking in late, around midnight.",check_in
+Can I get to a bed as soon as I arrive at 8?,check_in
+Do I need the card I used to book when I check in?,check_in
+Are your arrival hours different on public holidays?,check_in
+We need to get ready in the room by 1. Can we check in ahead of schedule?,check_in
+Help me check in for the stay under Kamal.,check_in
+Can I chnage my check-in time to 9am without changing the dates?,check_in
+Where's the night entrance for people checking in?,check_in
+Our bus reaches the station at 23:40. Will I be able to register that late?,check_in
+How do we check in if there's no front desk?,check_in
+Is a 17-year-old allowed to check in alone?,check_in
+May I have the digital key now? I'm outside.,check_in
+At what point today will the room be ours to use?,check_in
+Can you flag an early check-in on Ivy Chen's reservation?,check_in
+Do you check in by kiosk or with a receptionist?,check_in
+Trip starts at an ungodly hour. Any way to guarantee morning check-in?,check_in
+Does each adult have to be present to check in?,check_in
+Can I arrive at 10 p.m. without being marked a no-show?,check_in
+Can we just scan our IDs for check-in?,check_in
+Checkout when?,check_out
+Would 1:30 be okay for handing back the keys?,check_out
+Need another hour in room 308 tomorrow morning.,check_out
+Do I have to go downstairs to check out?,check_out
+How much do you charge for a late checkout?,check_out
+Can I check out before the desk opens?,check_out
+Our child's nap ends at noon. Could we keep the room till then?,check_out
+Please check me out now. The room is empty.,check_out
+Is there somewhere to drop the keycard at 4 a.m.?,check_out
+Flight's delayed. Could we stay in the room until 2 without adding a night?,check_out
+Where in the app do I finish checkout?,check_out
+Leaving for the airport at six. What's the procedure?,check_out
+Do we have to strip the bed when we leave?,check_out
+Can someone clear us for departure from the room?,check_out
+"If we walk out now, will checkout happen automatically?",check_out
+Can I chnage my checkout time to 12:45 on the same day?,check_out
+Do your checkout hours change on Sundays?,check_out
+Just checking: was my departure marked complete?,check_out
+Station pickup isn't till after lunch. Any chance of a later checkout?,check_out
+"out of 519 now, check me out pls",check_out
+Can we leave the room keys with the doorman?,check_out
+I'd like to settle checkout tonight and leave first thing tomorrow. Is that allowed?,check_out
+Could you record a 7 a.m. checkout for Deja King?,check_out
+I can't understand the sign. Is checkout at eleven or twelve?,check_out
+"The train was cancelled, so I'm hanging around till 3. Can I keep the room that long?",check_out
+Express checkout available?,check_out
+Have to be on the road in five minutes. Can I check out by text?,check_out
+Is my spouse able to check us both out?,check_out
+What's the latest I can vacate without an extra charge?,check_out
+Let me know what to do with the brass key when I leave.,check_out
+Travel schedule changed. Can I move checkout from 11 to 1 today?,check_out
+Possible to stay in the room through my 12:30 call?,check_out
+Do you inspect the room before guests can check out?,check_out
+Am I supposed to sign something on departure?,check_out
+Can we arrange a 2pm checkout for both rooms?,check_out
+Heading out now. Kindly complete checkout for L. Martin.,check_out
+Is there a members' late checkout benefit at this property?,check_out
+Could we make checkout half an hour later? We're nearly packed.,check_out
+How do I check out if I've already left the building?,check_out
+Our trip ends tomorrow. When exactly do we need to be out?,check_out
+Can I download the app just to check out remotely?,check_out
+The screen says checkout failed. Am I still checked in?,check_out
+Do I need to return the parking pass when I check out?,check_out
+Please tell me the checkout time for the annex.,check_out
+Will anyone be there to check us out around 5:15?,check_out
+"Need the room until our ride comes at 12:20, is that fine?",check_out
+Does the late checkout charge start immediately at 11?,check_out
+OK to leave without visiting reception if I'm fully prepaid?,check_out
+Could you hold our suitcases while we tour the city after checkout?,store_luggage
+Where can I drop my backpack before the room is ready?,store_luggage
+Flight isn't until late. Can the hotel keep my luggage this afternoon?,store_luggage
+I need to collect my bags from your storeroom at 8.,store_luggage
+Can someone watch a cello case until check-in?,store_luggage
+I'm coming straight from the station. Is there a place to stash my bags?,store_luggage
+Can Teo pick up the luggage I left with you?,store_luggage
+Is there a size limit on bags you hold for departing guests?,store_luggage
+We'll have a child's folding stroller. Can it stay with the luggage?,store_luggage
+Need to store a bag between two separate stays.,store_luggage
+The flight was cancelled. Are you able to keep our cases a little longer?,store_luggage
+Can I access my luggage once I've left it with reception?,store_luggage
+Do you issue a tag for stored bags?,store_luggage
+"Looking to unload two duffels at 7am, long before I can use the room.",store_luggage
+Would the airport branch store a ski bag until evening?,store_luggage
+Our train is delayed by two hours. Can we leave the bags with you until 9?,store_luggage
+let me know if bag storage costs extra,store_luggage
+I understand the rooms open at three. I just need somewhere for my suitcase until then.,store_luggage
+"Pick up bag tag 396 tonight, is there a cutoff?",store_luggage
+Can I keep a carry-on at the hotel while I go on a day trip?,store_luggage
+Please have the blue case I stored ready at reception.,store_luggage
+Could I leave my suit bag with the desk first thing Monday?,store_luggage
+Is bag storage still in the lobby or has the location changed?,store_luggage
+"Before our travel group gets the rooms, where can we put 12 cases?",store_luggage
+Any secure baggage storage once we've given up the room?,store_luggage
+May we use the cloakroom for luggage on departure day?,store_luggage
+Room 276 here. Can you hang on to our bags when we leave?,store_luggage
+I lost the claim ticket. What do I need to get my suitcase back?,store_luggage
+Could we chnage our luggage collection time to 6:45?,store_luggage
+My friend reaches town ahead of me. Can she drop our luggage under my name?,store_luggage
+How late does the baggage desk stay open?,store_luggage
+Do bags have to be locked before you accept them?,store_luggage
+Will you keep my bike travel case until Friday?,store_luggage
+"Need somewhere to park three backpacks, not a car.",store_luggage
+Can we leave one bag on check-in morning and collect it the next day?,store_luggage
+Does holding luggage require a room key?,store_luggage
+I have two hours between leaving the room and catching the coach. Can you keep my things?,store_luggage
+Can I drop off luggage if my reservation only starts tomorrow?,store_luggage
+Please put my stored suitcase aside for a noon pickup.,store_luggage
+Are the storage lockers big enough for a garment bag?,store_luggage
+Where should I go to reclaim the bag I left this morning?,store_luggage
+Can we leave our cases in a locked area rather than the open lobby?,store_luggage
+"We need the room cleaned first, I get it. Could you at least hold the bags?",store_luggage
+Is the baggage room open over lunchtime?,store_luggage
+Can you retain the black roller until someone from our group collects it?,store_luggage
+Are there limits on how many hours you'll store luggage?,store_luggage
+checkout done; suitcase storage pls,store_luggage
+Can your van meet the 6:42 train?,shuttle_service
+Reserve two seats on the airport transfer for Sunday.,shuttle_service
+Where does the hotel shuttle stop at Terminal B?,shuttle_service
+Will the driver wait if our flight is delayed?,shuttle_service
+Need a ride from the hotel to Union Station at 5.,shuttle_service
+Does your shuttle have a seat suitable for a 4-year-old child?,shuttle_service
+Is the transfer included or is it $18 each?,shuttle_service
+My airport shuttle was cancelled. Can you put me on the next one?,shuttle_service
+How frequently does your courtesy bus run?,shuttle_service
+can we chnage pickup to 7:30 please,shuttle_service
+We get in after midnight. Any hotel transfer service then?,shuttle_service
+Do I need to reserve the shuttle before travel?,shuttle_service
+Can you send someone to pick up Layla Singh at arrivals?,shuttle_service
+"Room 412, book me on the first van out.",shuttle_service
+Which color bus should I look for outside the station?,shuttle_service
+Could you send the airport transfer schedule for my trip?,shuttle_service
+I don't understand where bay 6 is. Does the shuttle pick up on the lower level?,shuttle_service
+Is there space for skis on the hotel minibus?,shuttle_service
+Did the shuttle meeting point change with the roadworks?,shuttle_service
+How long's the hotel shuttle ride from the airport?,shuttle_service
+Can I download a ticket for the transfer?,shuttle_service
+Put the Lopez party of five down for a station pickup.,shuttle_service
+I'm at the airport now and can't find your van. Where should I stand?,shuttle_service
+Is there a shuttle between your two properties?,shuttle_service
+"Book us a round-trip transfer, please.",shuttle_service
+"train in at 10:55pm, is that too late for pickup?",shuttle_service
+Do guests pay the driver or charge the ride to the room?,shuttle_service
+Could the hotel arrange a private airport car for August 29?,shuttle_service
+How early does the shuttle leave for departures?,shuttle_service
+Does your bus serve the regional airport as well as the main one?,shuttle_service
+Is it possible to take the transfer with three large suitcases?,shuttle_service
+Please confirm I'm on the 9 a.m. airport van.,shuttle_service
+Where can I find out when the last station shuttle leaves?,shuttle_service
+Van seats for Tuesday morning still available?,shuttle_service
+My flight number changed to AC812. Please update the transfer pickup.,shuttle_service
+Is there a complimentary ride from the ferry terminal?,shuttle_service
+Do you need my arrival time to set up an airport pickup?,shuttle_service
+The driver hasn't shown. Is the shuttle still coming to stop C?,shuttle_service
+Can the 11 o'clock shuttle drop us at Terminal 4?,shuttle_service
+We're a group of 11. Do you have a vehicle big enough to collect us?,shuttle_service
+Could I take the airport shuttle even if I've already checked out?,shuttle_service
+Does the Sunday transfer timetable differ from the weekday one?,shuttle_service
+"Arrange transport from baggage claim to the hotel, please.",shuttle_service
+Would your shuttle make a stop at South Station on request?,shuttle_service
+Are there return transfer seats available the morning of July 3?,shuttle_service
+Help me get on the courtesy coach to departures.,shuttle_service
+"Two booster seats on the airport transfer, possible?",shuttle_service
+Parking available?,book_parking_space
+Will a 2.2-meter van fit in your car park?,book_parking_space
+Need secure parking for a motorcycle.,book_parking_space
+Can we park before our room opens?,book_parking_space
+The airport rental office gave us a bigger vehicle. Do you have oversized bays?,book_parking_space
+Is there somewhere to park once I've checked out?,book_parking_space
+do i need to prebook hotel parking,book_parking_space
+Would you reserve bay 12 for plate KJ62 LNT?,book_parking_space
+Does your station property have its own parking lot?,book_parking_space
+Can someone confirm the garage entrance is on Oak Street?,book_parking_space
+Is there an EV charger in a reservable parking space?,book_parking_space
+Have the parking fees changed since January?,book_parking_space
+I'm arriving late. Will the parking barrier still let me in?,book_parking_space
+Where can I download the parking permit?,book_parking_space
+Do you offer valet overnight or only during the day?,book_parking_space
+"Please add a parking space for May 17, not another room.",book_parking_space
+Can we keep a rental car there while we're on our trip?,book_parking_space
+Any covered spots left?,book_parking_space
+We've got a child who uses a wheelchair. Is there an accessible bay by the entrance?,book_parking_space
+I don't understand the reentry rule. Can I take the car out twice?,book_parking_space
+Will there be room to park a car towing a small trailer?,book_parking_space
+How do I get into the garage after 11?,book_parking_space
+Is parking free with a room?,book_parking_space
+Could you chnage my parking booking to vehicle SS92?,book_parking_space
+Where should a camper park on your property?,book_parking_space
+"One space needed, August 6–9.",book_parking_space
+Can visitors park while they're meeting hotel guests?,book_parking_space
+What's the maximum length for vehicles in the lot?,book_parking_space
+My arrival was delayed till tomorrow. Can you hold my parking spot?,book_parking_space
+Do I get an assigned space or just take any free one?,book_parking_space
+Is there a height bar at the underground garage?,book_parking_space
+Book two side-by-side spaces if possible.,book_parking_space
+How much extra is valet compared to self parking?,book_parking_space
+"Need to cancel the parking space only, is it still reserved?",book_parking_space
+Are you able to keep a space clear for a minibus on the 26th?,book_parking_space
+Our flight got cancelled and we're driving in. Can you fit one more car?,book_parking_space
+Which parking area is closest to the annex?,book_parking_space
+Can you reserve a spot with an outlet near it?,book_parking_space
+Do I pay for parking on the day I leave?,book_parking_space
+Driving instead of taking the train. Where do guests park?,book_parking_space
+"Parking for room 402, plate ending 17.",book_parking_space
+Can a guest get their parking ticket validated at the desk?,book_parking_space
+I'll only have the car on the middle two dates. Can I book parking just then?,book_parking_space
+Could you tell me if garage charges are hourly or daily?,book_parking_space
+"Reserve an accessible space for Mo Bennett, please.",book_parking_space
+Is the clean-air restriction on cars also applied in your lot?,book_parking_space
+Are two dachshunds okay in one room?,bring_pets
+What do you charge for bringing a pet?,bring_pets
+Would a 28-kilo dog be over your limit?,bring_pets
+Our sitter cancelled. Can we bring Milo along?,bring_pets
+Which room types let us stay with a cat?,bring_pets
+Can the dog sleep on its own bed in the room?,bring_pets
+Are pets allowed at the airport property?,bring_pets
+Where can I download the pet rules?,bring_pets
+"travel with parrot, ok?",bring_pets
+Do I need to tell you about the dog before arrival?,bring_pets
+Can I leave my pet crated in the room during dinner?,bring_pets
+Does the nightly pet fee apply per animal or per room?,bring_pets
+I don't understand whether your dog policy excludes puppies.,bring_pets
+Has the pet weight restriction changed?,bring_pets
+We have a child and a calm old spaniel. Is the spaniel allowed to stay with us?,bring_pets
+Do you need proof of rabies vaccination for guest dogs?,bring_pets
+Is a pet deposit required at check-in?,bring_pets
+What does pet-friendly mean here: dogs only or cats too?,bring_pets
+Trip with a rabbit in a carrier. Would you accept that?,bring_pets
+"Are there pet-free floors, or can we bring our dog to any floor?",bring_pets
+Could someone explain the pet limit for a suite?,bring_pets
+Is the pet charge refundable if the room is left clean?,bring_pets
+Can we bring the dog even though I already booked a standard twin?,bring_pets
+Is there a breed restriction at your station branch?,bring_pets
+Can my assistance dog accompany me in the hotel?,bring_pets
+Do you accept dogs over 60 pounds?,bring_pets
+Can I declare the pet after booking instead of during?,bring_pets
+The flight was delayed and we're staying overnight. Would you let us in with a dog?,bring_pets
+Is it $25 total for the dog or $25 each night?,bring_pets
+"Put us down as traveling with one beagle, please.",bring_pets
+Would a guinea pig in a cage be permitted?,bring_pets
+Do your cabins allow pets during peak season?,bring_pets
+Can the two dogs share one carrier under your pet rules?,bring_pets
+Where in the hotel are leashed pets allowed?,bring_pets
+Is a small dog okay for those dates in July?,bring_pets
+Do cats need to remain in a carrier in the guest room?,bring_pets
+Any pet surcharge for an overnight stay in room 108?,bring_pets
+Will you accept an elderly dog that can't use stairs?,bring_pets
+Do I have to sign a separate pet agreement?,bring_pets
+We're arriving late. Is there any restriction on checking in with a pet then?,bring_pets
+Is your policy different for longer stays with pets?,bring_pets
+Can we take the dog through the lobby on the way to our room?,bring_pets
+"Three small dogs, would that be one too many?",bring_pets
+Are pet rooms limited to the ground floor?,bring_pets
+Please confirm your hotel accepts a dog and a cat together.,bring_pets
+Is the fenced courtyard open to guests with dogs?,bring_pets
+What's the age minimum for a dog to stay?,bring_pets
+Pool indoors?,check_hotel_facilities
+Is the gym open after 9?,check_hotel_facilities
+Can I print a boarding pass anywhere in the hotel?,check_hotel_facilities
+Does the airport branch have a sauna?,check_hotel_facilities
+Are the outlets next to the bed or across the room?,check_hotel_facilities
+Is there a clean drinking-water refill point on each floor?,check_hotel_facilities
+Where can I download a map of the hotel's facilities?,check_hotel_facilities
+Do you offer babysitting for a 6-year-old child?,check_hotel_facilities
+Need decent Wi-Fi for a video call. What's available in the rooms?,check_hotel_facilities
+Can guests use a washer and dryer on site?,check_hotel_facilities
+I saw the lounge changed floors. Is there still a quiet workspace?,check_hotel_facilities
+Got a steam room or just a sauna?,check_hotel_facilities
+can i borrow an iron there,check_hotel_facilities
+Does the hotel's bar stay open late?,check_hotel_facilities
+Is the kids' club running during my travel dates?,check_hotel_facilities
+What toiletries are supplied in a standard room?,check_hotel_facilities
+Can someone tell me if your TVs have HDMI inputs?,check_hotel_facilities
+Do the suites actually have kitchens or just minibars?,check_hotel_facilities
+Will there be a hairdryer in the bathroom?,check_hotel_facilities
+"Can I get a room service tray before 6 a.m., or does the service start later?",check_hotel_facilities
+Is there a vending machine in the annex?,check_hotel_facilities
+Does the station hotel have a lift to every floor?,check_hotel_facilities
+I don't understand the pool listing. Is the small pool for adults only?,check_hotel_facilities
+Is there a fridge cold enough to store medication?,check_hotel_facilities
+Are towels available by the swimming pool?,check_hotel_facilities
+I've got a long work trip coming up. Are there desks in the singles?,check_hotel_facilities
+Are you able to lend a travel adapter?,check_hotel_facilities
+Where do guests go for an ice machine?,check_hotel_facilities
+Is there air conditioning in the older wing?,check_hotel_facilities
+Do rooms on the third floor have balconies?,check_hotel_facilities
+Can non-swimmers use the spa area?,check_hotel_facilities
+Are lockers available in the fitness center?,check_hotel_facilities
+Is the laundry service same day?,check_hotel_facilities
+The pool reopening was delayed last I heard. Is it open now?,check_hotel_facilities
+Can you tell me if there's a safe in the room?,check_hotel_facilities
+Does my room come with blackout curtains?,check_hotel_facilities
+Dinner menu pls.,check_menu
+Can I download the restaurant's current menu?,check_menu
+Do you serve anything vegan after 8?,check_menu
+Is there a separate menu for a child?,check_menu
+Need the room service menu for 614.,check_menu
+Has the lunch menu changed since Easter?,check_menu
+Which dishes on the bar menu are gluten-free?,check_menu
+Can someone show me the wine list?,check_menu
+What snacks can you get late at night?,check_menu
+Do you have waffles or just cereal in the morning?,check_menu
+I'm at the airport branch. Is today's dinner selection the same as the one online?,check_menu
+I don't understand the buffet signs. Which dishes contain nuts?,check_menu
+Could I see the entire tasting menu before deciding?,check_menu
+Do you have a clean copy of the lunch menu? The print on this one is hard to read.,check_menu
+What's included on the $36 set menu?,check_menu
+Is there a QR code for the café menu?,check_menu
+Can I get a look at the dishes offered on May 12?,check_menu
+Are mocktails on the drinks list?,check_menu
+Which bread do you serve at breakfast?,check_menu
+The brunch was cancelled last Sunday. What's being served this weekend?,check_menu
+Is there a menu in English for the rooftop restaurant?,check_menu
+Could you send Nina the gluten-free menu to look over?,check_menu
+Wondering what the vegetarian entrée is tonight.,check_menu
+Does the 24-hour menu include anything hot?,check_menu
+Would you tell me what is served with the roast?,check_menu
+i cant find the brekfast menu,check_menu
+Which items are offered on the afternoon tea menu?,check_menu
+Do the burgers on the menu come with fries?,check_menu
+Can you describe what's in the chef's special?,check_menu
+Is sushi still on the restaurant menu?,check_menu
+Is the food selection different at the station branch?,check_menu
+Our travel group includes someone who keeps halal. What halal options are listed?,check_menu
+Which pastries are part of the continental spread?,check_menu
+Let me see the poolside snack menu.,check_menu
+Any dairy-free desserts in the dining room?,check_menu
+Does the children's menu have portions and prices listed?,check_menu
+"What's on offer for Sunday lunch, food-wise?",check_menu
+Can you share a legible photo of the menu?,check_menu
+We're on a weekend trip with a picky eater. Could we look at your plain pasta options?,check_menu
+Is the holiday menu available to browse yet?,check_menu
+Do any of the sandwiches come on rye?,check_menu
+What's in the grab-and-go breakfast selection?,check_menu
+Could I see the specials board for this evening?,check_menu
+Do you have the full menu with allergen notes?,check_menu
+I'd like to hold my retirement party at your hotel.,host_event
+Need a classroom setup for 32 trainees.,host_event
+How many people can the ballroom seat for a gala?,host_event
+"Our venue cancelled, and we're looking for space for a fundraiser next week.",host_event
+Can someone help plan a product launch at your airport property?,host_event
+Do you host a child's birthday party with games and cake?,host_event
+Which dates are open for a 90-person reception in September?,host_event
+We'd like a breakfast meeting before everyone heads to the station.,host_event
+Please send a quote for a three-day trade show.,host_event
+Can we chnage the layout for our booked workshop to one large square?,host_event
+Could we use the courtyard after dark for a reception?,host_event
+Does the event package include someone to operate the microphones?,host_event
+Planning a trip for alumni and want to hold the reunion dinner at your hotel.,host_event
+Is outside catering allowed for a wedding in your function room?,host_event
+Can I tour the room where we'd hold our board meeting?,host_event
+"Need a venue where the party can go late, until 1.",host_event
+Would the hotel host a ten-table chess tournament?,host_event
+Please reserve the Cedar Room for our committee meeting on the 4th.,host_event
+Can we get a dance floor in the smaller hall?,host_event
+Do you have space to hold a signing ceremony for 20?,host_event
+What's the deposit to secure the banquet room?,host_event
+The speaker is delayed until October. Could we move our conference to the 11th?,host_event
+Can I download the floor plan for the exhibition hall?,host_event
+Is the garden big enough for a wedding of 75 plus a string quartet?,host_event
+we need a room for auditions next tue,host_event
+Would your team handle seating cards for our formal dinner?,host_event
+Could we set up six vendor tables in the private lounge for a craft fair?,host_event
+I see the event minimum changed. What would you require for a Saturday baby shower?,host_event
+Can you accommodate a two-hour interview panel with a waiting area?,host_event
+Looking for somewhere to put on a small recital.,host_event
+Would you quote a plated meal for 55 at our awards evening?,host_event
+Planning an off-site where half the team needs to join by video.,host_event
+Can we use your space without booking guest rooms for the event?,host_event
+What time can decorators get in ahead of the party?,host_event
+"Arrange a U-shaped session for the travel club, please.",host_event
+Does the hotel rent space for a photo exhibition?,host_event
+Is it possible to have the ceremony outside and the dinner inside?,host_event
+We want to invite 100 people to a science talk. Which of your rooms could work?,host_event
+Could I hold a 7 a.m. networking breakfast in the North Room?,host_event
+Will you allow a DJ at a private reception?,host_event
+Is there a clean-up fee after a function?,host_event
+I need a private dinner setup for a group of 16 with a toast at eight.,host_event
+Can we book a small meeting room for just 45 minutes?,host_event
+Would the rooftop be available for a graduation party on June 28?,host_event
+Help me set up a family reunion picnic on hotel grounds.,host_event
+"What's possible for a low-key engagement party around $1,200?",host_event
+Email the receipt for room 816 to Sandi.,invoices
+Where do I download my final hotel bill?,invoices
+Could you issue a tax invoice for the trip?,invoices
+My surname changed. Can the receipt show the new spelling?,invoices
+I need a separate invoice for the parking charges.,invoices
+Send the folio for my stay at the airport hotel.,invoices
+Please put Hart Media as the billing name.,invoices
+"After checkout I got a survey, but no bill. Can you send it?",invoices
+"May I get two copies of the receipt, one for each traveler?",invoices
+Do you have my invoice for the dates Aug 3–6?,invoices
+My travel office needs your registered address on the bill.,invoices
+Could I have the invoice before I leave tomorrow?,invoices
+The accounting department wants the lodging and meal amounts shown separately.,invoices
+Can you chnage the PO number on the invoice to 5918?,invoices
+Is there a receipt for the deposit on the cancelled stay?,invoices
+"Please send a clean PDF, not a photo of the bill.",invoices
+I don't understand which attachment is the final invoice. Could you send just that one?,invoices
+Would you reissue last night's folio in euros?,invoices
+"Make a bill for the group rooms only, excluding the venue.",invoices
+My employer won't accept the booking confirmation as proof. I need a proper receipt.,invoices
+Can I get the bill for the station hotel's restaurant charge?,invoices
+Need the official invoice with the balance shown as paid.,invoices
+Do you still have the receipt from my June visit?,invoices
+I left early and forgot to pick up the paper invoice.,invoices
+Is the invoice available in my account or only by email?,invoices
+"Send over bill number 11925, please.",invoices
+Can we get separate receipts for the two cards we used?,invoices
+Why is my invoice delayed? My expense deadline is this afternoon.,invoices
+Would you print a copy of the room bill for Y. Tan?,invoices
+Can I have a duplicate of the bill from March 15?,invoices
+The invoice lists an extra child. Please correct the guest details on the document.,invoices
+Need a signed receipt for the cash payment.,invoices
+Which menu in the app has past hotel bills?,invoices
+Please attach the detailed folio to your reply.,invoices
+Could the invoice show our project code LATE-27?,invoices
+I need the $60 pet fee shown on its own line.,invoices
+Can you send an invoice addressed to both guests?,invoices
+Do you issue bills in a format I can upload to our expense system?,invoices
+I'd like a receipt for the airport transfer I paid for at the hotel.,invoices
+Please remove my personal address from the company invoice.,invoices
+What do I click to get the full paid invoice instead of the summary?,invoices
+Can the receipt show the last four digits of my card?,invoices
+The PDF is blank when I open it. Send a working copy of the invoice.,invoices
+"Last month's stay, under Amir Saleh. Need the bill.",invoices
+Could you list the extra bed charge separately on the invoice?,invoices
+Please send my $120 deposit back to my card.,get_refund
+The reservation was cancelled last week and the credit still hasn't landed.,get_refund
+Can someone trace the money you said you'd return?,get_refund
+You billed both of us for room 504. Reverse one payment.,get_refund
+Need my money back for the airport transfer that never arrived.,get_refund
+I paid in cash. How will you return the unused balance?,get_refund
+Are you refunding both nights or only the first one?,get_refund
+The trip fell through and the booking was already voided. Where's the $340?,get_refund
+Could you return the charge for the extra bed we didn't get?,get_refund
+"still no refund, been 11 days",get_refund
+Please credit back the pet fee; we didn't bring the cat.,get_refund
+How long after departure does the security deposit come back?,get_refund
+My card changed since I paid. Where will the refund go?,get_refund
+I don't understand why there is no credit on my statement.,get_refund
+Can the refund go to the account I used for the deposit?,get_refund
+We left the room clean and undamaged. I'd like the damage deposit returned.,get_refund
+I was charged a child supplement by mistake; please refund it.,get_refund
+Do you have a reference number for the refund you sent?,get_refund
+The train was delayed and you agreed to return the payment. Could you process it today?,get_refund
+Give me back the garage fee for Monday. The garage was closed.,get_refund
+Can I download proof that the refund was issued?,get_refund
+What date did you release the $50 hold?,get_refund
+Please reimburse the difference between the quoted rate and what you charged.,get_refund
+Is there an update on the refund for Lena Stone?,get_refund
+Why did only £20 come back when the agreed amount was £80?,get_refund
+I need the rest of the advance payment refunded.,get_refund
+The station property took the full amount after I'd already paid online. Can you reverse that?,get_refund
+"I want a refund, not a voucher for future travel.",get_refund
+Could refund 668 be expedited? My card bill is due.,get_refund
+Please return the payment for the night we were moved to another hotel.,get_refund
+I never received the refund promised in your message on the 9th.,get_refund
+Can you release the incidental hold today?,get_refund
+Reverse the late checkout charge. I was out at 10:40.,get_refund
+Did the refund fail or is it still pending?,get_refund
+We didn't use the prepaid breakfasts. Would you refund that amount?,get_refund
+How do I claim the credit for my cancelled spa session?,get_refund
+Return £42 for the room upgrade that wasn't provided.,get_refund
+Your staff told me to wait five days for the refund. It's been nine.,get_refund
+Can we chnage the refund method from voucher to bank transfer?,get_refund
+Please refund the duplicate deposit on booking SJ42.,get_refund
+I left before the second night and was promised a partial refund. When can I expect it?,get_refund
+Would you reimburse me for the unused shuttle ticket?,get_refund
+Can you see whether my bank accepted the hotel credit?,get_refund
+Need the money returned before the end of the month.,get_refund
+I got a refund notification but the amount was zero. Please check the payment.,get_refund
+Will the refund be split across our two original cards?,get_refund
+Requesting my deposit back for the event you called off.,get_refund
+Can the minibar charge be credited to me today?,get_refund
+Show me where to submit a reimbursement request.,get_refund
+Formal complaint.,file_complaint
+Please log a complaint about what happened in room 105.,file_complaint
+I wish to report discriminatory remarks made at the front desk.,file_complaint
+Where do I submit a written grievance about the hotel?,file_complaint
+We found the bed unclean on arrival. I want this formally investigated.,file_complaint
+I'd like the manager to record my complaint about the airport desk manager.,file_complaint
+The porter laughed at my child. Please open a complaint case.,file_complaint
+"Need your formal complaints procedure, not another apology.",file_complaint
+"After we left, I learned an employee had shared our room number. Please escalate this as a complaint.",file_complaint
+Do you have a complaint form I can download?,file_complaint
+I want to make an official report about being turned away late at night.,file_complaint
+Can someone register a grievance about the way the station branch handled our arrival?,file_complaint
+I was told the booking had been cancelled in front of the whole lobby. I'd like to file a complaint about the way it was handled.,file_complaint
+"not asking for a fix, want to submit a complaint",file_complaint
+I don't understand why my complaint about the waiter hasn't been formally logged.,file_complaint
+I'd like to lodge a grievance about the supervisor on duty on June 8.,file_complaint
+Please open a formal case about our room being given to another party.,file_complaint
+How can I file a complaint regarding undisclosed charges during my trip?,file_complaint
+The breakfast manager shouted at us. I want a formal complaint number.,file_complaint
+Can you record an official complaint about noise from your function on Saturday?,file_complaint
+I want this incident reported through the hotel's complaint process.,file_complaint
+Please escalate my grievance about inaccessible check-in at the side entrance.,file_complaint
+The room wasn't clean and I've already left. Who handles written complaints?,file_complaint
+I spent 40 minutes being passed from desk to desk. I'd like to register a formal complaint.,file_complaint
+Where can I submit photos to support my complaint about the room?,file_complaint
+I'd like to make an official complaint about a privacy breach.,file_complaint
+Can your duty manager take a formal statement about what happened?,file_complaint
+I want to formally object to how housekeeping handled my belongings.,file_complaint
+Please create a complaint case about the shuttle driver leaving our group behind.,file_complaint
+My dates were changed without notice. I'd like the handling of it investigated.,file_complaint
+Looking to lodge a complaint against a staff member named Ray.,file_complaint
+Who is responsible for investigating complaints about harassment at the hotel?,file_complaint
+"Give me a case number for my written complaint, please.",file_complaint
+I need a channel to report a serious problem with hotel staff on my last stay.,file_complaint
+The hotel promised accessibility that wasn't there. I want the complaint put in writing.,file_complaint
+May I file a grievance about our bill being discussed openly?,file_complaint
+"Please register this as an official complaint, not a suggestion.",file_complaint
+Our delayed arrival doesn't excuse the way your staff spoke to us. I want to complain formally.,file_complaint
+I wish to raise a complaint about the way the night audit team handled my room move.,file_complaint
+Can my partner and I submit one complaint together?,file_complaint
+How do I get a formal investigation into the check-in incident on the 16th?,file_complaint
+Record a complaint about the hotel ignoring the allergy notes on our event paperwork.,file_complaint
+Your receptionist kept my ID in view of other guests. I want to report that officially.,file_complaint
+Who receives escalated grievances about conduct at this property?,file_complaint
+I'd like to submit a complaint about being woken repeatedly by staff.,file_complaint
+Please add my account of the event to the formal complaints register.,file_complaint
+Want to file over how the front desk left us standing outside in the rain.,file_complaint
+Could you send instructions for making a confidential complaint?,file_complaint
+My travel group wants to make a joint formal complaint about the banquet manager.,file_complaint
+Review link?,leave_review
+I'd give the stay four stars. Where can I post that?,leave_review
+Just wanted to say the room was spotless and Mae was lovely.,leave_review
+"Great location for the station, but the walls were thin.",leave_review
+My child is still talking about the pool. We'd rate it five out of five.,leave_review
+Could I submit a review after I've checked out?,leave_review
+Best bed I've slept in on this trip.,leave_review
+Can someone send me the guest survey?,leave_review
+We had a delayed flight and got in grumpy. Your night staff made us feel welcome straight away.,leave_review
+"solid 8/10, would stay again",leave_review
+Where can I leave praise for the team at the airport hotel?,leave_review
+Please share this feedback: the common areas were relaxed and clean.,leave_review
+I'd like my review to mention room 406's wonderful view.,leave_review
+Can't understand how to submit my star rating on the site.,leave_review
+Do you have a feedback form I can download?,leave_review
+"Reservation dates changed twice, but the team handled it beautifully. That's my feedback.",leave_review
+"I want to leave an honest review: too noisy for me, but fine for one night.",leave_review
+The travel desk gave us great local tips. Wanted to give them a shout-out.,leave_review
+Three stars. I'd have gone higher if the room had been brighter.,leave_review
+Where do guests post their opinions publicly?,leave_review
+Could I review the restaurant separately from the hotel?,leave_review
+We came back after ten years and it's still our favorite place to stay.,leave_review
+Feedback for Niko: thanks for making our anniversary feel special.,leave_review
+"Too expensive for what we got, in my opinion.",leave_review
+I forgot to fill out the feedback card before leaving. Is there an online one?,leave_review
+"Even though the show was cancelled, the hotel itself made the weekend worthwhile.",leave_review
+Is it possible to chnage the stars on a review I've submitted?,leave_review
+Can I leave a review without showing my surname?,leave_review
+"Enjoyed it overall, though check-in was a little slow.",leave_review
+How do I submit a photo with my review?,leave_review
+The balcony alone was worth the $140. Really enjoyed our stay.,leave_review
+Where's the page to tell other travelers about our experience?,leave_review
+Late checkout was the best part of staying with you.,leave_review
+"Friendly welcome, mediocre coffee. That's my two cents.",leave_review
+I'd like to leave a review for the branch on Arbor Road.,leave_review
+Ten out of ten for housekeeping in the west wing.,leave_review
+We slept well and the lift was quick. No complaints from us.,leave_review
+Can I still rate the hotel if I booked through work?,leave_review
+Happy to recommend you to anyone visiting Lyon.,leave_review
+Please accept a compliment for the receptionist who spoke to us in Polish.,leave_review
+"Review for July 4: very convenient, though the bathroom felt cramped.",leave_review
+Is there a deadline for submitting the post-stay survey?,leave_review
+The second room was better than the first. Overall I'd rate us a seven.,leave_review
+Want to thank the lovely team who kept the lobby open for us late.,leave_review
+I started the guest survey and closed it by mistake. Can I get a fresh link?,leave_review
+"Pool was the highlight for both kids, breakfast was just okay.",leave_review
+Sharing some positive feedback: quiet corridor and a genuinely comfortable mattress.,leave_review
+put me down as very satisfied,leave_review
+Support number?,customer_service
+How do I contact hotel customer service from abroad?,customer_service
+Can your support team call me after 4?,customer_service
+Give me the email for guest support at the airport property.,customer_service
+Is customer care open on Sundays?,customer_service
+I need the direct extension for customer service at the station branch.,customer_service
+Can I send a text to customer support instead of calling?,customer_service
+Who do I dial for guest services from room 251?,customer_service
+I'd like to speak with the hotel's support department.,customer_service
+Could someone from customer care ring Tara Miles?,customer_service
+How late is the customer service phone line staffed?,customer_service
+Do you have a toll-free number for travel support?,customer_service
+The number on my receipt changed. What's the new one for customer care?,customer_service
+need hotel suport email asap,customer_service
+I can't understand the phone menu. Which option gets me to customer service?,customer_service
+Can you connect this chat to your customer support desk?,customer_service
+Is there an email inbox for customer care to take attachments?,customer_service
+Do you provide customer support in Spanish?,customer_service
+I'm planning a trip and want to know how to reach customer service from my phone.,customer_service
+What's the corporate customer care mailing address?,customer_service
+Does guest support have a separate number for international calls?,customer_service
+"I need contact details for the hotel help desk, not the booking site.",customer_service
+"Business hours for customer care, please.",customer_service
+Can I schedule a call with the support team Monday morning?,customer_service
+My last support call was cancelled. Can the customer care team call me back today?,customer_service
+Where can I find your customer service chat link?,customer_service
+Do I have to download anything to use your support chat?,customer_service
+"Before I head in, would you tell me how to reach guest services?",customer_service
+"Customer services, please transfer me there.",customer_service
+Is there an accessible text relay number for support?,customer_service
+The line went dead. Could customer care call me again?,customer_service
+Which address should I use to write to the guest relations team?,customer_service
+Does your customer help line work on bank holidays?,customer_service
+"Need the actual customer service inbox, not the newsletter address.",customer_service
+Can I call support about the hotel from a room phone?,customer_service
+Would you have hotel customer support email me at the address on file?,customer_service
+My train is delayed and I may be out of signal soon. What's the quickest contact for customer service?,customer_service
+How can a guest get in touch with your customer care office?,customer_service
+Is customer service centralized or does each hotel have a different number?,customer_service
+"Please share the WhatsApp number for guest support, if you have one.",customer_service
+Looking for a callback from hotel support this afternoon.,customer_service
+Do you have an after-hours customer service line?,customer_service
+Could you tell me which support mailbox covers the downtown branch?,customer_service
+Can I reach customer care without logging in?,customer_service
+I'd rather email support than go through a menu of recorded options.,customer_service
+Does your hotel accept letters addressed to customer service?,customer_service
+Got a new number for customer support? The old one isn't connecting.,customer_service
+May I speak to the guest support supervisor?,customer_service
+Get me out of this bot loop.,human_agent
+Can someone real take over here?,human_agent
+I've already entered my dates three times. Let me speak to a person.,human_agent
+No more canned replies. Hand this to a person.,human_agent
+I don't think you understand me. Is a human available?,human_agent
+Could I talk to an actual member of staff?,human_agent
+"My flight was cancelled and I'm at the airport. I need a real person, not another menu.",human_agent
+Anyone alive reading these messages?,human_agent
+Can we switch this conversation from AI to a human?,human_agent
+I can't get past the automated questions. May I speak with somebody?,human_agent
+Already tried the chatbot twice. Transfer me.,human_agent
+I need a human who can follow what I'm saying.,human_agent
+Is there still a live agent on duty this late?,human_agent
+Can a real person call me instead of making me click through this?,human_agent
+The bot keeps telling me to download things. Just get me a human.,human_agent
+"Not the virtual assistant, an actual employee.",human_agent
+May I speak to somebody rather than selecting another option?,human_agent
+"Actual person on chat, possible?",human_agent
+Please put a human on before I give up.,human_agent
+I have a tired child next to me and can't keep retyping this. Transfer me to a person.,human_agent
+Can you stop the automated chat and let me talk to staff?,human_agent
+This is going nowhere. I'd like a live representative.,human_agent
+I just need someone to listen without another scripted prompt.,human_agent
+Would you pass the conversation to a human agent?,human_agent
+Don't restart the bot. Connect me with somebody.,human_agent
+Changed browsers and it's still the same robot. Is there a person available?,human_agent
+Are these messages going to a person? I need them to.,human_agent
+"After four rounds of this, could an actual person read the thread?",human_agent
+"Hi, can you put me through to a human being?",human_agent
+Need someone who can respond in their own words.,human_agent
+"The chat didn't understand 'chnage' and now I'm stuck. Human, please.",human_agent
+Stop sending buttons and find me a live agent.,human_agent
+Could you hand me over to a real person at the hotel?,human_agent
+"I'll hold for an operator, no problem.",human_agent
+Anyone there who can take a call rather than sending automated texts?,human_agent
+Please route this to a member of the team to read manually.,human_agent
+Our travel plans are complicated. I want to explain to a person.,human_agent
+I'm at the station and the bot's not helping. Give me a human.,human_agent
+"Been delayed all day, no patience for another bot answer. Agent please.",human_agent
+Can I skip the virtual helper and speak directly to staff?,human_agent
+Put a real person in this chat whenever one's free.,human_agent
+I need someone human on the other end of the line.,human_agent
+pool heated?,check_hotel_facilities
+Is there a hairdryer by the mirror in room 308?,check_hotel_facilities
+We'll be coming straight from the airport with wet coats. Is there a guest dryer we could use?,check_hotel_facilities
+"Any USB sockets beside the bed, or should I pack a plug adapter?",check_hotel_facilities
+Do you lend out umbrellas at the front desk?,check_hotel_facilities
+Can guests still use the gym after 10 p.m.?,check_hotel_facilities
+Does the lobby have somewhere to refill a water bottle before we head to the station?,check_hotel_facilities
+Our flight was delayed and I've got a presentation first thing. Is there a printer guests can use late at night?,check_hotel_facilities
+Your photos changed since I last looked. Is the rooftop terrace still there?,check_hotel_facilities
+Which floor has the ice machine?,check_hotel_facilities
+how deep is the shallow end? my child is just learning to swim,check_hotel_facilities
+Is there a chnage table in the lobby restroom?,check_hotel_facilities
+Can I get a suit dry-cleaned through the hotel?,check_hotel_facilities
+I need to download a 3 GB file for work. Is there Wi-Fi in the rooms on the fourth floor?,check_hotel_facilities
+Does someone staff the sauna or is it self-service?,check_hotel_facilities
+On this trip I'll be using a wheelchair. Can I get from the lobby to the breakfast room without taking any stairs?,check_hotel_facilities
+I understand the standard rooms don't have fridges. Do the studios have one big enough for groceries?,check_hotel_facilities
+The public pool cancelled its lap sessions for my travel dates. Is your pool long enough to swim laps?,check_hotel_facilities
+Guest laundry take quarters or cards?,check_hotel_facilities
+"Is the courtyard a place where guests can sit, or is it just for looking at from the lobby?",check_hotel_facilities

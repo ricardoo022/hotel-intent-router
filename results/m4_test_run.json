@@ -1,0 +1,22 @@
+{
+  "commit": "b5b286527fa7f0c2561447b92c8eda268f42d48e",
+  "date": "2026-12-14",
+  "rows": {
+    "bitext_test": 1681,
+    "synthetic_test": 530,
+    "synthetic_test_probes": 30
+  },
+  "near": {
+    "bitext_test": 5,
+    "synthetic_test": 106,
+    "synthetic_test_probes": 2
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0",
+    "transformers": "4.57.6"
+  }
+}

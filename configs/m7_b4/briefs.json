@@ -1,0 +1,47 @@
+{
+  "in_list": {
+    "book_hotel": "the guest has no booking yet and wants the hotel to arrange a stay for some nights, with a room to sleep in",
+    "change_hotel_reservation": "the guest already has a booking and wants to change part of it, such as the dates, the room, or the number of guests or nights",
+    "cancel_hotel_reservation": "the guest has a booking and no longer wants it; they want it called off",
+    "check_hotel_reservation": "the guest has a booking and wants the hotel to confirm or tell them its details",
+    "cancellation_fees": "the guest wants to know how much money they lose if they call off a booking, or what the rules are",
+    "check_hotel_prices": "the guest wants to know what a room costs to stay, the normal rate",
+    "check_hotel_offers": "the guest asks about a special deal, discount, promotion or package",
+    "redeem_points": "the guest wants to use their loyalty rewards to pay for part or all of the stay",
+    "check_in": "the guest wants to arrive, get their room and keys; they ask about arriving early or the time",
+    "check_out": "the guest is leaving and asks about the time to leave the room, or staying in it a little longer on the last day",
+    "store_luggage": "the guest wants to leave their bags at the hotel before the room is ready or after they leave, or pick them up later",
+    "shuttle_service": "the guest asks about or wants to book a ride between the airport or station and the hotel",
+    "book_parking_space": "the guest has a car and asks about leaving it at the hotel, or wants to reserve a place for it",
+    "bring_pets": "the guest wants to bring an animal, such as a dog or cat, to stay with them; asks if that is allowed",
+    "check_hotel_facilities": "the guest asks what the hotel or the room has, such as a gym, a pool, air conditioning or a kettle",
+    "check_menu": "the guest asks what food or drinks the hotel serves, or wants to see the list of dishes",
+    "host_event": "the guest wants to hold a party, dinner or meeting at the hotel, for a group of people",
+    "invoices": "the guest asks for the bill or receipt, maybe with company details or a tax number",
+    "get_refund": "the guest wants money back that they are owed, for example after a stay was called off or they were overcharged",
+    "file_complaint": "the guest is very unhappy and wants to make a formal grievance about the hotel, the room or the staff, not just ask for something to be fixed",
+    "leave_review": "the guest wants to share their opinion of the stay, or asks where to post it",
+    "customer_service": "the guest wants to contact the hotel's support team by phone, email or chat; asking how to reach support is the request itself, whatever the reason",
+    "human_agent": "the guest is dealing with a machine or bot and wants to speak to a real person; asking for a real person is the request itself"
+  },
+  "in_prompt": {
+    "order_room_service": "the guest wants food or a drink brought to their room",
+    "something_broken": "something in the room is not working (TV, air conditioning, wifi or shower) and the guest wants it fixed",
+    "housekeeping_towels": "the guest wants the room cleaned or fresh towels or other items for the room",
+    "lost_or_stolen_item": "the guest lost something or had something stolen and wants help finding it",
+    "book_restaurant_or_spa": "the guest wants the hotel to book them a table at a restaurant or a treatment at the spa",
+    "local_tips": "the guest asks for ideas nearby: where to find a pharmacy, a taxi, or something to see",
+    "noise_now": "there is a noise bothering the guest right now and they want it stopped",
+    "wake_up_call": "the guest wants the hotel to wake them up at a set time in the morning"
+  },
+  "not_in_prompt": {
+    "locked_out": "the guest is locked out of their room and cannot get back in",
+    "guest_ill_doctor": "the guest feels very ill and needs a doctor",
+    "parcel_for_guest": "a parcel or package is arriving for the guest at the hotel and they want to make sure it reaches them",
+    "proof_of_stay_letter": "the guest needs a letter from the hotel proving they stayed, for a visa or for their employer",
+    "job_at_hotel": "the guest wants to ask about a job at the hotel or hand over their CV",
+    "message_another_guest": "the guest wants to pass a message to another guest staying at the hotel",
+    "delete_data_stop_marketing": "the guest wants the hotel to delete their personal data or stop sending them marketing emails",
+    "suspicious_stranger": "the guest saw someone acting suspiciously in the hotel and wants to tell the staff"
+  }
+}

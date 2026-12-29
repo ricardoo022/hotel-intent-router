@@ -1,0 +1,13 @@
+{
+  "model": "distilbert-base-uncased",
+  "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "epochs": 4,
+  "learning_rate": 2e-05,
+  "warmup_ratio": 0.1,
+  "batch_size": 32,
+  "max_length": 64,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "seed": 42,
+  "class_weights": null
+}

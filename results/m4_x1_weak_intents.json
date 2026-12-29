@@ -1,0 +1,86 @@
+{
+  "set": "synthetic_val",
+  "rows": 280,
+  "intents": {
+    "change_hotel_reservation": {
+      "gold_rows": 10,
+      "missed": [
+        {
+          "text": "Our group dropped from 6 to 4 people so we only need two of the three rooms on the booking, can one be taken off?",
+          "gold": "change_hotel_reservation",
+          "predicted": "check_out",
+          "confidence": 0.290833
+        },
+        {
+          "text": "Our plans got longer: instead of leaving on the 9th we'd like to leave on the 11th, keeping the same room.",
+          "gold": "change_hotel_reservation",
+          "predicted": "cancel_hotel_reservation",
+          "confidence": 0.533606
+        }
+      ],
+      "wrongly_picked": [
+        {
+          "text": "The bar downstairs is so loud we can't sleep. Room 112.",
+          "gold": "off_list",
+          "predicted": "change_hotel_reservation",
+          "confidence": 0.339918
+        },
+        {
+          "text": "need extra pillows in 604",
+          "gold": "off_list",
+          "predicted": "change_hotel_reservation",
+          "confidence": 0.964012
+        },
+        {
+          "text": "Please change the sheets, my son spilled juice on the bed.",
+          "gold": "off_list",
+          "predicted": "change_hotel_reservation",
+          "confidence": 0.993067
+        }
+      ]
+    },
+    "cancel_hotel_reservation": {
+      "gold_rows": 10,
+      "missed": [
+        {
+          "text": "we've decided to stay with family instead, so no need for the room in December",
+          "gold": "cancel_hotel_reservation",
+          "predicted": "book_hotel",
+          "confidence": 0.493628
+        },
+        {
+          "text": "won't need any of the three rooms for the 22nd anymore, call them all off",
+          "gold": "cancel_hotel_reservation",
+          "predicted": "check_hotel_offers",
+          "confidence": 0.573821
+        }
+      ],
+      "wrongly_picked": [
+        {
+          "text": "The TV in 302 won't turn on.",
+          "gold": "off_list",
+          "predicted": "cancel_hotel_reservation",
+          "confidence": 0.237853
+        },
+        {
+          "text": "Could housekeeping skip our room today? We're sleeping in.",
+          "gold": "off_list",
+          "predicted": "cancel_hotel_reservation",
+          "confidence": 0.407774
+        },
+        {
+          "text": "Can somebody stop the drilling? It's Sunday morning.",
+          "gold": "off_list",
+          "predicted": "cancel_hotel_reservation",
+          "confidence": 0.480079
+        },
+        {
+          "text": "Our plans got longer: instead of leaving on the 9th we'd like to leave on the 11th, keeping the same room.",
+          "gold": "change_hotel_reservation",
+          "predicted": "cancel_hotel_reservation",
+          "confidence": 0.533606
+        }
+      ]
+    }
+  }
+}

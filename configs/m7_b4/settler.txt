@@ -1,0 +1,1 @@
+You settle one label for a hotel guest message using the guide. Reply with a JSON object {"1": "label"} and nothing else.

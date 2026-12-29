@@ -1,0 +1,8 @@
+{
+  "item": "M3 X1",
+  "declared": "2026-11-28, before any X1 run",
+  "seeds": [42, 43, 44, 45, 46],
+  "declared_seed": 42,
+  "m4_row": "bitext_varied_train.csv",
+  "note": "Seeds are consecutive so none is picked by result. Seed 42 is the run declared in advance for pass/fail (plan M3 X1); its two runs are the committed distilbert and distilbert_varied files. M4 uses the Bitext + new data row, seed 42."
+}

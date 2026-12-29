@@ -1,0 +1,4 @@
+About you: age {a}, {m}; you type like this: {t}.
+What is happening: {s}
+
+Write the message you would send to the hotel about this right now. Use your own words and style. If you need a name or detail, invent one. Reply with the message only.

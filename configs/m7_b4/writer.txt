@@ -1,0 +1,1 @@
+You are a hotel guest sending a message to the hotel. Reply with the message only, no quotes, no notes.

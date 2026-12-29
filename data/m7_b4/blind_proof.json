@@ -1,0 +1,31 @@
+{
+  "clean": {
+    "exit_code": 1,
+    "has_claude_md": false,
+    "has_hotel": true,
+    "has_repo_path": false,
+    "has_skill": false,
+    "system_chars": 729,
+    "system_text": "You are a hotel guest sending a message to the hotel. Reply with the message only, no quotes, no notes.\n# Your Model\n- Name: blind\n- Provider ID: local\n- Model ID: blind\nToday's date: Sun Dec 20 2026\n\nHere is some useful information about the environment you are running in:\n<env>\n  Working directory: /private/var/folders/1g/6gr8rzhd32s9jwh5wwf4kzwh0000gn/T/m7b4-proof-0az0yhpo/work\n  Workspace root folder: /private/var/folders/1g/6gr8rzhd32s9jwh5wwf4kzwh0000gn/T/m7b4-proof-0az0yhpo/work\n  Is directory a git repo: no\n  Platform: darwin\n  Prefer /private/var/folders/1g/6gr8rzhd32s9jwh5wwf4kzwh0000gn/T/opencode over generic system temporary directories such as /tmp; it is pre-created and approved for external access.\n</env>",
+    "tools": 0,
+    "work_folder_outside_repo": true
+  },
+  "clean_smoke_call": {
+    "exit_code": 0,
+    "fixture": "tests/fixtures/m7_b4/reply.jsonl",
+    "input_tokens": 277,
+    "reply_chars": 2,
+    "system": "You are a helpful assistant."
+  },
+  "plain": {
+    "exit_code": 1,
+    "has_claude_md": true,
+    "has_hotel": false,
+    "has_repo_path": false,
+    "has_skill": true,
+    "system_chars": 52219,
+    "system_text": null,
+    "tools": 12,
+    "work_folder_outside_repo": true
+  }
+}

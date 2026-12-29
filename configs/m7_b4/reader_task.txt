@@ -1,0 +1,8 @@
+Guide:
+{guide}
+
+Allowed labels: {labels}.
+Label each message by what the guest wants the hotel to do or tell them right now, using the guide. If two intents fit, use the Not this notes. If none fits, answer in_prompt when it is one of the kinds the guide's Off-list section lists, otherwise not_in_prompt.
+Reply with a JSON object mapping each number string to one label.
+
+{messages}

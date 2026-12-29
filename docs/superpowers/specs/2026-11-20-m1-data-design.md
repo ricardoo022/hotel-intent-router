@@ -1,0 +1,101 @@
+# M1 · Data design
+
+**Status:** agreed in discussion (2026-11-19/20), implemented in M1.1. **Update 2026-11-21 (M1.2 E1):** `add_to_reservation` was later merged into `change_hotel_reservation`, so there are 23 intents; where this spec says 24 or "rename to `add_to_reservation`", read 23 and "merge into `change_hotel_reservation`" (audit 2026-11-21).
+**Goal:** clean training data and a realistic test set, so the model learns the right thing and our scores mean something.
+
+Related documents:
+- [data-audit.md](../../data-audit.md): every problem found, evidence, decision log
+- [labelling-guide.md](../../labelling-guide.md): the 23 intent definitions (24 when this spec was written; `add_to_reservation` merged into `change_hotel_reservation` on 2026-11-21, M1.2 E1) and the test set spec
+- Notebooks `notebooks/01–03`: the evidence behind each decision
+
+## 1. What changed from the original plan
+
+| Before | Now | Why |
+|---|---|---|
+| NLU++ mapped to Bitext labels as the hard test | **NLU++ dropped.** Own synthetic test set | Mapping NLU++ needed many judgement calls; we prefer a test set built on our own label definitions |
+| 25 Bitext intents | **24 intents**: `search_hotel` merged into `book_hotel`; `add_night` renamed `add_to_reservation` | book/search labels overlap (130 baseline confusions); `add_night` is mostly about adding guests/rooms |
+| Random 80/10/10 split | **Delete near-copies, then stratified split** | 48.2% of test rows had a near-copy in train (notebook 01, 25 intents; 48.4% with our 24 intents) |
+| Bitext test as a reported score | **Bitext test = sanity check only** | A simple bag-of-words model scores 98.4% on it |
+
+## 2. Training data (Bitext)
+
+### Steps, in order
+1. **Load** `data/raw/bitext/bitext_hospitality.csv`. Keep `instruction` → `text`, `intent`, `tags`. Drop `response` and `category` (not needed for routing; category follows from intent).
+2. **Fix template bugs** (the code relabels while loading, before this step; the order of steps 2 and 3 doesn't change the output): `<statio>` → `station` (104 rows), `<statil>` → `station` (1 row, found in the B3 code review).
+3. **Relabel:** `search_hotel` → `book_hotel`; `add_night` → `change_hotel_reservation` (was `add_to_reservation` until M1.2 E1).
+4. **Delete near-copies:**
+   - Normalize text (lowercase, keep letters/digits, collapse spaces).
+   - Similarity = cosine on character 3–5-gram TF-IDF.
+   - Go through rows in the original file order; keep a row only if no already-kept row **with the same intent** is ≥ 0.9 similar.
+   - Same wording with a different intent (e.g. check-in vs check-out) is kept: different messages.
+   - Removes exact and normalized duplicates too (B2).
+5. **Split:** stratified 80/10/10 by intent, seed 42.
+
+### Expected result
+- **16,805 rows** (estimate was ~14,000); split **13,444 / 1,680 / 1,681** (`scripts/02_prepare_bitext.py`, `results/data_report.json`).
+- Intents no longer exactly balanced: **405 (`redeem_points`) to 1,261 (`book_hotel`, merged)** training rows per intent.
+- No two rows of the same intent ≥ 0.9 similar, so no leakage at 0.9 between splits (highest 0.8999). Below 0.9 near-leakage remains (40.3% of test rows ≥ 0.85).
+
+### Not changed on purpose
+- Swear words, "Madrid", shortcut words like "dates changed" (only in cancel): left as they are. Measured with probes in the test set (B5); training edited only if the model fails them.
+
+### Evidence behind 0.9 and deletion
+- At ≥ 0.9 the pairs read as the same message. Every threshold leaves near-copies just below it (at 0.9: 40.3% of test rows have a same-intent train row ≥ 0.85); lower thresholds cost data (0.85: 13,121 rows) and skew it toward typo-tagged rows, while leakage moves down a band. Accepted because the Bitext test is a sanity check only (ml-decision-review of M1.1, see data-audit B1).
+- Keeping one per group vs keeping all: same baseline accuracy (Bitext 99.3% vs 99.2%, draft real-message test 63.0% vs 63.0%). Tested with TF-IDF + logistic regression only → **re-check with DistilBERT in M3** (train once on the full data).
+
+## 3. Messages outside the 24 intents
+
+- No `other` class in training, no new training data.
+- At inference: if the model's confidence is below a threshold → route to reception.
+- Threshold chosen on the validation set, never on test.
+
+## 4. Test and validation data (synthetic)
+
+> **Updated by X1 (audit 2026-11-21):** three checks (vs Bitext with all intents, val vs test, within a file), each with a second pass that removes words Bitext never uses; see B1 in the M1.2 plan.
+
+Full spec in [labelling-guide.md](../../labelling-guide.md). Summary:
+
+| Set | In-list | Off-list | Notes |
+|---|---|---|---|
+| Validation | 10 per intent (240), plus ~15 probes in their own file | 50 | Threshold + calibration; probes may guide M3 fixes |
+| Test | 20 per intent (480, of which ~30 probes in their own file) | 100 | Main score; probes reported on their own |
+
+- **Generated by Claude**, in separate batches for validation and test.
+- **Variety required:** short to long, numbers/dates/names, different tones, typos, indirect phrasing. Bitext has none of the first three.
+- **Checks before a set is accepted:**
+  1. No message ≥ 0.9 similar to any Bitext row.
+  2. No validation message ≥ 0.9 similar to a test message; no near-copies within a set.
+  3. Labels written by Claude against the guide; a fresh agent labels 50 per set blind, agreement reported.
+  4. Who wrote the messages recorded once in the data report (not a column).
+- **Known limitation:** if the later LLM comparison uses Claude, the post states that Claude also wrote the test set.
+
+## 5. Outputs
+
+| File | Columns | Content |
+|---|---|---|
+| `data/processed/bitext_train.csv` / `_val.csv` / `_test.csv` | `text, intent, tags` | Cleaned Bitext splits |
+| `data/processed/synthetic_val.csv` / `synthetic_val_probes.csv` / `synthetic_test.csv` / `synthetic_test_probes.csv` | `text, intent` | `intent` empty = off-list; probes always have an intent; test probes scored with the test (M4) |
+| `results/data_report.json` | — | Row counts per step and per intent, rows removed by each step, threshold used, leakage check results |
+
+Training reads only `text` and `intent`. `tags` is kept for error analysis (e.g. accuracy on rows with typos).
+
+## 6. Code layout
+
+- `src/hotel_router/labels.py`: the 24 intents, the relabel map.
+- `src/hotel_router/bitext.py`: normalize, near-copy removal, split.
+- `src/hotel_router/similarity.py`: shared char n-gram similarity (used for dedup and for the synthetic set checks).
+- `scripts/02_prepare_bitext.py`: runs the Bitext steps, writes outputs + report.
+- `scripts/03_check_synthetic.py`: runs checks 1–2 on generated sets.
+- `tests/`: relabel map covers all 25 Bitext intents → 24; no same-intent pair ≥ 0.9 after dedup; splits disjoint and stratified; synthetic labels ∈ the 24 or empty for off-list.
+
+## 7. Done when
+
+- Bitext outputs written; report shows counts per step; tests pass.
+- Synthetic validation + test generated, checks 1–2 pass, labels reviewed and signed off.
+- `data-audit.md` items all accepted and implemented.
+
+## 8. Open / later
+
+- M3: DistilBERT trained on full vs deduplicated data, to confirm deletion costs nothing.
+- M3: validation probe results decide whether shortcut words need fixing in training. Test probes are only reported in M4, never used to change training.
+- Labelling guide boundaries to confirm during review (broken items = off-list, room service = off-list, gym = facilities, customer service vs human agent).

@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="color-scheme" content="light dark"><title>M7 X2: the three ways of routing, tested once on 250 new messages</title><style>
+body{margin:0;background:var(--background,#fff);color:var(--foreground,#171717);font:14px/1.45 var(--font-sans,system-ui,sans-serif)}
+h1{font-size:19px;margin:0 0 2px}h2{font-size:13px;margin:22px 0 8px;color:var(--muted-foreground,#666);font-weight:600}
+p{margin:0}.sub{color:var(--muted-foreground,#666)}
+svg{width:100%;height:auto;display:block;margin-top:16px}
+svg text{fill:var(--foreground,#171717);font:14px var(--font-sans,system-ui,sans-serif);text-anchor:middle}
+svg .s{font-size:12px;fill:var(--muted-foreground,#666)}svg .b{font-weight:600}
+.box{fill:var(--card,#fff);stroke:var(--border,#bbb);stroke-width:1.5}.new{stroke:var(--chart-1,#2563eb);stroke-width:2.5}
+.ln{fill:none;stroke:var(--muted-foreground,#666);stroke-width:1.5}.hd{fill:var(--muted-foreground,#666)}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:7px 10px 7px 0;border-bottom:1px solid var(--border,#ddd);vertical-align:top}th{font-size:12px;color:var(--muted-foreground,#666);font-weight:600}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 28px}ul{margin:0;padding-left:18px}li{margin:3px 0}
+</style></head><body>
+<h1>M7 X2: the three ways of routing, tested once on 250 new messages</h1><p class="sub">Each of B4's 250 AI-written messages goes through four setups of the same app (model only, model only with the M4 threshold, LLM only, hybrid at 0.90). The scores answer the plan's question: does the hybrid beat the model alone and stay within 5 points of the LLM?</p>
+<div id="picture"><svg viewBox="0 0 720 170" role="img" aria-label="The 250 frozen messages go through four setups in turns, into one records file, then a scoring step writes the metrics and the decision.">
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path class="hd" d="M0 0L8 4L0 8z"/></marker></defs>
+<g class="ln" marker-end="url(#a)"><path d="M140 85H186"/><path d="M366 85H412"/><path d="M546 85H580"/></g>
+<rect class="box" x="10" y="50" width="130" height="70" rx="8"/><text x="75" y="78" class="b">250 messages</text><text x="75" y="96" class="s">B4, frozen</text>
+<rect class="box new" x="188" y="10" width="178" height="150" rx="8"/><text x="277" y="34" class="b">Runner (new)</text><text x="277" y="58" class="s">1 model only</text><text x="277" y="78" class="s">2 model only + M4 threshold</text><text x="277" y="98" class="s">3 LLM only</text><text x="277" y="118" class="s">4 hybrid at 0.90</text><text x="277" y="142" class="s">take turns, resume on a stop</text>
+<rect class="box new" x="414" y="50" width="132" height="70" rx="8"/><text x="480" y="78" class="b">1,000 records</text><text x="480" y="96" class="s">path, cost, time</text>
+<rect class="box new" x="582" y="50" width="130" height="70" rx="8"/><text x="647" y="78" class="b">Scores</text><text x="647" y="96" class="s">part 1, part 2, decision</text></svg></div><p class="sub">Blue outline = new in this feature. The router, the model, the prompt and the cut-off stay as they are.</p>
+<h2>It is done when</h2><table id="done-when"><tr><th>WHEN</th><th>the project SHALL</th></tr>
+<tr><td>the run starts</td><td>check every frozen choice (messages, prompt, model file, threshold, cut-off, scoring) against the frozen commit, and call nothing if one differs</td></tr>
+<tr><td>a message is routed</td><td>run the four setups in turns, in an order fixed before the run</td></tr>
+<tr><td>the run stops (service down, provider error, call limit)</td><td>keep what was saved and resume at the next missing record; no message runs again</td></tr>
+<tr><td>the run ends</td><td>report for each setup: in-list accuracy and macro-F1 with 95% intervals, off-list caught (both groups apart), time (mean, median, 95th percentile, per path), LLM cost per 1,000 messages, failures</td></tr>
+<tr><td>the hybrid is judged</td><td>report part 1 (exact McNemar p against model only), part 2 (gap to the LLM with its paired 95% interval), the share sent to the LLM, and the decision from the plan's table</td></tr>
+<tr><td>the scores are written twice</td><td>give the same bytes</td></tr></table>
+<div class="two"><div id="risks"><h2>Risks and data changes</h2><ul><li>Paid: about 340 LLM calls, about $0.44 (worst case $1.70). I ask you before the run.</li><li>A provider error stops the run; the failed record stays and is counted.</li><li>The messages are AI-written and labelled by the same model; the in_prompt off-list numbers may be too good. Both are stated with the result.</li><li>New: <code>configs/m7_x2_frozen.json</code>, then <code>results/m7_hybrid_records.csv</code> and <code>results/m7_hybrid_metrics.json</code>. No data, model, threshold or cut-off changes.</li></ul></div>
+<div id="not-changing"><h2>Not changing</h2><ul><li>The B3 router, its prompt, the 0.90 cut-off and the M4 threshold: they are what is measured.</li><li>The model (version 1) and B4's messages and labels.</li><li>The M4 test set: not used.</li></ul></div></div>
+<h2>Split into 3 PRs</h2><table id="pr-plan"><tr><th>PR</th><th>What you get</th><th>Estimated lines</th></tr>
+<tr><td>1</td><td>The frozen settings and the resumable runner, with a check command; proved on the real service with saved validation answers, no paid call</td><td>380</td></tr>
+<tr><td>2</td><td>The scoring; once merged, main is the frozen commit</td><td>380</td></tr>
+<tr><td>3</td><td>The paid run, the results and the audit entry (no code)</td><td>0</td></tr></table>
+</body></html>

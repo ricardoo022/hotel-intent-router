@@ -1,0 +1,1144 @@
+{
+  "rows": {
+    "in_list": 430,
+    "off_list": 100,
+    "probes": 30,
+    "bitext_test": 1681
+  },
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 42
+  },
+  "headline": {
+    "distilbert": {
+      "rows": 430,
+      "accuracy": 0.7767,
+      "accuracy_ci95": [
+        0.7395,
+        0.814
+      ],
+      "macro_f1": 0.773,
+      "macro_f1_ci95": [
+        0.7306,
+        0.8076
+      ],
+      "f1_per_intent": {
+        "book_hotel": 0.5,
+        "book_parking_space": 0.8108,
+        "bring_pets": 0.9714,
+        "cancel_hotel_reservation": 0.8,
+        "cancellation_fees": 0.5789,
+        "change_hotel_reservation": 0.6286,
+        "check_hotel_facilities": 0.7317,
+        "check_hotel_offers": 0.8108,
+        "check_hotel_prices": 0.7429,
+        "check_hotel_reservation": 0.7391,
+        "check_in": 0.6286,
+        "check_menu": 0.9189,
+        "check_out": 0.6111,
+        "customer_service": 0.6429,
+        "file_complaint": 0.8571,
+        "get_refund": 0.8095,
+        "host_event": 0.8293,
+        "human_agent": 0.8,
+        "invoices": 0.8824,
+        "leave_review": 0.7895,
+        "redeem_points": 0.9231,
+        "shuttle_service": 0.8889,
+        "store_luggage": 0.8837
+      }
+    },
+    "baseline": {
+      "rows": 430,
+      "accuracy": 0.5209,
+      "accuracy_ci95": [
+        0.4744,
+        0.5652
+      ],
+      "macro_f1": 0.5165,
+      "macro_f1_ci95": [
+        0.4633,
+        0.5542
+      ],
+      "f1_per_intent": {
+        "book_hotel": 0.325,
+        "book_parking_space": 0.4138,
+        "bring_pets": 0.6977,
+        "cancel_hotel_reservation": 0.4615,
+        "cancellation_fees": 0.3704,
+        "change_hotel_reservation": 0.5217,
+        "check_hotel_facilities": 0.3265,
+        "check_hotel_offers": 0.4286,
+        "check_hotel_prices": 0.5,
+        "check_hotel_reservation": 0.4211,
+        "check_in": 0.24,
+        "check_menu": 0.5806,
+        "check_out": 0.1481,
+        "customer_service": 0.48,
+        "file_complaint": 0.5926,
+        "get_refund": 0.6316,
+        "host_event": 0.3902,
+        "human_agent": 0.9091,
+        "invoices": 0.6667,
+        "leave_review": 0.5417,
+        "redeem_points": 0.8649,
+        "shuttle_service": 0.6842,
+        "store_luggage": 0.6829
+      }
+    },
+    "llm": {
+      "rows": 430,
+      "accuracy": 0.993,
+      "accuracy_ci95": [
+        0.9837,
+        1.0
+      ],
+      "macro_f1": 0.9929,
+      "macro_f1_ci95": [
+        0.984,
+        1.0
+      ],
+      "f1_per_intent": {
+        "book_hotel": 1.0,
+        "book_parking_space": 1.0,
+        "bring_pets": 1.0,
+        "cancel_hotel_reservation": 0.973,
+        "cancellation_fees": 1.0,
+        "change_hotel_reservation": 0.973,
+        "check_hotel_facilities": 1.0,
+        "check_hotel_offers": 1.0,
+        "check_hotel_prices": 1.0,
+        "check_hotel_reservation": 0.9744,
+        "check_in": 1.0,
+        "check_menu": 1.0,
+        "check_out": 1.0,
+        "customer_service": 0.973,
+        "file_complaint": 0.973,
+        "get_refund": 1.0,
+        "host_event": 1.0,
+        "human_agent": 1.0,
+        "invoices": 0.9714,
+        "leave_review": 1.0,
+        "redeem_points": 1.0,
+        "shuttle_service": 1.0,
+        "store_luggage": 1.0
+      }
+    }
+  },
+  "near_split": {
+    "near": {
+      "rows": 87,
+      "intents": 22,
+      "distilbert": {
+        "accuracy": 0.8161,
+        "macro_f1": 0.8103
+      },
+      "baseline": {
+        "accuracy": 0.4943,
+        "macro_f1": 0.4739
+      },
+      "llm": {
+        "accuracy": 0.9885,
+        "macro_f1": 0.9697
+      }
+    },
+    "not_near": {
+      "rows": 343,
+      "intents": 23,
+      "distilbert": {
+        "accuracy": 0.7668,
+        "macro_f1": 0.7578
+      },
+      "baseline": {
+        "accuracy": 0.5277,
+        "macro_f1": 0.5187
+      },
+      "llm": {
+        "accuracy": 0.9942,
+        "macro_f1": 0.9943
+      }
+    }
+  },
+  "per_intent": {
+    "rows": 460,
+    "distilbert": {
+      "book_hotel": {
+        "recall": 0.5,
+        "f1": 0.5556
+      },
+      "book_parking_space": {
+        "recall": 0.8,
+        "f1": 0.8205
+      },
+      "bring_pets": {
+        "recall": 0.95,
+        "f1": 0.9744
+      },
+      "cancel_hotel_reservation": {
+        "recall": 0.75,
+        "f1": 0.7895
+      },
+      "cancellation_fees": {
+        "recall": 0.6,
+        "f1": 0.5854
+      },
+      "change_hotel_reservation": {
+        "recall": 0.6,
+        "f1": 0.6316
+      },
+      "check_hotel_facilities": {
+        "recall": 0.8,
+        "f1": 0.7273
+      },
+      "check_hotel_offers": {
+        "recall": 0.75,
+        "f1": 0.8108
+      },
+      "check_hotel_prices": {
+        "recall": 0.75,
+        "f1": 0.75
+      },
+      "check_hotel_reservation": {
+        "recall": 0.9,
+        "f1": 0.75
+      },
+      "check_in": {
+        "recall": 0.55,
+        "f1": 0.5946
+      },
+      "check_menu": {
+        "recall": 0.95,
+        "f1": 0.9268
+      },
+      "check_out": {
+        "recall": 0.55,
+        "f1": 0.5946
+      },
+      "customer_service": {
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "file_complaint": {
+        "recall": 0.8,
+        "f1": 0.8421
+      },
+      "get_refund": {
+        "recall": 0.9,
+        "f1": 0.8182
+      },
+      "host_event": {
+        "recall": 0.95,
+        "f1": 0.8444
+      },
+      "human_agent": {
+        "recall": 0.9,
+        "f1": 0.8
+      },
+      "invoices": {
+        "recall": 0.85,
+        "f1": 0.8947
+      },
+      "leave_review": {
+        "recall": 0.8,
+        "f1": 0.7805
+      },
+      "redeem_points": {
+        "recall": 0.9,
+        "f1": 0.9231
+      },
+      "shuttle_service": {
+        "recall": 0.9,
+        "f1": 0.9
+      },
+      "store_luggage": {
+        "recall": 1.0,
+        "f1": 0.8889
+      }
+    },
+    "baseline": {
+      "book_hotel": {
+        "recall": 0.75,
+        "f1": 0.3529
+      },
+      "book_parking_space": {
+        "recall": 0.3,
+        "f1": 0.4
+      },
+      "bring_pets": {
+        "recall": 0.85,
+        "f1": 0.7234
+      },
+      "cancel_hotel_reservation": {
+        "recall": 0.35,
+        "f1": 0.4828
+      },
+      "cancellation_fees": {
+        "recall": 0.25,
+        "f1": 0.3448
+      },
+      "change_hotel_reservation": {
+        "recall": 0.7,
+        "f1": 0.56
+      },
+      "check_hotel_facilities": {
+        "recall": 0.45,
+        "f1": 0.3462
+      },
+      "check_hotel_offers": {
+        "recall": 0.3,
+        "f1": 0.4286
+      },
+      "check_hotel_prices": {
+        "recall": 0.55,
+        "f1": 0.5366
+      },
+      "check_hotel_reservation": {
+        "recall": 0.45,
+        "f1": 0.45
+      },
+      "check_in": {
+        "recall": 0.15,
+        "f1": 0.2308
+      },
+      "check_menu": {
+        "recall": 0.5,
+        "f1": 0.5882
+      },
+      "check_out": {
+        "recall": 0.15,
+        "f1": 0.2
+      },
+      "customer_service": {
+        "recall": 0.35,
+        "f1": 0.5185
+      },
+      "file_complaint": {
+        "recall": 0.5,
+        "f1": 0.6452
+      },
+      "get_refund": {
+        "recall": 0.6,
+        "f1": 0.6
+      },
+      "host_event": {
+        "recall": 0.45,
+        "f1": 0.4091
+      },
+      "human_agent": {
+        "recall": 1.0,
+        "f1": 0.8889
+      },
+      "invoices": {
+        "recall": 0.7,
+        "f1": 0.7
+      },
+      "leave_review": {
+        "recall": 0.7,
+        "f1": 0.549
+      },
+      "redeem_points": {
+        "recall": 0.8,
+        "f1": 0.8649
+      },
+      "shuttle_service": {
+        "recall": 0.7,
+        "f1": 0.6829
+      },
+      "store_luggage": {
+        "recall": 0.7,
+        "f1": 0.6512
+      }
+    },
+    "llm": null
+  },
+  "groups": {
+    "distilbert": {
+      "accuracy": 0.8605,
+      "macro_f1": 0.8585
+    },
+    "baseline": {
+      "accuracy": 0.6442,
+      "macro_f1": 0.6361
+    },
+    "llm": {
+      "accuracy": 0.9977,
+      "macro_f1": 0.9974
+    }
+  },
+  "comparisons": {
+    "distilbert_vs_baseline": {
+      "only_distilbert_right": 138,
+      "only_baseline_right": 28,
+      "p_value": 1.1400221754902939e-18
+    },
+    "llm_minus_distilbert": {
+      "macro_f1_points": 21.99,
+      "band": "miss"
+    }
+  },
+  "seeds": {
+    "per_seed": {
+      "42": {
+        "temperature": 1.037444,
+        "threshold": 0.439642,
+        "macro_f1": 0.773,
+        "accuracy": 0.7767,
+        "auroc": 0.7201,
+        "ece": 0.0538,
+        "off_list_caught_pct": 27.0
+      },
+      "43": {
+        "temperature": 1.134304,
+        "threshold": 0.346084,
+        "macro_f1": 0.7925,
+        "accuracy": 0.7953,
+        "auroc": 0.7464,
+        "ece": 0.0674,
+        "off_list_caught_pct": 18.0
+      },
+      "44": {
+        "temperature": 1.106904,
+        "threshold": 0.407173,
+        "macro_f1": 0.7818,
+        "accuracy": 0.7837,
+        "auroc": 0.751,
+        "ece": 0.0482,
+        "off_list_caught_pct": 22.0
+      },
+      "45": {
+        "temperature": 1.098825,
+        "threshold": 0.376068,
+        "macro_f1": 0.7687,
+        "accuracy": 0.7744,
+        "auroc": 0.75,
+        "ece": 0.0504,
+        "off_list_caught_pct": 22.0
+      },
+      "46": {
+        "temperature": 1.134219,
+        "threshold": 0.354278,
+        "macro_f1": 0.7479,
+        "accuracy": 0.7488,
+        "auroc": 0.7381,
+        "ece": 0.0568,
+        "off_list_caught_pct": 16.0
+      }
+    },
+    "mean": {
+      "macro_f1": 0.7728,
+      "accuracy": 0.7758,
+      "auroc": 0.7411,
+      "ece": 0.0553,
+      "off_list_caught_pct": 21.0
+    },
+    "sd": {
+      "macro_f1": 0.0167,
+      "accuracy": 0.0171,
+      "auroc": 0.0128,
+      "ece": 0.0075,
+      "off_list_caught_pct": 4.2426
+    }
+  },
+  "calibration": {
+    "rows": 430,
+    "equal_mass_10": {
+      "before": {
+        "ece": 0.0589,
+        "bins": [
+          {
+            "lower": 0.1878,
+            "upper": 0.4588,
+            "count": 43,
+            "accuracy": 0.3023,
+            "confidence": 0.3386
+          },
+          {
+            "lower": 0.4636,
+            "upper": 0.6214,
+            "count": 43,
+            "accuracy": 0.3023,
+            "confidence": 0.5358
+          },
+          {
+            "lower": 0.6236,
+            "upper": 0.8099,
+            "count": 43,
+            "accuracy": 0.7442,
+            "confidence": 0.7377
+          },
+          {
+            "lower": 0.8129,
+            "upper": 0.9023,
+            "count": 43,
+            "accuracy": 0.814,
+            "confidence": 0.8622
+          },
+          {
+            "lower": 0.9036,
+            "upper": 0.9572,
+            "count": 43,
+            "accuracy": 0.8372,
+            "confidence": 0.9327
+          },
+          {
+            "lower": 0.9582,
+            "upper": 0.9762,
+            "count": 43,
+            "accuracy": 0.8837,
+            "confidence": 0.9687
+          },
+          {
+            "lower": 0.9768,
+            "upper": 0.9855,
+            "count": 43,
+            "accuracy": 0.9302,
+            "confidence": 0.9818
+          },
+          {
+            "lower": 0.9857,
+            "upper": 0.9904,
+            "count": 43,
+            "accuracy": 0.9767,
+            "confidence": 0.9883
+          },
+          {
+            "lower": 0.9904,
+            "upper": 0.9931,
+            "count": 43,
+            "accuracy": 0.9767,
+            "confidence": 0.9919
+          },
+          {
+            "lower": 0.9931,
+            "upper": 0.997,
+            "count": 43,
+            "accuracy": 1.0,
+            "confidence": 0.9943
+          }
+        ]
+      },
+      "after": {
+        "ece": 0.0538,
+        "bins": [
+          {
+            "lower": 0.1828,
+            "upper": 0.4444,
+            "count": 43,
+            "accuracy": 0.2791,
+            "confidence": 0.3278
+          },
+          {
+            "lower": 0.4447,
+            "upper": 0.609,
+            "count": 43,
+            "accuracy": 0.3256,
+            "confidence": 0.5195
+          },
+          {
+            "lower": 0.61,
+            "upper": 0.7906,
+            "count": 43,
+            "accuracy": 0.7442,
+            "confidence": 0.7174
+          },
+          {
+            "lower": 0.791,
+            "upper": 0.8888,
+            "count": 43,
+            "accuracy": 0.814,
+            "confidence": 0.8458
+          },
+          {
+            "lower": 0.8898,
+            "upper": 0.9476,
+            "count": 43,
+            "accuracy": 0.8372,
+            "confidence": 0.9209
+          },
+          {
+            "lower": 0.9493,
+            "upper": 0.9703,
+            "count": 43,
+            "accuracy": 0.8837,
+            "confidence": 0.9616
+          },
+          {
+            "lower": 0.971,
+            "upper": 0.9814,
+            "count": 43,
+            "accuracy": 0.9302,
+            "confidence": 0.9771
+          },
+          {
+            "lower": 0.9818,
+            "upper": 0.9876,
+            "count": 43,
+            "accuracy": 0.9767,
+            "confidence": 0.9849
+          },
+          {
+            "lower": 0.9876,
+            "upper": 0.9908,
+            "count": 43,
+            "accuracy": 0.9767,
+            "confidence": 0.9894
+          },
+          {
+            "lower": 0.9909,
+            "upper": 0.9959,
+            "count": 43,
+            "accuracy": 1.0,
+            "confidence": 0.9924
+          }
+        ]
+      },
+      "after_minus_before": -0.0051,
+      "ci95": [
+        -0.0114,
+        0.0015
+      ]
+    },
+    "equal_width_15": {
+      "before": {
+        "ece": 0.0674,
+        "bins": [
+          {
+            "lower": 0.0,
+            "upper": 0.0667,
+            "count": 0,
+            "accuracy": null,
+            "confidence": null
+          },
+          {
+            "lower": 0.0667,
+            "upper": 0.1333,
+            "count": 0,
+            "accuracy": null,
+            "confidence": null
+          },
+          {
+            "lower": 0.1333,
+            "upper": 0.2,
+            "count": 2,
+            "accuracy": 0.0,
+            "confidence": 0.1936
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.2667,
+            "count": 7,
+            "accuracy": 0.1429,
+            "confidence": 0.2391
+          },
+          {
+            "lower": 0.2667,
+            "upper": 0.3333,
+            "count": 12,
+            "accuracy": 0.25,
+            "confidence": 0.31
+          },
+          {
+            "lower": 0.3333,
+            "upper": 0.4,
+            "count": 9,
+            "accuracy": 0.2222,
+            "confidence": 0.3534
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.4667,
+            "count": 14,
+            "accuracy": 0.5,
+            "confidence": 0.433
+          },
+          {
+            "lower": 0.4667,
+            "upper": 0.5333,
+            "count": 22,
+            "accuracy": 0.3182,
+            "confidence": 0.4997
+          },
+          {
+            "lower": 0.5333,
+            "upper": 0.6,
+            "count": 16,
+            "accuracy": 0.3125,
+            "confidence": 0.5689
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.6667,
+            "count": 10,
+            "accuracy": 0.4,
+            "confidence": 0.6365
+          },
+          {
+            "lower": 0.6667,
+            "upper": 0.7333,
+            "count": 14,
+            "accuracy": 0.7857,
+            "confidence": 0.7006
+          },
+          {
+            "lower": 0.7333,
+            "upper": 0.8,
+            "count": 14,
+            "accuracy": 0.7857,
+            "confidence": 0.7704
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.8667,
+            "count": 32,
+            "accuracy": 0.7812,
+            "confidence": 0.8292
+          },
+          {
+            "lower": 0.8667,
+            "upper": 0.9333,
+            "count": 45,
+            "accuracy": 0.8,
+            "confidence": 0.9072
+          },
+          {
+            "lower": 0.9333,
+            "upper": 1.0,
+            "count": 233,
+            "accuracy": 0.9528,
+            "confidence": 0.9821
+          }
+        ]
+      },
+      "after": {
+        "ece": 0.0581,
+        "bins": [
+          {
+            "lower": 0.0,
+            "upper": 0.0667,
+            "count": 0,
+            "accuracy": null,
+            "confidence": null
+          },
+          {
+            "lower": 0.0667,
+            "upper": 0.1333,
+            "count": 0,
+            "accuracy": null,
+            "confidence": null
+          },
+          {
+            "lower": 0.1333,
+            "upper": 0.2,
+            "count": 2,
+            "accuracy": 0.0,
+            "confidence": 0.1881
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.2667,
+            "count": 8,
+            "accuracy": 0.125,
+            "confidence": 0.2349
+          },
+          {
+            "lower": 0.2667,
+            "upper": 0.3333,
+            "count": 15,
+            "accuracy": 0.2,
+            "confidence": 0.3106
+          },
+          {
+            "lower": 0.3333,
+            "upper": 0.4,
+            "count": 8,
+            "accuracy": 0.25,
+            "confidence": 0.3695
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.4667,
+            "count": 18,
+            "accuracy": 0.3889,
+            "confidence": 0.4388
+          },
+          {
+            "lower": 0.4667,
+            "upper": 0.5333,
+            "count": 18,
+            "accuracy": 0.5,
+            "confidence": 0.5016
+          },
+          {
+            "lower": 0.5333,
+            "upper": 0.6,
+            "count": 13,
+            "accuracy": 0.2308,
+            "confidence": 0.555
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.6667,
+            "count": 14,
+            "accuracy": 0.5,
+            "confidence": 0.6329
+          },
+          {
+            "lower": 0.6667,
+            "upper": 0.7333,
+            "count": 13,
+            "accuracy": 0.7692,
+            "confidence": 0.6944
+          },
+          {
+            "lower": 0.7333,
+            "upper": 0.8,
+            "count": 24,
+            "accuracy": 0.8333,
+            "confidence": 0.7734
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.8667,
+            "count": 25,
+            "accuracy": 0.76,
+            "confidence": 0.835
+          },
+          {
+            "lower": 0.8667,
+            "upper": 0.9333,
+            "count": 45,
+            "accuracy": 0.8222,
+            "confidence": 0.9021
+          },
+          {
+            "lower": 0.9333,
+            "upper": 1.0,
+            "count": 227,
+            "accuracy": 0.9515,
+            "confidence": 0.9791
+          }
+        ]
+      },
+      "after_minus_before": -0.0092,
+      "ci95": [
+        -0.0243,
+        0.0122
+      ]
+    }
+  },
+  "off_list": {
+    "distilbert": {
+      "rows": 530,
+      "off_list_rows": 100,
+      "threshold": 0.439642,
+      "auroc": 0.7201,
+      "auroc_ci95": [
+        0.6657,
+        0.7729
+      ],
+      "in_list_kept": 388,
+      "in_list_to_reception": 42,
+      "in_list_kept_pct": 90.2326,
+      "in_list_to_reception_wrong": 30,
+      "in_list_to_reception_right": 12,
+      "off_list_caught": 27,
+      "off_list_missed": 73,
+      "off_list_caught_pct": 27.0,
+      "off_list_caught_ci95": [
+        18.75,
+        35.7801
+      ],
+      "in_list_to_reception_pct": 9.7674,
+      "kept_as_change_or_cancel": {
+        "medical help": 1,
+        "special arrangement": 1
+      }
+    },
+    "baseline": {
+      "rows": 530,
+      "off_list_rows": 100,
+      "threshold": 0.085905,
+      "auroc": 0.4481,
+      "auroc_ci95": [
+        0.3894,
+        0.5107
+      ],
+      "in_list_kept": 389,
+      "in_list_to_reception": 41,
+      "in_list_kept_pct": 90.4651,
+      "in_list_to_reception_wrong": 34,
+      "in_list_to_reception_right": 7,
+      "off_list_caught": 5,
+      "off_list_missed": 95,
+      "off_list_caught_pct": 5.0,
+      "off_list_caught_ci95": [
+        1.0638,
+        10.0
+      ],
+      "in_list_to_reception_pct": 9.5349,
+      "kept_as_change_or_cancel": {
+        "borrow an item": 1,
+        "car rental": 1,
+        "minibar": 2,
+        "parcel or mail": 2,
+        "special arrangement": 1
+      }
+    }
+  },
+  "probes": {
+    "distilbert": {
+      "Madrid": {
+        "right": 1,
+        "wrong": 0
+      },
+      "after": {
+        "right": 1,
+        "wrong": 0
+      },
+      "airport": {
+        "right": 1,
+        "wrong": 0
+      },
+      "bed": {
+        "right": 1,
+        "wrong": 0
+      },
+      "before": {
+        "right": 0,
+        "wrong": 1
+      },
+      "cacel (typo)": {
+        "right": 0,
+        "wrong": 1
+      },
+      "cancelled": {
+        "right": 1,
+        "wrong": 1
+      },
+      "cancl (typo)": {
+        "right": 1,
+        "wrong": 0
+      },
+      "changed": {
+        "right": 0,
+        "wrong": 1
+      },
+      "child": {
+        "right": 1,
+        "wrong": 0
+      },
+      "clean": {
+        "right": 1,
+        "wrong": 0
+      },
+      "complanit (typo)": {
+        "right": 0,
+        "wrong": 1
+      },
+      "dates": {
+        "right": 2,
+        "wrong": 0
+      },
+      "delayed": {
+        "right": 1,
+        "wrong": 0
+      },
+      "download": {
+        "right": 1,
+        "wrong": 0
+      },
+      "from": {
+        "right": 1,
+        "wrong": 0
+      },
+      "invocies (typo)": {
+        "right": 1,
+        "wrong": 0
+      },
+      "late": {
+        "right": 2,
+        "wrong": 0
+      },
+      "lost": {
+        "right": 1,
+        "wrong": 0
+      },
+      "mdify (typo)": {
+        "right": 1,
+        "wrong": 0
+      },
+      "pleasant": {
+        "right": 1,
+        "wrong": 0
+      },
+      "reufnd (typo)": {
+        "right": 1,
+        "wrong": 0
+      },
+      "someone": {
+        "right": 1,
+        "wrong": 0
+      },
+      "station": {
+        "right": 1,
+        "wrong": 0
+      },
+      "travel": {
+        "right": 1,
+        "wrong": 0
+      },
+      "trip": {
+        "right": 1,
+        "wrong": 0
+      },
+      "understand": {
+        "right": 1,
+        "wrong": 0
+      }
+    },
+    "baseline": {
+      "Madrid": {
+        "right": 1,
+        "wrong": 0
+      },
+      "after": {
+        "right": 0,
+        "wrong": 1
+      },
+      "airport": {
+        "right": 1,
+        "wrong": 0
+      },
+      "bed": {
+        "right": 1,
+        "wrong": 0
+      },
+      "before": {
+        "right": 1,
+        "wrong": 0
+      },
+      "cacel (typo)": {
+        "right": 0,
+        "wrong": 1
+      },
+      "cancelled": {
+        "right": 1,
+        "wrong": 1
+      },
+      "cancl (typo)": {
+        "right": 1,
+        "wrong": 0
+      },
+      "changed": {
+        "right": 0,
+        "wrong": 1
+      },
+      "child": {
+        "right": 1,
+        "wrong": 0
+      },
+      "clean": {
+        "right": 1,
+        "wrong": 0
+      },
+      "complanit (typo)": {
+        "right": 1,
+        "wrong": 0
+      },
+      "dates": {
+        "right": 1,
+        "wrong": 1
+      },
+      "delayed": {
+        "right": 0,
+        "wrong": 1
+      },
+      "download": {
+        "right": 1,
+        "wrong": 0
+      },
+      "from": {
+        "right": 1,
+        "wrong": 0
+      },
+      "invocies (typo)": {
+        "right": 1,
+        "wrong": 0
+      },
+      "late": {
+        "right": 1,
+        "wrong": 1
+      },
+      "lost": {
+        "right": 1,
+        "wrong": 0
+      },
+      "mdify (typo)": {
+        "right": 1,
+        "wrong": 0
+      },
+      "pleasant": {
+        "right": 1,
+        "wrong": 0
+      },
+      "reufnd (typo)": {
+        "right": 0,
+        "wrong": 1
+      },
+      "someone": {
+        "right": 0,
+        "wrong": 1
+      },
+      "station": {
+        "right": 1,
+        "wrong": 0
+      },
+      "travel": {
+        "right": 1,
+        "wrong": 0
+      },
+      "trip": {
+        "right": 1,
+        "wrong": 0
+      },
+      "understand": {
+        "right": 1,
+        "wrong": 0
+      }
+    },
+    "llm": null
+  },
+  "bitext_test": {
+    "distilbert": {
+      "rows": 1681,
+      "accuracy": 0.9976,
+      "macro_f1": 0.9974
+    },
+    "baseline": {
+      "rows": 1681,
+      "accuracy": 0.981,
+      "macro_f1": 0.9822
+    }
+  },
+  "llm": {
+    "rows": 430,
+    "invalid": 0,
+    "cost_usd": 0.473706,
+    "calls_without_cost": 0,
+    "input_tokens": 416568,
+    "output_tokens": 43008,
+    "total_tokens": 459576,
+    "tries": 430,
+    "calls_without_tokens": 0,
+    "total_seconds": 1101.875,
+    "median_seconds": 2.3715,
+    "p95_seconds": 4.1603
+  },
+  "notes": [
+    "Test messages and their labels were written by Claude.",
+    "The LLM got the intent definitions that guided the test messages and labels.",
+    "The added training data of DistilBERT and of the baseline came from the same labelling guide.",
+    "The test set has fewer short and casual messages than validation.",
+    "The CI on the catch rate resamples test rows with the threshold fixed, so it leaves out the threshold's own noise (fitted on 230 val rows)."
+  ]
+}

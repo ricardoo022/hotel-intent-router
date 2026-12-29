@@ -1,0 +1,12 @@
+{
+  "host": "Darwin arm64, Docker",
+  "max_ms": 39.129,
+  "mean_ms": 14.324,
+  "measures": "tokenizer + model inside the container, without HTTP",
+  "median_ms": 12.978,
+  "min_ms": 5.245,
+  "p95_ms": 26.985,
+  "threads": "onnxruntime default",
+  "timed_messages": 280,
+  "warmup_messages": 10
+}

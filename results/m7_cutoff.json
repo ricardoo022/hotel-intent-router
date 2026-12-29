@@ -1,0 +1,154 @@
+{
+  "candidates": [
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "chosen": 0.9,
+  "in_list": 230,
+  "limits": {
+    "max_sent_in_list": 76,
+    "min_in_list_right": 219
+  },
+  "llm_alone_in_list_right": 230,
+  "off_list": 50,
+  "off_list_share_for_cost": 0.2,
+  "rows": [
+    {
+      "cost_per_1000_usd": 0.2416,
+      "cutoff": 0.6,
+      "gap_points": 6.96,
+      "in_list_ci95": [
+        0.89,
+        0.9567
+      ],
+      "in_list_right": 214,
+      "meets": false,
+      "off_list_caught": 16,
+      "off_list_sent": 16,
+      "sent_in_list": 34,
+      "sent_share": 0.1478
+    },
+    {
+      "cost_per_1000_usd": 0.3071,
+      "cutoff": 0.65,
+      "gap_points": 6.52,
+      "in_list_ci95": [
+        0.8952,
+        0.9601
+      ],
+      "in_list_right": 215,
+      "meets": false,
+      "off_list_caught": 23,
+      "off_list_sent": 23,
+      "sent_in_list": 40,
+      "sent_share": 0.1739
+    },
+    {
+      "cost_per_1000_usd": 0.3469,
+      "cutoff": 0.7,
+      "gap_points": 6.52,
+      "in_list_ci95": [
+        0.8952,
+        0.9601
+      ],
+      "in_list_right": 215,
+      "meets": false,
+      "off_list_caught": 24,
+      "off_list_sent": 24,
+      "sent_in_list": 47,
+      "sent_share": 0.2043
+    },
+    {
+      "cost_per_1000_usd": 0.3786,
+      "cutoff": 0.75,
+      "gap_points": 5.22,
+      "in_list_ci95": [
+        0.911,
+        0.9699
+      ],
+      "in_list_right": 218,
+      "meets": false,
+      "off_list_caught": 26,
+      "off_list_sent": 26,
+      "sent_in_list": 51,
+      "sent_share": 0.2217
+    },
+    {
+      "cost_per_1000_usd": 0.4136,
+      "cutoff": 0.8,
+      "gap_points": 4.35,
+      "in_list_ci95": [
+        0.9218,
+        0.9762
+      ],
+      "in_list_right": 220,
+      "meets": true,
+      "off_list_caught": 27,
+      "off_list_sent": 27,
+      "sent_in_list": 57,
+      "sent_share": 0.2478
+    },
+    {
+      "cost_per_1000_usd": 0.4598,
+      "cutoff": 0.85,
+      "gap_points": 3.91,
+      "in_list_ci95": [
+        0.9273,
+        0.9793
+      ],
+      "in_list_right": 221,
+      "meets": true,
+      "off_list_caught": 30,
+      "off_list_sent": 30,
+      "sent_in_list": 63,
+      "sent_share": 0.2739
+    },
+    {
+      "cost_per_1000_usd": 0.5432,
+      "cutoff": 0.9,
+      "gap_points": 2.17,
+      "in_list_ci95": [
+        0.9501,
+        0.9907
+      ],
+      "in_list_right": 225,
+      "meets": true,
+      "off_list_caught": 36,
+      "off_list_sent": 36,
+      "sent_in_list": 74,
+      "sent_share": 0.3217
+    },
+    {
+      "cost_per_1000_usd": 0.6514,
+      "cutoff": 0.95,
+      "gap_points": 1.3,
+      "in_list_ci95": [
+        0.9624,
+        0.9956
+      ],
+      "in_list_right": 227,
+      "meets": false,
+      "off_list_caught": 40,
+      "off_list_sent": 40,
+      "sent_in_list": 94,
+      "sent_share": 0.4087
+    }
+  ],
+  "rule": "The highest candidate with at least 219 of 230 in-list right and at most 76 of 230 sent.",
+  "sources": {
+    "answers": {
+      "path": "results/m7_llm_backup_val.csv",
+      "sha256": "2c275ce6da6a6f4d2dcd7910372b66ab0c42d43cfc81925ef13287dda75fc645"
+    },
+    "model": {
+      "path": "results/distilbert_varied_predictions_val_scaled.csv",
+      "sha256": "59660f7ba314c1cf3effeacbc0ddc457baea145bd538804358af6eb76c8b9762"
+    }
+  }
+}

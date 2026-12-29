@@ -1,0 +1,7 @@
+Guide:
+{guide}
+
+Allowed labels: {labels}.
+Message: {text}
+
+Two possible labels are "{first}" and "{second}". Using the guide, choose the one label that fits the message best. Either may be wrong, and any of the allowed labels may be given. Reply with a JSON object {{"1": "<label>"}}.

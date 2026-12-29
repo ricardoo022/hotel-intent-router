@@ -1,0 +1,231 @@
+text,gold,predicted,confidence,set,cost_usd,response_seconds
+"Do you have anything free tonight? Just me, one night.",book_hotel,book_hotel,,synthetic_val,0.00092625,3.181
+"Looking for a double room for 12-14 March, two adults, ideally with a balcony.",book_hotel,book_hotel,,synthetic_val,0.0010305,2.489
+"family of 5 (3 kids under 10) coming to Lisbon in August, what rooms could fit us all for a week?",book_hotel,book_hotel,,synthetic_val,0.00130875,3.555
+"Got a conference across the street on 3 Oct. Need a single from the 2nd to the 4th, company is paying.",book_hotel,book_hotel,,synthetic_val,0.000957,2.572
+"Hola, my wife and I want to spend our anniversary with you, 21 to 23 June, sea view if possible",book_hotel,book_hotel,,synthetic_val,0.0009555,2.037
+"2 ppl, sat+sun, got space??",book_hotel,book_hotel,,synthetic_val,0.00093525,2.808
+"We're a group of eight students on a budget travelling around Portugal in July and wondered whether you'd be able to put us up for three nights, maybe in two quads, or whatever is cheapest.",book_hotel,book_hotel,,synthetic_val,0.00112125,3.141
+"Please reserve a twin room under the name Okonkwo, arriving Thursday 14 November, leaving Sunday.",book_hotel,book_hotel,,synthetic_val,0.000918,2.072
+Suite available for New Year's Eve? Price isn't really an issue.,book_hotel,book_hotel,,synthetic_val,0.0009855,2.412
+"Need somewhere near the old town for next Tue-Fri, one guest, quiet room.",book_hotel,book_hotel,,synthetic_val,0.00104625,3.2
+Can I reserve a parking spot for 4 nights?,book_parking_space,book_parking_space,,synthetic_val,0.000906,2.123
+Is there a garage? Our van is 2.3 m high.,book_parking_space,book_parking_space,,synthetic_val,0.00123525,2.945
+parking price per day?,book_parking_space,book_parking_space,,synthetic_val,0.00112275,3.172
+We'll arrive by car on the 6th. Do we need to book a space in advance?,book_parking_space,book_parking_space,,synthetic_val,0.000993,2.188
+"Driving an electric car, so I'd need a space next to a charger in your garage from Friday to Monday.",book_parking_space,book_parking_space,,synthetic_val,0.0012795,3.627
+"We're driving down from the north with a roof box on the car and arriving late on Friday, so where do we leave it when we get there, and is your garage tall enough for it?",book_parking_space,book_parking_space,,synthetic_val,0.00109725,2.978
+Can my motorbike go in the car park?,book_parking_space,book_parking_space,,synthetic_val,0.0010095,3.095
+"Need parking for two cars, plates AA-12-BB and 34-CD-56.",book_parking_space,book_parking_space,,synthetic_val,0.00108,2.961
+is there street parking or a lot,book_parking_space,book_parking_space,,synthetic_val,0.001023,3.181
+My dad has a disabled badge. Could we reserve an accessible space near the entrance for him during our stay?,book_parking_space,book_parking_space,,synthetic_val,0.00089175,3.086
+Are dogs allowed in the rooms or only in the garden?,bring_pets,bring_pets,,synthetic_val,0.00092175,2.595
+"We're moving house next month and need two nights somewhere in between; our cat has to come along because nobody can look after her, so can she stay in the room with us? She's very calm.",bring_pets,bring_pets,,synthetic_val,0.00097575,2.492
+pet friendly?,bring_pets,bring_pets,,synthetic_val,0.0008325,2.77
+"Is there an extra charge for a medium-sized dog, about 15 kg?",bring_pets,bring_pets,,synthetic_val,0.00106875,2.961
+We're travelling with two small rabbits in a cage. Is that ok in the room?,bring_pets,bring_pets,,synthetic_val,0.00087825,2.506
+Do you accept assistance dogs?,bring_pets,bring_pets,,synthetic_val,0.00090975,2.824
+"my parrot travels with me everywhere, will that be a problem",bring_pets,bring_pets,,synthetic_val,0.0009855,2.979
+What's your policy on pets in the restaurant area?,bring_pets,bring_pets,,synthetic_val,0.0010305,2.684
+"Can Bruno, our golden retriever, stay with us in room 12 from Friday?",bring_pets,bring_pets,,synthetic_val,0.00093,2.807
+"We're coming for a week in May and don't have anyone to look after the dog, so we'd need to bring her along. Are there any rules we should know?",bring_pets,bring_pets,,synthetic_val,0.00110325,3.078
+"I won't be coming anymore, please cancel booking 77120.",cancel_hotel_reservation,cancel_hotel_reservation,,synthetic_val,0.00088125,2.57
+"won't need any of the three rooms for the 22nd anymore, call them all off",cancel_hotel_reservation,cancel_hotel_reservation,,synthetic_val,0.00094725,2.426
+"Unfortunately my mother is in hospital, so we have to call off our trip next week. Could you cancel the reservation under Dubois?",cancel_hotel_reservation,cancel_hotel_reservation,,synthetic_val,0.00093975,2.33
+"Hi, the conference was moved online so I no longer need the room on 9-11 Sept. Please release it.",cancel_hotel_reservation,cancel_hotel_reservation,,synthetic_val,0.0009585,2.745
+"Sorry for the short notice, but our car broke down near Coimbra and there is no way we will reach you tonight, so please cancel both rooms booked under Marek Nowak for this evening.",cancel_hotel_reservation,cancel_hotel_reservation,,synthetic_val,0.001005,2.965
+"we've decided to stay with family instead, so no need for the room in December",cancel_hotel_reservation,cancel_hotel_reservation,,synthetic_val,0.00093375,2.485
+"How do I go about cancelling? Booked through your website, confirmation 3381-B.",cancel_hotel_reservation,cancel_hotel_reservation,,synthetic_val,0.001383,3.134
+"Kill the reservation for next Friday please, plans fell through",cancel_hotel_reservation,cancel_hotel_reservation,,synthetic_val,0.00088725,1.922
+Our wedding has been postponed indefinitely so I need to cancel all 12 rooms we blocked for 5 July.,cancel_hotel_reservation,cancel_hotel_reservation,,synthetic_val,0.0010125,2.316
+scrap my reservation pls,cancel_hotel_reservation,cancel_hotel_reservation,,synthetic_val,0.00086325,2.692
+"If I cancel a week before arrival, do I get charged anything?",cancellation_fees,cancellation_fees,,synthetic_val,0.000897,2.223
+What's the cancellation policy on non-refundable rates?,cancellation_fees,cancellation_fees,,synthetic_val,0.0008805,1.861
+how much do i lose if i cancel tomorrow's room today,cancellation_fees,cancellation_fees,,synthetic_val,0.0011175,3.141
+We might have to cancel because of a strike. Is there a penalty if we do it within 24 hours of check-in?,cancellation_fees,cancellation_fees,,synthetic_val,0.00111375,2.753
+"Free cancellation until 6pm on the day, or earlier?",cancellation_fees,cancellation_fees,,synthetic_val,0.00115875,3.192
+Before booking 4 rooms for a team trip I need to know the fees for cancelling one of them later.,cancellation_fees,cancellation_fees,,synthetic_val,0.001263,3.134
+fee to cancel?,cancellation_fees,cancellation_fees,,synthetic_val,0.000837,3.014
+My reservation says flexible rate. What exactly does that mean if I cancel?,cancellation_fees,cancellation_fees,,synthetic_val,0.00096525,2.68
+"Would leaving two days early count as a cancellation, and would you charge for the nights I don't use?",cancellation_fees,cancellation_fees,,synthetic_val,0.00098625,2.8
+I'm on the fence about my trip in March. What would I pay if I pulled out 10 days before?,cancellation_fees,cancellation_fees,,synthetic_val,0.00099975,2.629
+Can my stay move from 3-5 May to 10-12 May?,change_hotel_reservation,change_hotel_reservation,,synthetic_val,0.00092325,2.821
+"We booked a twin but would rather have a double bed, same dates. Ref TX-9921.",change_hotel_reservation,change_hotel_reservation,,synthetic_val,0.000975,2.253
+"need to swap my room to a ground floor one, my knee is bad",change_hotel_reservation,change_hotel_reservation,,synthetic_val,0.0011715,3.161
+"The name on the booking is wrong, it should be Ana Pereira, not Ana Ferreira.",change_hotel_reservation,change_hotel_reservation,,synthetic_val,0.00124875,3.305
+"Our group dropped from 6 to 4 people so we only need two of the three rooms on the booking, can one be taken off?",change_hotel_reservation,change_hotel_reservation,,synthetic_val,0.00126075,3.495
+"We'd love to stay one more night, can you extend booking 48213 to Monday?",change_hotel_reservation,change_hotel_reservation,,synthetic_val,0.00091125,2.954
+extra night pls,change_hotel_reservation,change_hotel_reservation,,synthetic_val,0.001125,2.733
+"Our plans got longer: instead of leaving on the 9th we'd like to leave on the 11th, keeping the same room.",change_hotel_reservation,change_hotel_reservation,,synthetic_val,0.000996,2.348
+"Hi, booking under Hamid. We'll have a friend with us, could you add a third guest and an extra bed?",change_hotel_reservation,change_hotel_reservation,,synthetic_val,0.00106725,2.698
+"kids are coming after all!! 2 of them, 6 and 11, same dates as my booking",change_hotel_reservation,change_hotel_reservation,,synthetic_val,0.00106875,2.794
+Any swimming pool?,check_hotel_facilities,check_hotel_facilities,,synthetic_val,0.000867,2.468
+Hairdryer in the bathroom?,check_hotel_facilities,check_hotel_facilities,,synthetic_val,0.001098,2.992
+gym hours?,check_hotel_facilities,check_hotel_facilities,,synthetic_val,0.0010575,2.931
+Does the room have air conditioning? It's going to be 38 degrees next week.,check_hotel_facilities,check_hotel_facilities,,synthetic_val,0.0011115,3.884
+Laundry room for guests?,check_hotel_facilities,check_hotel_facilities,,synthetic_val,0.000924,3.662
+Can I work from the lobby? Is the wifi fast enough for video calls?,check_hotel_facilities,check_hotel_facilities,,synthetic_val,0.000951,2.018
+Do rooms come with a fridge or minibar?,check_hotel_facilities,check_hotel_facilities,,synthetic_val,0.000894,2.613
+Any lifts? My grandmother can't do stairs.,check_hotel_facilities,check_hotel_facilities,,synthetic_val,0.00111225,2.997
+safe in the room for my laptop?,check_hotel_facilities,check_hotel_facilities,,synthetic_val,0.00110625,2.752
+"We're planning a family week with a toddler. Do you have a kids' club, a playground or anything like that?",check_hotel_facilities,check_hotel_facilities,,synthetic_val,0.00105225,2.956
+Any deals for staying 7 nights or more?,check_hotel_offers,check_hotel_offers,,synthetic_val,0.00107025,2.688
+Do you have a student discount?,check_hotel_offers,check_hotel_offers,,synthetic_val,0.00119925,2.704
+"Saw an ad for a spa weekend package, is it still running?",check_hotel_offers,check_hotel_offers,,synthetic_val,0.001062,2.625
+early booking discount for summer?,check_hotel_offers,check_hotel_offers,,synthetic_val,0.00104475,2.623
+Are there any promotions for Black Friday?,check_hotel_offers,check_hotel_offers,,synthetic_val,0.00103125,2.541
+"We're members of the automobile club, do we get a reduced rate?",check_hotel_offers,check_hotel_offers,,synthetic_val,0.0011685,2.716
+"Romantic package with dinner and champagne for our 10th anniversary on 2 March, anything like that?",check_hotel_offers,check_hotel_offers,,synthetic_val,0.001278,2.624
+what offers are on at the moment,check_hotel_offers,check_hotel_offers,,synthetic_val,0.0010005,2.475
+My company books with you a lot. Is there a corporate rate we could use?,check_hotel_offers,check_hotel_offers,,synthetic_val,0.001383,2.97
+Got a discount code I could use for a last-minute booking tonight?,check_hotel_offers,check_hotel_offers,,synthetic_val,0.0011115,2.881
+"My daughter starts university in your city in September and I'll probably visit for two or three nights every month, so before I commit I'd like to know what a single room normally costs midweek.",check_hotel_prices,check_hotel_prices,,synthetic_val,0.000891,2.906
+price of the junior suite for 2 nights in July?,check_hotel_prices,check_hotel_prices,,synthetic_val,0.00124425,3.022
+What would 5 nights cost for two adults and a 4-year-old?,check_hotel_prices,check_hotel_prices,,synthetic_val,0.00125625,3.244
+"Triple room, how much per night?",check_hotel_prices,check_hotel_prices,,synthetic_val,0.000915,2.752
+Is your sea view room more than 200 euros a night in August?,check_hotel_prices,check_hotel_prices,,synthetic_val,0.001173,2.702
+"We're comparing a few places for our honeymoon. Could you tell me what a superior double costs per night in mid-September, taxes included?",check_hotel_prices,check_hotel_prices,,synthetic_val,0.001044,2.95
+whats the nightly rate,check_hotel_prices,check_hotel_prices,,synthetic_val,0.00098325,2.726
+How expensive is it to stay over a Saturday compared with a Tuesday?,check_hotel_prices,check_hotel_prices,,synthetic_val,0.001167,2.811
+"Ballpark cost for 3 rooms, 4 nights, early October?",check_hotel_prices,check_hotel_prices,,synthetic_val,0.000909,2.134
+What's the cost of a family room for one night with breakfast?,check_hotel_prices,check_hotel_prices,,synthetic_val,0.0009165,3.227
+"Just double-checking that we're booked for 2 nights from the 14th, name Haruki Sato.",check_hotel_reservation,check_hotel_reservation,,synthetic_val,0.00095775,2.221
+Did my booking go through? I got charged but no email arrived.,check_hotel_reservation,check_hotel_reservation,,synthetic_val,0.00105075,2.604
+Which room type did I book? Can't find the confirmation.,check_hotel_reservation,check_hotel_reservation,,synthetic_val,0.0011145,2.703
+what time did i put as arrival on my reservation? ref 66402,check_hotel_reservation,check_hotel_reservation,,synthetic_val,0.0014175,3.201
+Could you resend the details of my stay next month?,check_hotel_reservation,check_hotel_reservation,,synthetic_val,0.00101925,2.326
+Is my reservation for 8 Jan for one guest or two? I can't remember what I entered.,check_hotel_reservation,check_hotel_reservation,,synthetic_val,0.0009705,2.623
+"My boss made the reservation for me, could you tell me the dates it's for? Surname Kowalczyk.",check_hotel_reservation,check_hotel_reservation,,synthetic_val,0.00100575,2.293
+booking still active? havent heard anything since i paid,check_hotel_reservation,check_hotel_reservation,,synthetic_val,0.000939,3.06
+"Before I fly out on Friday I want to be sure everything with my reservation is in order: 3 nights, deluxe room, airport transfer noted. Could you go over it for me?",check_hotel_reservation,check_hotel_reservation,,synthetic_val,0.00101625,2.201
+"Confirmation number please, booked last night for 19 April",check_hotel_reservation,check_hotel_reservation,,synthetic_val,0.001083,3.334
+What time can we get into the room?,check_in,check_in,,synthetic_val,0.001032,2.794
+"Our train arrives at 11, any chance of an early check-in?",check_in,check_in,,synthetic_val,0.000918,2.049
+checkin time?,check_in,check_in,,synthetic_val,0.00089325,2.49
+We're landing at 6am after a red-eye. Will the room be ready when we get there or do we have to wait until the afternoon?,check_in,check_in,,synthetic_val,0.00122625,3.033
+"Our ferry from the islands only docks at half past eleven, so realistically we won't reach the hotel before one in the morning; is the desk staffed then, or can we get our key another way?",check_in,check_in,,synthetic_val,0.00111675,2.971
+What do I need to bring to check in? Passport only?,check_in,check_in,,synthetic_val,0.0010275,2.275
+"My daughter arrives before me, can she collect the keys and go up?",check_in,check_in,,synthetic_val,0.00184275,4.177
+is online check-in available for booking 30517,check_in,check_in,,synthetic_val,0.00125325,3.009
+Front desk hours? We get in at 23:30.,check_in,check_in,,synthetic_val,0.00128025,4.216
+"Hi, Liesel Brandt here, I'll be with you around 2pm on Friday. Is that too early to get the room?",check_in,check_in,,synthetic_val,0.001152,2.549
+What's for breakfast?,check_menu,check_menu,,synthetic_val,0.001026,2.694
+Could I look at the food menu before coming down?,check_menu,check_menu,,synthetic_val,0.000876,1.966
+Vegan options at dinner?,check_menu,check_menu,,synthetic_val,0.00099525,2.739
+menu for the bar?,check_menu,check_menu,,synthetic_val,0.0009015,3.71
+Is the lunch menu different on weekends?,check_menu,check_menu,,synthetic_val,0.00091875,2.573
+"My son has a nut allergy, could you send me the dishes you serve so we can check?",check_menu,check_menu,,synthetic_val,0.0010215,2.809
+What desserts are on tonight?,check_menu,check_menu,,synthetic_val,0.000966,2.811
+"My husband has coeliac disease and we've had bad experiences in other hotels, so before we book half board I'd like to know whether breakfast and dinner have proper gluten-free choices, not just a salad.",check_menu,check_menu,,synthetic_val,0.001434,3.373
+whats on the kids menu,check_menu,check_menu,,synthetic_val,0.00087525,2.451
+"Thinking about eating in on Saturday instead of going out. What kind of food does the restaurant do, and is there a set menu?",check_menu,check_menu,,synthetic_val,0.00096675,2.431
+When do we have to be out of the room?,check_out,check_out,,synthetic_val,0.00108225,3.56
+late checkout tomorrow? flight isnt till 9pm,check_out,check_out,,synthetic_val,0.0011115,3.942
+Can we keep room 214 until 3pm on Sunday? Happy to pay.,check_out,check_out,,synthetic_val,0.00108825,3.099
+"How does express checkout work, do I just leave the key card?",check_out,check_out,,synthetic_val,0.00107325,2.764
+is checkout at 11 or 12?,check_out,check_out,,synthetic_val,0.00104475,2.363
+We have to leave at 5am for the airport. Will someone be at the desk so we can settle up and go?,check_out,check_out,,synthetic_val,0.001311,3.753
+Is it fine to drop the keys in the box if we leave before reception opens?,check_out,check_out,,synthetic_val,0.001218,2.788
+Any chance of a 1pm departure instead of noon?,check_out,check_out,,synthetic_val,0.001068,3.211
+Do I have to stop by reception when leaving or can I just go?,check_out,check_out,,synthetic_val,0.00095025,2.152
+"My meeting runs until 1, so I won't be back to pack before 1:30. Could I hold on to the room a bit longer that day?",check_out,check_out,,synthetic_val,0.00122475,3.444
+Which number do I ring for customer support from abroad?,customer_service,customer_service,,synthetic_val,0.00120225,3.497
+I'd rather write than call: which address do I use for a problem with my booking?,customer_service,customer_service,,synthetic_val,0.00104775,3.101
+guest services contact pls,customer_service,customer_service,,synthetic_val,0.00114075,3.101
+Is the support line open on Sundays?,customer_service,customer_service,,synthetic_val,0.001155,2.507
+Sent you an email on Monday and nobody has replied. Is there a phone line where I can actually reach your support people?,customer_service,customer_service,,synthetic_val,0.00132525,3.038
+Who handles guest queries by phone? I need to talk an issue with my booking through.,customer_service,customer_service,,synthetic_val,0.00148125,3.219
+Can I message customer support on WhatsApp?,customer_service,customer_service,,synthetic_val,0.001065,2.582
+what hours is your helpline staffed?,customer_service,customer_service,,synthetic_val,0.0011205,3.442
+Could the guest relations office call me back on +351 912 345 678?,customer_service,customer_service,,synthetic_val,0.001431,3.043
+I tried the help centre on your website but couldn't find a contact form for customer service. Where is it?,customer_service,customer_service,,synthetic_val,0.00096825,2.356
+I want to make a formal complaint about the receptionist on Tuesday night.,file_complaint,file_complaint,,synthetic_val,0.001017,2.477
+Our room was filthy when we arrived and nobody apologised. Who do I complain to?,file_complaint,file_complaint,,synthetic_val,0.001188,2.627
+Disgusted by the way the manager spoke to my elderly father. This needs to be reported.,file_complaint,file_complaint,,synthetic_val,0.0010815,2.613
+the waiter at dinner was rude to my kids and I want that formally noted,file_complaint,file_complaint,,synthetic_val,0.00110775,2.971
+The construction noise started at 7am every day and nobody warned us when we booked. I'd like this on record.,file_complaint,file_complaint,,synthetic_val,0.00093225,2.441
+We were promised a sea view and got a wall. I expect the manager to hear about this in writing.,file_complaint,file_complaint,,synthetic_val,0.00110925,2.798
+I'd like to raise an official complaint about being overcharged at the bar.,file_complaint,file_complaint,,synthetic_val,0.00106425,2.605
+"Someone entered our room while we were out without knocking. Unacceptable, and I'd like it investigated.",file_complaint,file_complaint,,synthetic_val,0.00103425,2.632
+"worst stay ever, how do I take this up with head office?",file_complaint,file_complaint,,synthetic_val,0.00130575,2.959
+"Room 117. The shower was cold all 4 nights, I mentioned it twice and it was never fixed. Now that we're home I want to complain properly.",file_complaint,file_complaint,,synthetic_val,0.001008,2.606
+"I cancelled within the free period, when will I see my money back?",get_refund,get_refund,,synthetic_val,0.00121275,3.16
+You charged my card twice for the same night. I want the second charge back.,get_refund,get_refund,,synthetic_val,0.00110925,3.095
+refund status?,get_refund,get_refund,,synthetic_val,0.00085125,2.446
+"The pool was closed the whole week we stayed, which was the reason we booked. We'd like part of the price returned.",get_refund,get_refund,,synthetic_val,0.00131925,4.191
+"My deposit of 150 euros hasn't come back yet, it's been 10 days since checkout.",get_refund,get_refund,,synthetic_val,0.001281,3.427
+Can I get my money back for the spa voucher I didn't use?,get_refund,get_refund,,synthetic_val,0.0010485,2.567
+We left a night early because of a family emergency. Will the unused night be refunded?,get_refund,get_refund,,synthetic_val,0.00228,6.321
+"still no refund for booking 40221, been 3 weeks",get_refund,get_refund,,synthetic_val,0.00090225,2.874
+"Please return the 45 euro parking fee, the garage was full and I parked on the street.",get_refund,get_refund,,synthetic_val,0.00125475,3.79
+money back please,get_refund,get_refund,,synthetic_val,0.0008325,2.41
+We'd like to hold a team offsite for 25 people in your meeting room on 17 April.,host_event,host_event,,synthetic_val,0.001044,2.852
+"Do you do weddings? About 120 guests, next summer.",host_event,host_event,,synthetic_val,0.001014,2.879
+"Can I rent a space for a baby shower, around 30 people?",host_event,host_event,,synthetic_val,0.000906,2.954
+"half-day meeting space for 10 ppl, projector needed",host_event,host_event,,synthetic_val,0.00133875,3.63
+Could you help me organise a surprise 60th birthday dinner for my dad here?,host_event,host_event,,synthetic_val,0.00095625,2.28
+We're a book club of 12 and want somewhere private for our Christmas get-together.,host_event,host_event,,synthetic_val,0.0010635,2.909
+"Our start-up is launching a new app in June and we'd love to do it somewhere with a view, so could your rooftop take around 80 guests for drinks and a short presentation, with your catering?",host_event,host_event,,synthetic_val,0.0010065,2.411
+"Hosting a workshop on 3 May, need a room for 40 with coffee breaks. What can you do?",host_event,host_event,,synthetic_val,0.0009345,3.108
+event space available in december?,host_event,host_event,,synthetic_val,0.00086475,1.749
+"My company wants a two-day training at your hotel for 18 staff, with lunch both days and rooms for those who travel.",host_event,host_event,,synthetic_val,0.00138,3.156
+"Real person please, not a bot.",human_agent,human_agent,,synthetic_val,0.00105375,2.677
+This bot keeps giving me the same answer. Human please.,human_agent,human_agent,,synthetic_val,0.00106425,2.522
+agent,human_agent,human_agent,,synthetic_val,0.0011385,3.053
+I'd rather speak to someone at the front desk than type this out.,human_agent,human_agent,,synthetic_val,0.00129225,3.19
+Is there an actual person I can chat with?,human_agent,human_agent,,synthetic_val,0.00127275,3.006
+You're not getting it. Put me through to a member of staff.,human_agent,human_agent,,synthetic_val,0.00120975,2.663
+operator!!,human_agent,human_agent,,synthetic_val,0.00125175,2.969
+"Hi, I'm not good with computers, could a person help me instead?",human_agent,human_agent,,synthetic_val,0.00135675,2.866
+transfer me to a human,human_agent,human_agent,,synthetic_val,0.00102525,2.655
+"We've gone back and forth five times and I still don't have an answer about my room, so I'd like to be handed over to one of your team, please.",human_agent,human_agent,,synthetic_val,0.001362,3.188
+Can you email me the invoice for my stay last week?,invoices,invoices,,synthetic_val,0.0008805,2.549
+"I need a receipt with our company name, Fernandes Lda, and tax ID 509876543.",invoices,invoices,,synthetic_val,0.0010305,3.481
+"proof of payment for last night's stay, please?",invoices,invoices,,synthetic_val,0.00111675,2.832
+Where can I get a copy of my bill from 2-4 October?,invoices,invoices,,synthetic_val,0.00087975,2.319
+"The bill you gave me is missing the parking charge, can I get a corrected one?",invoices,invoices,,synthetic_val,0.0010875,2.833
+Could you split the invoice between me and my colleague?,invoices,invoices,,synthetic_val,0.0011085,2.05
+"Need an itemised bill for room 508 covering the three nights plus the parking and the two dinners, because my company's expense system rejects anything that only shows one total amount.",invoices,invoices,,synthetic_val,0.001137,3.309
+"my accountant is asking for the invoice for booking 11873, can you send it to her directly?",invoices,invoices,,synthetic_val,0.00095325,3.033
+"Invoice in English instead of Portuguese, doable?",invoices,invoices,,synthetic_val,0.0009795,3.378
+"Hello, I stayed with you three times this year for work and our finance team needs all the invoices together. Would you be able to send them in one email?",invoices,invoices,,synthetic_val,0.00082875,2.281
+Where can I write a review of my stay?,leave_review,leave_review,,synthetic_val,0.00095025,2.329
+We had a lovely time and want to tell others. Is there a page for feedback?,leave_review,leave_review,,synthetic_val,0.00102,3.375
+where do I rate you guys?,leave_review,leave_review,,synthetic_val,0.00094425,1.945
+Can I rate the hotel on your website or only on booking sites?,leave_review,leave_review,,synthetic_val,0.0010245,2.97
+"Just wanted to say the staff were wonderful, especially Tomas at breakfast. Where should I post that?",leave_review,leave_review,,synthetic_val,0.001044,3.274
+how do i leave feedback for the spa,leave_review,leave_review,,synthetic_val,0.00106875,3.074
+"Happy to share my opinion about the stay, both good and bad points.",leave_review,leave_review,,synthetic_val,0.00110775,2.659
+"Our stay had good and bad moments and we'd like you to know both, is there a form for that?",leave_review,leave_review,,synthetic_val,0.00123825,3.581
+"Want to give 5 stars, where?",leave_review,leave_review,,synthetic_val,0.0009345,3.258
+Our stay in room 22 last weekend was perfect from start to finish and I promised the night porter I'd write something nice about the team. Is there somewhere official for that?,leave_review,leave_review,,synthetic_val,0.0009825,2.68
+"I've got 12,000 reward points, can I use them for a free night?",redeem_points,redeem_points,,synthetic_val,0.00092625,2.354
+Paying with points possible?,redeem_points,redeem_points,,synthetic_val,0.000939,2.767
+How many points do I need for a weekend in a standard double?,redeem_points,redeem_points,,synthetic_val,0.001317,3.374
+Can I put my loyalty points towards the bill when I check out on Sunday?,redeem_points,redeem_points,,synthetic_val,0.00111975,2.833
+"my points balance says 4500, can that cover part of next week's stay",redeem_points,redeem_points,,synthetic_val,0.0010215,2.601
+"Is it possible to use my husband's points for my booking? Same address, different accounts.",redeem_points,redeem_points,,synthetic_val,0.00106275,2.859
+Booked online but forgot to apply my rewards. Can you still use them on reservation 20981?,redeem_points,redeem_points,,synthetic_val,0.001377,2.955
+"I have about 30,000 loyalty points from years of work trips and would like to finally use them on something nice, maybe the suite for our anniversary in May, but I don't know how that works.",redeem_points,redeem_points,,synthetic_val,0.0011655,3.267
+points instead of card?,redeem_points,redeem_points,,synthetic_val,0.000969,2.785
+We've been loyal members for years and finally have enough points for something nice. Could we spend them on the suite in October?,redeem_points,redeem_points,,synthetic_val,0.0011055,3.246
+Is there a bus from the airport to the hotel?,shuttle_service,shuttle_service,,synthetic_val,0.00111225,3.203
+"Can you pick us up at Terminal 2 at 14:40? Flight TP1325, two people.",shuttle_service,shuttle_service,,synthetic_val,0.00092925,2.336
+"shuttle to the city centre, how often?",shuttle_service,shuttle_service,,synthetic_val,0.00101025,3.502
+Do you offer transfers to the cruise port on Saturday morning?,shuttle_service,shuttle_service,,synthetic_val,0.0010455,2.659
+How much is the transfer to the train station?,shuttle_service,shuttle_service,,synthetic_val,0.001209,3.879
+We'd like a ride from Santa Apolonia when we arrive at 18:05. Is that something you arrange?,shuttle_service,shuttle_service,,synthetic_val,0.000888,2.467
+"airport pickup pls, landing 7am tomorrow",shuttle_service,shuttle_service,,synthetic_val,0.00099825,2.538
+Is the shuttle free for guests or do we pay?,shuttle_service,shuttle_service,,synthetic_val,0.0011385,3.326
+"I'm here for a four-day medical conference at the convention centre and don't want to rent a car, so does your minibus run there in the mornings and bring people back in the evening?",shuttle_service,shuttle_service,,synthetic_val,0.00125925,3.862
+Three of us are flying out on Monday at 10 so we need to be at the airport by 8. Can you book us a hotel transfer?,shuttle_service,shuttle_service,,synthetic_val,0.001023,2.535
+Can I drop my suitcase off in the morning and come back later?,store_luggage,store_luggage,,synthetic_val,0.001182,3.419
+Where can we leave our bags on Sunday? Our bus is at 7pm.,store_luggage,store_luggage,,synthetic_val,0.00104175,2.647
+luggage storage?,store_luggage,store_luggage,,synthetic_val,0.0009795,2.494
+Do you charge for keeping 3 bags until the evening?,store_luggage,store_luggage,,synthetic_val,0.001293,3.866
+We'll arrive at 9am but check-in is at 3. Somewhere safe for our bikes and backpacks meanwhile?,store_luggage,store_luggage,,synthetic_val,0.00121725,3.628
+Can someone look after my guitar case for a few hours after I check out?,store_luggage,store_luggage,,synthetic_val,0.0009285,1.836
+"We check out on Sunday morning but fly at nine in the evening and want a day at the beach without dragging three big suitcases around, so is there somewhere locked they can stay until then?",store_luggage,store_luggage,,synthetic_val,0.00116625,2.98
+hi can i keep my bags w you till 5,store_luggage,store_luggage,,synthetic_val,0.0009285,2.801
+Do you store skis? We're back from the slopes on our last day after checkout.,store_luggage,store_luggage,,synthetic_val,0.00108825,2.923
+How long can luggage stay with you? I'm off on a day trip and back late Tuesday.,store_luggage,store_luggage,,synthetic_val,0.00114975,2.887

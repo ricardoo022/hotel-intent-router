@@ -1,0 +1,51 @@
+[project]
+name = "hotel-intent-router"
+version = "0.1.0"
+description = "Fine-tuned DistilBERT intent router for hotel guest messages"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+    "torch>=2.4",
+    "transformers>=4.45",
+    "accelerate>=1.0",
+    "optimum[onnxruntime]>=1.22",
+    "matplotlib>=3.9",
+    "pydantic>=2",
+    "langgraph>=1.3.4",
+]
+
+[dependency-groups]
+dev = [
+    "hypothesis>=6.170.17",
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.6",
+    "nbconvert>=7.17.2",
+    "pytest>=9.2.0",
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "httpx>=0.27",
+    "ruff>=0.17.6",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "hotel_router"
+
+[tool.pytest.ini_options]
+# Show why a test was skipped (e.g. raw Bitext not downloaded), so a green run never hides unproven checks.
+addopts = "-rs"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+# Python files only. Notebooks are frozen evidence (AGENTS.md) and code blocks in Markdown
+# docs are records or vendored skill text: reformatting either would rewrite them.
+# .agents/skills/kanvas is generated third-party code (`kanvas init`): editing it breaks updates.
+extend-exclude = ["notebooks", "*.md", ".agents/skills/kanvas"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

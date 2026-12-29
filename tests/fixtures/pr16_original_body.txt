@@ -1,0 +1,41 @@
+## Why
+
+M2 B1 merged in PR #15. A new session trusts the docs, so they must say M2 is done and log what B1 found.
+
+## What
+
+- `milestones.md`: M2 status is now "done; B1 merged in PR #15; next: M3 plan".
+- `README.md`: M2 ticked.
+- `data-audit.md`: new 2026-11-25 entry with the B1 result. It records why Bitext overstates the score (98% vs 50% known words, similarity 0.71 vs 0.41, log loss 0.18 vs 2.40), the decision to keep the bar and decide on more data after M3, and the `shortcut` column. Its **Affects:** line names M3, M4 and M6.
+- `plan.md` (M4): predictions columns now match the baseline's (`set`, `shortcut` instead of `kind`), as the audit already required.
+
+Docs only, with no ML decision beyond recording one the user already made, so the ML review and judge are skipped.
+
+## Verification
+
+### Evidence
+
+On `main` (`40fee7f`), milestones.md line 11 said `next: merge B1 PR, then M3 plan`. On head `f007932` it says `done; B1 merged in PR #15 ... next: M3 plan`. README showed `- [ ] M2` before and shows `- [x] M2` now.
+
+The test that ties the docs to a fresh run still passes after the edits:
+```
+$ uv run pytest -q tests/test_baseline.py
+13 passed
+```
+
+### Acceptance
+
+| Criterion | Proof (test or command) | Result |
+| --- | --- | --- |
+| M2 status says done, next M3 | `sed -n 11p docs/superpowers/plans/milestones.md` | passed |
+| Bar numbers in docs still match results | `test_committed_results_and_docs_match_a_fresh_run` | passed |
+| B1 finding logged with an Affects line | `grep -n "M2 B1 result" docs/data-audit.md` | passed |
+| M4 columns match the baseline file | `grep -n "set, shortcut" docs/plan.md` | passed |
+
+### Gate
+
+- `uv run ruff check .` -> All checks passed, exit 0
+- `uv run ruff format --check .` -> already formatted, exit 0
+- `uv run pytest -q` -> 128 passed, 0 skipped, exit 0
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)

@@ -1,0 +1,31 @@
+text,intent,shortcut
+"Work travel to Porto 3-5 May, I need a quiet single room close to the metro.",book_hotel,travel
+"My train times changed and I'll now get there at 9 in the morning, is the room usable that early?",check_in,changed
+"We're looking at dates in late June for a 60-guest engagement party, which Saturdays are still open?",host_event,dates
+"If my dates fall through, how much do I lose cancelling 48 hours ahead?",cancellation_fees,dates
+"Road trip with our two beagles in the car, would they be allowed in the room?",bring_pets,trip
+"My conference got cancelled on day two, so can we shorten the stay to just Monday night?",change_hotel_reservation,cancelled
+"Our train was cancelled so we're flying in instead, can your driver collect us at 22:40?",shuttle_service,cancelled
+"Flight home is delayed to 11pm, can our suitcases stay with you once we've left the room?",store_luggage,delayed
+"Is there any chance we can stay in the room until 1, or must we be out before 11?",check_out,before
+"Can I leave the car in your garage after we leave on Sunday, until about 6pm?",book_parking_space,after
+Is the pool open from 7 in the morning on weekdays?,check_hotel_facilities,from
+"Need a room near the central station for Thursday, one person, one night.",book_hotel,station
+How much is a night at your airport property for two adults?,check_hotel_prices,airport
+"Arriving late, around 11pm, what food is still served then?",check_menu,late
+I want to formally report that the cleaners walked in on us late at night without knocking.,file_complaint,late
+"I don't understand the charges on my bill, can you send me the itemised version?",invoices,understand
+Is there someone I can talk to about holding a retirement dinner for 25 people here?,host_event,someone
+"I lost the confirmation email, can you tell me what dates I booked under Novak?",check_hotel_reservation,lost
+Is the restaurant's dinner list available to download before we come?,check_menu,download
+"Our cat is clean and house-trained, may she stay in the room with us?",bring_pets,clean
+"The last phone call wasn't pleasant, is there an email address I can write to instead?",customer_service,pleasant
+How much more is a room with a king bed than one with two singles?,check_hotel_prices,bed
+Can your transfer car take a child seat? We land at 14:10 on the 2nd.,shuttle_service,child
+Where do I write a few words about our weekend in Madrid? It was lovely.,leave_review,Madrid
+"pls cancl my room for friday, cant make it",cancel_hotel_reservation,cancl (typo)
+how much to cacel 1 day before arrival?,cancellation_fees,cacel (typo)
+"need to mdify booking 4471, one more adult joining",change_hotel_reservation,mdify (typo)
+where are my invocies for the last 3 stays,invoices,invocies (typo)
+"reufnd still not here for booking 882, when??",get_refund,reufnd (typo)
+i want to make a complanit about the night manager,file_complaint,complanit (typo)

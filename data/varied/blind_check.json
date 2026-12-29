@@ -1,0 +1,9 @@
+{
+  "agree": 50,
+  "checker": "Claude Sonnet 5.5, fresh subagent",
+  "disagreements": [],
+  "file_sha256": "a5ceb3fac52d59e6a3c06ae2295ea420a791c69fa13d98caab614a3c8d4b0f4e",
+  "labels_sha256": "e57c86f9456acc69ff9a31c05582671954328bb753faab8e3be1f05006d6425e",
+  "sample_size": 50,
+  "seed": 42
+}
